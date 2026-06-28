@@ -6,6 +6,11 @@ Testing compares each extracted graph against expected data in two ways: semanti
 
 Costs and token counts are **extraction-only** and are calculated from each model's extraction token usage and listed token pricing.
 
+## Related write-ups
+
+- [Progress on gaming knowledge graph extraction LLM benchmark](https://codezen.dev/blog/2026-05-25-vaporlens-ggex-bench-progress/) explains the initial claim-schema setup, semantic vs strict RDF scoring, and the first single-pass model results.
+- [Making ggex-bench schemas less awkward for LLMs](https://codezen.dev/blog/2026-06-06-ggex-bench-refinements/) explains the later assessment-schema experiment and why schema shape affected recall, malformed TTLs, and cost.
+
 ## Overview
 
 Malformed TTLs = outputs that were empty or could not be parsed as Turtle/RDF.

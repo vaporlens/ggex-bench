@@ -11,6 +11,11 @@ Quality is measured in two ways:
 
 See [`RESULTS.md`](./RESULTS.md) for the current single-pass model leaderboard.
 
+## Related write-ups
+
+- [Progress on gaming knowledge graph extraction LLM benchmark](https://codezen.dev/blog/2026-05-25-vaporlens-ggex-bench-progress/) — explains the initial claim-schema benchmark design, semantic vs strict RDF scoring, and the first single-pass model results.
+- [Making ggex-bench schemas less awkward for LLMs](https://codezen.dev/blog/2026-06-06-ggex-bench-refinements/) — discusses why the consolidated 8-facet assessment schema was tested and how it changed recall, malformed TTL rates, and cost.
+
 ## Repository layout
 
 - `src/` — extraction, judging, reporting, and utility scripts.

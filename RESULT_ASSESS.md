@@ -4,6 +4,8 @@ This note compares the legacy ggex-bench claim-node schema against a newer conso
 
 The current main leaderboard in [`RESULTS.md`](./RESULTS.md) reports single-pass extraction against the committed result files. This file is a smaller schema-design comparison retained for context.
 
+For the narrative write-up behind this experiment, see [Making ggex-bench schemas less awkward for LLMs](https://codezen.dev/blog/2026-06-06-ggex-bench-refinements/).
+
 All metrics below are extraction-only: costs and token counts exclude judge calls.
 
 ## Performance comparison
