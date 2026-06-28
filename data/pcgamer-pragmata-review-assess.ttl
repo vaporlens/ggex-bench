@@ -1,0 +1,325 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review.
+ent:article1 pred:reviewOf ent:Pragmata.
+ent:article1 pred:reviewer ent:Justin_Wagner.
+ent:article1 pred:publisher ent:PC_Gamer.
+ent:article1 pred:publishedDate "13 April 2026".
+ent:article1 pred:reviewYear "2026".
+ent:Pragmata a ent:ThirdPersonShooter.
+ent:Pragmata pred:developer ent:Capcom.
+ent:Pragmata pred:publisher ent:Capcom.
+ent:Pragmata pred:hasStructure ent:linear_campaign.
+ent:Pragmata pred:playerMode ent:SinglePlayer.
+ent:Pragmata pred:hasProtagonist ent:Hugh.
+ent:Pragmata pred:hasPlayableCharacter ent:Hugh.
+ent:Pragmata pred:hasPlayableCharacter ent:Diana.
+ent:Pragmata pred:hasCharacter ent:IDUS.
+ent:Pragmata pred:hasAntagonist ent:IDUS.
+ent:Pragmata pred:hasOrganization ent:Delphi_Corporation.
+ent:Pragmata pred:hasEnemyType ent:hostile_robots.
+ent:Pragmata pred:hasEnemyType ent:drone.
+ent:Pragmata pred:hasEnemyType ent:enemy_bots.
+ent:Pragmata pred:hasEnemyType ent:shielded_enemies.
+ent:Pragmata pred:hasEnemyType ent:automated_driller_worm.
+ent:Pragmata pred:hasLocation ent:collapsing_moonbase.
+ent:Pragmata pred:hasLocation ent:overgrown_terrarium.
+ent:Pragmata pred:hasLocation ent:desolate_crater.
+ent:Pragmata pred:hasLocation ent:AI-generated_New_York.
+ent:Pragmata pred:hasLocation ent:upgradeable_shelter.
+ent:Pragmata pred:hasLocation <https://game-kg.local/entity/child's_play_area>.
+ent:Pragmata pred:hasLocation ent:Earth.
+ent:Pragmata pred:hasLocation ent:ocean.
+ent:Pragmata pred:hasLocation ent:lunar_installation.
+ent:Pragmata pred:hasVisualElement ent:gleaming_spires.
+ent:Pragmata pred:hasVisualElement ent:3D-printed_filament_spikes.
+ent:Pragmata pred:hasVisualElement ent:mecha_flair.
+ent:Pragmata pred:hasVisualElement ent:motionless_taxi_cabs.
+ent:Pragmata pred:hasVisualElement ent:digital_clouds.
+ent:Pragmata pred:hasVisualElement ent:huge_LCD_screens.
+ent:Pragmata pred:hasCreature ent:holographic_animals.
+ent:Pragmata pred:hasSystem ent:shooting.
+ent:Pragmata pred:hasSystem ent:hacking_system.
+ent:Pragmata pred:hasSystem ent:upgrade_system.
+ent:Pragmata pred:hasSystem ent:postgame_challenges.
+ent:Pragmata pred:hasSystem ent:standard_difficulty.
+ent:Pragmata pred:hasMechanic ent:tile_maze_navigation.
+ent:Pragmata pred:hasMechanic ent:remote_hacking.
+ent:Pragmata pred:hasMechanic ent:weak_spot_exposure.
+ent:Pragmata pred:hasMechanic ent:slow-mo_dodge.
+ent:Pragmata pred:hasMechanic ent:jet_boost.
+ent:Pragmata pred:hasMechanic ent:weapon_swapping.
+ent:Pragmata pred:hasMechanic ent:disposable_guns.
+ent:Pragmata pred:hasMechanic ent:special_nodes.
+ent:Pragmata pred:hasMechanic ent:sticky_bombs.
+ent:Pragmata pred:hasMechanic ent:decoy_gun.
+ent:Pragmata pred:hasMechanic ent:ground_hazards.
+ent:Pragmata pred:hasMechanic ent:status_effects.
+ent:Pragmata pred:hasMechanic <https://game-kg.local/entity/New_Game+>.
+ent:Pragmata pred:hasMechanic ent:endgame_mission_mode.
+ent:Pragmata pred:hasMechanic ent:Lunatic_difficulty.
+ent:Pragmata pred:hasReward ent:new_costumes.
+ent:Pragmata pred:hasReward ent:weaponry.
+ent:Pragmata pred:hasTheme ent:reckless_technological_advancement.
+ent:Pragmata pred:hasTheme ent:humanity.
+ent:Pragmata pred:hasTheme ent:homesickness.
+ent:Pragmata pred:hasTheme ent:AI-poisoned_future.
+ent:Pragmata pred:hasTheme ent:space_exploration.
+ent:Pragmata pred:hasTheme ent:protecting_a_child.
+ent:Pragmata pred:hasTheme ent:shared_homesickness.
+ent:Pragmata pred:hasTheme ent:future_malaise.
+ent:Pragmata pred:hasMusic ent:Black_Dog.
+ent:Pragmata pred:estimatedDurationHours "under 10".
+ent:Pragmata pred:hasSkillCeiling ent:sky-high.
+ent:Pragmata pred:hasAesthetic ent:NASApunk.
+ent:Pragmata pred:hasAesthetic ent:late_aughts_throwback.
+ent:Pragmata pred:comparedTo ent:Xbox_360-era_linear_third-person_shooters.
+ent:Pragmata pred:comparedTo ent:Starfield.
+ent:Pragmata pred:comparedTo ent:Dead_Space.
+ent:Pragmata pred:comparedTo ent:Bayonetta.
+ent:Pragmata pred:comparedTo ent:cult_classic.
+ent:Pragmata pred:comparedTo ent:pinball.
+ent:Capcom a ent:Company.
+ent:PC_Gamer a ent:Publication.
+ent:Justin_Wagner a ent:Reviewer.
+ent:Hugh_and_Diana a ent:Duo.
+ent:Hugh_and_Diana pred:hasMember ent:Hugh.
+ent:Hugh_and_Diana pred:hasMember ent:Diana.
+ent:Hugh a ent:Character.
+ent:Hugh pred:characterRole ent:astronaut.
+ent:Hugh pred:strandedOn ent:collapsing_moonbase.
+ent:Hugh pred:usesWeapon ent:3D-printed_guns.
+ent:Hugh pred:usesWeapon ent:shotgun.
+ent:Hugh pred:usesWeapon ent:sticky_bombs.
+ent:Hugh pred:usesWeapon ent:decoy_gun.
+ent:Hugh pred:protects ent:Diana.
+ent:Hugh pred:fatherFigureTo ent:Diana.
+ent:Hugh pred:teachesAbout ent:Earth.
+ent:Hugh pred:values ent:humanity.
+ent:Diana a ent:Character.
+ent:Diana pred:characterRole ent:android.
+ent:Diana pred:characterRole ent:childlike_android.
+ent:Diana pred:canUseAbility ent:remote_hacking.
+ent:Diana pred:canHack ent:heat-seeking_bombs.
+ent:Diana pred:canHack ent:enemies_from_afar.
+ent:Diana pred:doesNotRemember ent:why_she_was_created.
+ent:Diana pred:doesNotUnderstand ent:birthdays.
+ent:Diana pred:doesNotUnderstand ent:sunsets.
+ent:Diana pred:couldBeRebuiltFrom ent:spare_parts.
+ent:Diana pred:wantsToLearnAbout ent:Earth.
+ent:Diana pred:longsToUnderstand ent:why_the_ocean_is_beautiful.
+ent:Diana pred:playsIn <https://game-kg.local/entity/child's_play_area>.
+ent:Diana pred:invitesToPlay ent:hide-and-seek.
+ent:Diana pred:nurtures ent:budding_humanity.
+ent:IDUS a ent:AI.
+ent:IDUS pred:characterRole ent:station_computer.
+ent:IDUS pred:isMalicious ent:true.
+ent:IDUS pred:isAntagonist ent:true.
+ent:IDUS pred:comparedTo ent:GLaDOS.
+ent:IDUS pred:comparedTo ent:AM.
+ent:IDUS pred:comparedTo ent:SHODAN.
+ent:Delphi_Corporation a ent:Corporation.
+ent:Delphi_Corporation pred:uses ent:AI.
+ent:Delphi_Corporation pred:recreates ent:Earth_things.
+ent:Delphi_Corporation pred:recreates ent:New_York_City.
+ent:collapsing_moonbase a ent:Moonbase.
+ent:collapsing_moonbase pred:inhabitedBy ent:hostile_robots.
+ent:overgrown_terrarium a ent:Stage.
+ent:overgrown_terrarium pred:populatedBy ent:holographic_animals.
+ent:desolate_crater a ent:Stage.
+ent:desolate_crater pred:ruledBy ent:automated_driller_worm.
+ent:AI-generated_New_York a ent:Stage.
+ent:AI-generated_New_York pred:hasVisualElement ent:motionless_taxi_cabs.
+ent:AI-generated_New_York pred:hasVisualElement ent:melting_sidewalks.
+ent:lunar_installation a ent:Location.
+ent:lunar_installation pred:hasTowerLabel ent:Babel.
+ent:Earth a ent:Planet.
+ent:ocean a ent:NaturalFeature.
+ent:hacking_system a ent:System.
+ent:hacking_system pred:uses ent:tile_maze.
+ent:hacking_system pred:usesInput ent:controller_face_buttons.
+ent:hacking_system pred:usesInput ent:side_mouse_button.
+ent:hacking_system pred:usesInput ent:cursor.
+ent:hacking_system pred:exposes ent:weak_spots.
+ent:hacking_system pred:canApplyEffect ent:more_damage.
+ent:hacking_system pred:canApplyEffect ent:armor_shred.
+ent:hacking_system pred:canApplyEffect ent:friendly_fire.
+ent:hacking_system pred:canApplyEffect ent:immobilization.
+ent:special_nodes a ent:Mechanic.
+ent:special_nodes pred:appearRandomly ent:true.
+ent:special_nodes pred:canApplyEffect ent:more_damage.
+ent:special_nodes pred:canApplyEffect ent:armor_shred.
+ent:special_nodes pred:canApplyEffect ent:friendly_fire.
+ent:special_nodes pred:canApplyEffect ent:immobilization.
+ent:sticky_bombs a ent:Weapon.
+ent:sticky_bombs pred:shrinks ent:hack_screen.
+ent:decoy_gun a ent:Weapon.
+ent:decoy_gun pred:canDistract ent:dangerous_bots.
+ent:disposable_guns a ent:Mechanic.
+ent:disposable_guns pred:discardedWhen ent:out_of_ammo.
+ent:upgradeable_shelter a ent:Shelter.
+ent:upgradeable_shelter pred:allows ent:restocking.
+ent:upgradeable_shelter pred:allows ent:upgrading.
+ent:upgradeable_shelter pred:allows ent:gazing_at_digital_clouds.
+ent:postgame_challenges a ent:Content.
+ent:postgame_challenges pred:includes <https://game-kg.local/entity/New_Game+>.
+ent:postgame_challenges pred:includes ent:endgame_mission_mode.
+ent:postgame_challenges pred:includes ent:Lunatic_difficulty.
+ent:endgame_mission_mode pred:returnsPlayerTo ent:cleared_areas.
+ent:endgame_mission_mode pred:unlocks ent:new_costumes.
+ent:endgame_mission_mode pred:unlocks ent:weaponry.
+ent:Black_Dog a ent:Song.
+ent:Black_Dog pred:artist ent:Led_Zeppelin.
+ent:Led_Zeppelin a ent:Band.
+ent:GLaDOS a ent:AI.
+ent:AM a ent:AI.
+ent:SHODAN a ent:AI.
+ent:Starfield pred:hasAesthetic ent:NASApunk.
+
+# Facet Assessments Link
+ent:Pragmata pred:hasAssessment ent:Pragmata_OverallAssessment ,
+    ent:Pragmata_WorldPresentationAssessment ,
+    ent:Pragmata_NarrativeCharacterAssessment ,
+    ent:Pragmata_CombatAssessment ,
+    ent:Pragmata_SystemsOnboardingAssessment ,
+    ent:Pragmata_ActivitiesProgressionAssessment ,
+    ent:Pragmata_PerformanceAssessment ,
+    ent:Pragmata_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:Pragmata_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:late_aughts_throwback ,
+                  ent:terrific_feedback_and_momentum ,
+                  ent:most_entertaining_adventure ,
+                  ent:polished_bite_sized_delight ,
+                  ent:plays_the_hits_with_a_flavorful_twist ;
+    pred:negative ent:rudimentary_plot ,
+                  ent:underwhelming_final_set_piece ;
+    pred:mixedQuality ent:gorgeous_and_polished_bite_sized_delight_with_minor_gripes ,
+                      ent:rudimentary_plot_complemented_by_arresting_music_and_presentation ;
+    pred:comparedTo ent:Xbox_360-era_linear_third-person_shooters ,
+                    ent:cult_classic ;
+    pred:summary """Pragmata is an exceptionally entertaining adventure and a snazzy late-aughts throwback, elevated by a terrific sense of feedback and momentum. While it has minor gripes, such as a rudimentary plot and an underwhelming final set piece, it is a gorgeous, polished, and bite-sized delight that feels like a cult classic in the making.""" .
+
+# 2. World and Presentation Assessment
+ent:Pragmata_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:arresting_music ,
+                  ent:successful_NASApunk_aesthetic ,
+                  ent:impressively_varied_stages ,
+                  ent:thunderous_crunchy_sound_effects ,
+                  ent:gorgeous_visuals ;
+    pred:observation ent:AI-generated_New_York_City ,
+                     ent:desolate_crater ,
+                     ent:overgrown_terrarium ;
+    pred:comparedTo ent:Starfield ;
+    pred:summary """The presentation of Pragmata is outstanding, boasting gorgeous visuals and a highly successful execution of the 'NASApunk' aesthetic. The stages are impressively varied—from an overgrown terrarium to a desolate crater and an AI-slop imitation of New York City—and are beautifully complemented by arresting music and thunderous, crunchy sound effects.""" .
+
+# 3. Narrative and Characters Assessment
+ent:Pragmata_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:endearing_protagonist_duo ,
+                  ent:infectious_enthusiasm ,
+                  ent:strong_emotional_investment ,
+                  ent:poignant_emotional_impact ,
+                  ent:poignant_character_moments ;
+    pred:negative ent:vanilla_protagonist ,
+                  ent:telling_instead_of_showing ,
+                  ent:predictable_plot ,
+                  ent:uncharismatic_antagonist ,
+                  ent:rudimentary_plot ,
+                  ent:unsubtle_thematic_critique ;
+    pred:observation ent:shared_homesickness ,
+                     ent:budding_humanity ,
+                     ent:father_protector_relationship ;
+    pred:comparedTo ent:GLaDOS ,
+                    ent:AM ,
+                    ent:SHODAN ;
+    pred:summary """While the overarching plot of Pragmata is rudimentary, predictable, and unsubtle in its themes, the emotional core of the narrative is deeply resonant. The endearing relationship between Hugh and Diana, characterized by their shared homesickness and Diana's budding humanity, creates a strong emotional investment. Despite a simplistic ('vanilla') protagonist and an unmemorable station computer antagonist (IDUS), poignant character moments help the narrative punch well above its weight.""" .
+
+# 4. Combat Assessment
+ent:Pragmata_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:remote_hacking ,
+                 ent:tile_maze_navigation ,
+                 ent:weak_spot_exposure ,
+                 ent:slow-mo_dodge ,
+                 ent:disposable_guns ,
+                 ent:special_nodes ,
+                 ent:sticky_bombs ,
+                 ent:decoy_gun ,
+                 ent:status_effects ,
+                 ent:weapon_swapping ;
+    pred:positive ent:satisfying_shooting ,
+                  ent:novel_hacking_system ,
+                  ent:delightfully_absurd_damage_numbers ,
+                  ent:euphoric_combat_flow ,
+                  ent:great_combat_rhythm ,
+                  ent:rewarding_multitasking ,
+                  ent:best_feeling_shooter ;
+    pred:negative ent:limited_enemy_variety ,
+                  ent:few_boss_fights ,
+                  ent:tunnel_vision_hazard ,
+                  ent:restrictive_companion_absent_sections ;
+    pred:comparedTo ent:Dead_Space ,
+                    ent:Bayonetta ;
+    pred:summary """Combat in Pragmata is a highly satisfying and fast-paced headliner. It successfully integrates crunchy third-person shooting with a novel hacking system that exposes enemy weak spots through tile-maze navigation. Dodging into slow-mo, swapping disposable weapons, and managing randomized hack nodes create a euphoric rhythm. However, combat is held back by low enemy variety, very few boss fights, the risk of tunnel vision due to the hacking UI, and brief sections where the companion's absence restricts gameplay.""" .
+
+# 5. Systems and Onboarding Assessment
+ent:Pragmata_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:upgradeable_shelter ,
+                 ent:tile_maze_navigation ,
+                 ent:special_nodes ,
+                 ent:upgrade_system ,
+                 ent:weapon_carrying_capacity ;
+    pred:positive ent:accessible_standard_difficulty ,
+                  ent:well_structured_upgrades ,
+                  ent:restful_shelter_mechanics ,
+                  ent:intuitive_hacking_onboarding ;
+    pred:summary """The game features an accessible and well-designed onboarding experience, with mechanics that are easy to learn yet offer satisfying depth. The hacking system is intuitive, and standard difficulty is smooth and never frustrating. Upgrades are satisfying, and the upgradeable shelter provides excellent rest stops to upgrade, restock, and engage in poignant bonding moments.""" .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:Pragmata_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:linear_campaign ,
+                 <https://game-kg.local/entity/New_Game+> ,
+                 ent:endgame_mission_mode ,
+                 ent:Lunatic_difficulty ;
+    pred:positive ent:high_replayability ,
+                  ent:delectable_postgame_challenges ,
+                  ent:speedrun_friendly_design ,
+                  ent:addictive_progression_loop ;
+    pred:negative ent:underwhelming_final_set_piece ;
+    pred:summary """Pragmata's campaign is short, wrapping up in under 10 hours, but it boasts a tight, addictive progression loop and immense replayability. Although the final climactic set piece is underwhelming and fails to match the fun of the preceding chapters, the experience is enriched by a delectable suite of postgame content, including New Game+, an endgame mission mode, and a high skill ceiling perfect for speedrunning.""" .
+
+# 7. Technical Performance Assessment
+ent:Pragmata_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:positive ent:gorgeous_graphics ,
+                  ent:highly_polished_technical_state ;
+    pred:platform ent:PC ;
+    pred:summary """Pragmata is an exceptionally gorgeous and highly polished title. Tested on PC, the game runs smoothly without any reported technical bugs, performance stutters, or graphical glitches, ensuring a highly stable and polished experience.""" .
+
+# 8. Recommendation Assessment
+ent:Pragmata_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:fans_of_Xbox_360-era_shooters ,
+                         ent:fans_of_Capcom_one-offs ,
+                         ent:speedrunners ,
+                         ent:fans_of_stylish_action_games ;
+    pred:notRecommendedFor ent:players_seeking_highly_surprising_or_complex_narratives ;
+    pred:comparedTo ent:Xbox_360-era_linear_third-person_shooters ,
+                    ent:Bayonetta ,
+                    ent:Dead_Space ;
+    pred:summary """Pragmata is highly recommended for speedrunners, enthusiasts of Capcom's experimental one-offs, and fans of stylish, action-packed third-person shooters reminiscent of the Xbox 360 era. Due to its short, manageable length and high skill ceiling, it is exceptionally suited for speedrunning. However, it may not be recommended for players who prioritize deep, complex, or highly unpredictable storylines.""" .

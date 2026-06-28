@@ -1,0 +1,493 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review;
+    pred:reviewOf <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:reviewer ent:Will_Borger.
+
+<https://game-kg.local/entity/Mouse%3A_P.I._for_Hire> a ent:FirstPersonShooter;
+    pred:developer ent:Fumi_Games;
+    pred:hasGenreInfluence ent:old_school_FPSes;
+    pred:genreLabel ent:boomer_shooter, ent:hardboiled_detective_mystery;
+    pred:hasProtagonist ent:Jack_Pepper;
+    pred:hasPlayableCharacter ent:Jack_Pepper;
+    pred:setInLocation ent:Mouseburg;
+    pred:setInWorld ent:world_where_everyone_is_a_mouse;
+    pred:hasLocation ent:hub, <https://game-kg.local/entity/Jack's_office>, ent:local_bar, ent:store, ent:weapon_upgrade_shop, ent:police_station, ent:opera_house, <https://game-kg.local/entity/Tinsel_Bros._Studios>;
+    pred:hasFaction ent:mob, ent:police;
+    pred:hasCharacter ent:Wanda_Fuller, ent:missing_magician, ent:opera_singer, ent:mayoral_candidate, ent:Cheeselegging_Foreman, ent:Maw-Maw;
+    pred:hasCharacterType ent:cartoon_mice;
+    pred:hasEnemyType ent:robot_bosses, ent:baddies, ent:police, ent:mob;
+    pred:hasCollectible ent:newspapers, ent:cash, ent:weapon_upgrade_schematics, ent:baseball_cards;
+    pred:hasItem ent:health_items, ent:safes, ent:fragile_walls, ent:doors_marked_with_a_skull;
+    pred:hasSystem ent:combat, ent:hub, ent:caseboard, ent:investigation, ent:lockpicking, ent:weapon_upgrades, ent:baseball_card_minigame, ent:normal_difficulty, ent:secrets;
+    pred:hasStructure ent:hub-and-level_structure;
+    pred:hasMechanic ent:double_jump, ent:dash, ent:hovering, ent:slide, ent:tail_lockpick, ent:time-limited_locks, ent:limited-move_locks, ent:room_lockdown_encounters, ent:one-shot_safe_rewards;
+    pred:hasPowerUp ent:spinach_power-up;
+    pred:hasNarrativeElement ent:missing_magician_case, ent:larger_conspiracy, <https://game-kg.local/entity/attempt_on_a_mayoral_candidate's_life>, ent:racially_motivated_mouse-on-mouse_violence, ent:bigger_mice_oppressing_smaller_shrews;
+    pred:hasAesthetic ent:noir, <https://game-kg.local/entity/1930s_cartoons>, ent:classic_noir_films, ent:classic_noir_novels, ent:retro-style_FPS;
+    pred:hasReferenceType ent:mouse-cheese_references, ent:old_cartoon_references, ent:video_game_references;
+    pred:hasWritingStyle ent:cheesy_one-liners;
+    pred:hasVisualStyle ent:black_and_white;
+    pred:hasVisualElement ent:black_ichor, ent:white_world;
+    pred:usesArtStyle ent:spritework, <https://game-kg.local/entity/3D_models>;
+    pred:renders ent:reload_animations, ent:random_conversations;
+    pred:estimatedDurationHours "12";
+    pred:hasCampaign ent:campaign;
+    pred:comparedTo ent:Doom, ent:Quake, ent:Looney_Tunes, ent:Tomb_Raider, ent:Indiana_Jones, ent:Conan_the_Barbarian;
+    pred:hasVoiceActor ent:Troy_Baker.
+
+<https://game-kg.local/entity/Mouse%3A_P.I._for_Hire> pred:hasAssessment
+    ent:Mouse_PI_for_Hire_OverallAssessment,
+    ent:Mouse_PI_for_Hire_WorldPresentationAssessment,
+    ent:Mouse_PI_for_Hire_NarrativeCharacterAssessment,
+    ent:Mouse_PI_for_Hire_CombatAssessment,
+    ent:Mouse_PI_for_Hire_SystemsOnboardingAssessment,
+    ent:Mouse_PI_for_Hire_ActivitiesProgressionAssessment,
+    ent:Mouse_PI_for_Hire_PerformanceAssessment,
+    ent:Mouse_PI_for_Hire_RecommendationAssessment.
+
+ent:Fumi_Games a ent:Company;
+    pred:developerOf <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>.
+
+ent:Will_Borger a ent:Reviewer;
+    pred:likesGenre ent:noir;
+    pred:likesNoirType ent:hardboiled_detective, ent:seedy_crime_story, ent:neo_noir, ent:classic_pulp.
+
+ent:Mouseburg a ent:City;
+    pred:partOf ent:world_where_everyone_is_a_mouse;
+    pred:hasNewspaper ent:Mouseburg_Herald;
+    pred:hasLocation <https://game-kg.local/entity/Jack's_office>, ent:local_bar, ent:store, ent:weapon_upgrade_shop, ent:police_station, ent:opera_house, <https://game-kg.local/entity/Tinsel_Bros._Studios>;
+    pred:hasInstitution ent:local_police_department;
+    pred:hasResidentSpecies ent:mice, ent:shrews;
+    pred:hasSocialConflict ent:bigger_mice_oppressing_smaller_shrews.
+
+ent:world_where_everyone_is_a_mouse a ent:World;
+    pred:hasResidentSpecies ent:mice, ent:shrews.
+
+ent:mice a ent:Species;
+    pred:likes ent:cheese.
+
+ent:shrews a ent:Species;
+    pred:relativeSize ent:smaller.
+
+ent:Jack_Pepper a ent:Character;
+    pred:characterRole ent:private_eye, <https://game-kg.local/entity/P.I.>;
+    pred:livesIn ent:Mouseburg;
+    pred:usesWeapon ent:pistol, ent:fists, ent:shotgun, ent:dynamite, ent:James_Gun, ent:Devarnisher;
+    pred:canUseAbility ent:double_jump, ent:dash, ent:spinning_tail, ent:hovering, ent:slide, ent:lockpicking;
+    pred:hasMotivation ent:needs_money;
+    pred:isPortrayedAs <https://game-kg.local/entity/down-on-his-luck_everyman_P.I.>;
+    pred:takesCase ent:missing_magician_case;
+    pred:laughsAt ent:own_joke.
+
+ent:Wanda_Fuller a ent:Character;
+    pred:worksFor ent:Mouseburg_Herald;
+    pred:opensCase ent:missing_magician_case;
+    pred:assignsCaseTo ent:Jack_Pepper.
+
+ent:Mouseburg_Herald a ent:Newspaper;
+    pred:employs ent:Wanda_Fuller;
+    pred:locatedIn ent:Mouseburg.
+
+ent:missing_magician a ent:Character;
+    pred:profession ent:magician.
+
+ent:missing_magician_case a ent:Case;
+    pred:targets ent:missing_magician;
+    pred:assignedTo ent:Jack_Pepper;
+    pred:openedBy ent:Wanda_Fuller;
+    pred:leadsTo ent:larger_conspiracy.
+
+ent:larger_conspiracy pred:includes <https://game-kg.local/entity/attempt_on_a_mayoral_candidate's_life>, ent:racially_motivated_mouse-on-mouse_violence.
+
+<https://game-kg.local/entity/attempt_on_a_mayoral_candidate's_life> a ent:AssassinationAttempt;
+    pred:targets ent:mayoral_candidate.
+
+ent:racially_motivated_mouse-on-mouse_violence a ent:Violence;
+    pred:perpetratedBy ent:bigger_mice;
+    pred:targets ent:smaller_shrews.
+
+ent:bigger_mice_oppressing_smaller_shrews a ent:SocialConflict.
+
+ent:bigger_mice a ent:SpeciesGroup;
+    pred:oppress ent:smaller_shrews.
+
+ent:smaller_shrews a ent:SpeciesGroup.
+
+ent:mayoral_candidate a ent:Character;
+    pred:runsFor ent:mayor.
+
+ent:opera_singer a ent:Character;
+    pred:profession ent:actress;
+    pred:worksAt ent:opera_house.
+
+ent:Cheeselegging_Foreman a ent:Character;
+    pred:isJokedAboutAs ent:mini-boss.
+
+ent:mini-boss a ent:EnemyRole.
+
+ent:Maw-Maw a ent:Character;
+    pred:associatedWith ent:cottage_curds.
+
+ent:Troy_Baker a ent:VoiceActor.
+
+ent:Phillip_Marlowe a ent:DetectiveCharacter;
+    pred:appearsInBooksBy ent:Raymond_Chandler.
+
+ent:Raymond_Chandler a ent:Writer.
+
+ent:Elliot_Chaze a ent:Writer.
+
+ent:Black_Wings_Has_My_Angel a ent:Novel;
+    pred:author ent:Elliot_Chaze;
+    pred:hasNarrativeElement ent:armored_car_robbery.
+
+ent:Looney_Tunes a ent:CartoonSeries.
+
+ent:Young_Frankenstein a ent:Film.
+
+ent:Popeye a ent:Character.
+
+ent:Doom a ent:Game.
+
+ent:Quake a ent:Game.
+
+ent:Tomb_Raider a ent:GameSeries.
+
+ent:Indiana_Jones a ent:FilmSeries.
+
+ent:Conan_the_Barbarian a ent:Character.
+
+ent:old_school_FPSes a ent:GenreInfluence;
+    pred:includes ent:Doom, ent:Quake.
+
+ent:boomer_shooter a ent:GenreLabel.
+
+ent:hardboiled_detective_mystery a ent:GenreLabel.
+
+ent:noir a ent:Genre.
+
+<https://game-kg.local/entity/1930s_cartoons> a ent:AestheticInfluence.
+
+ent:classic_noir_films a ent:AestheticInfluence.
+
+ent:classic_noir_novels a ent:AestheticInfluence.
+
+ent:retro-style_FPS a ent:GenreStyle.
+
+ent:mouse-cheese_references a ent:ReferenceType.
+
+ent:old_cartoon_references a ent:ReferenceType.
+
+ent:video_game_references a ent:ReferenceType.
+
+ent:cheesy_one-liners a ent:WritingStyle.
+
+ent:black_and_white a ent:VisualStyle.
+
+ent:spritework a ent:ArtStyle.
+
+<https://game-kg.local/entity/3D_models> a ent:ArtStyle.
+
+ent:cartoon_mice a ent:CharacterType.
+
+ent:hardboiled_detective a ent:NoirType.
+
+ent:seedy_crime_story a ent:NoirType.
+
+ent:neo_noir a ent:NoirType.
+
+ent:classic_pulp a ent:NoirType.
+
+ent:private_eye a ent:DetectiveRole.
+
+<https://game-kg.local/entity/P.I.> a ent:DetectiveRole.
+
+ent:mayor a ent:Role.
+
+<https://game-kg.local/entity/Jack's_office> a ent:Office;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub.
+
+ent:local_bar a ent:Bar;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub.
+
+ent:store a ent:Store;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub.
+
+ent:weapon_upgrade_shop a ent:Shop;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub;
+    pred:provides ent:weapon_upgrades.
+
+ent:police_station a ent:Location;
+    pred:locatedIn ent:Mouseburg.
+
+ent:opera_house a ent:Location;
+    pred:locatedIn ent:Mouseburg.
+
+<https://game-kg.local/entity/Tinsel_Bros._Studios> a ent:Studio;
+    pred:locatedIn ent:Mouseburg;
+    pred:containsFaction ent:mob.
+
+ent:hub a ent:Hub;
+    pred:includes <https://game-kg.local/entity/Jack's_office>, ent:local_bar, ent:store, ent:weapon_upgrade_shop.
+
+ent:pistol a ent:Weapon.
+
+ent:fists a ent:Weapon;
+    pred:partOf ent:Jack_Pepper.
+
+ent:shotgun a ent:Weapon;
+    pred:comparedTo ent:popgun;
+    pred:soundsLike <https://game-kg.local/entity/kid's_toy>.
+
+ent:dynamite a ent:Explosive.
+
+ent:James_Gun a ent:Weapon;
+    pred:equivalentTo ent:Tommy_gun.
+
+ent:Tommy_gun a ent:Weapon.
+
+ent:Devarnisher a ent:Weapon;
+    pred:fires ent:glue-like_substance, <https://game-kg.local/entity/Elmer's_glue>;
+    pred:effectOnEnemies ent:melts_flesh_from_bones;
+    pred:leavesBehind ent:skeleton.
+
+ent:glue-like_substance a ent:Substance;
+    pred:resembles <https://game-kg.local/entity/Elmer's_glue>.
+
+<https://game-kg.local/entity/Elmer's_glue> a ent:Substance.
+
+ent:skeleton a ent:Remains.
+
+ent:black_ichor a ent:Substance.
+
+ent:white_world a ent:VisualSetting.
+
+ent:popgun a ent:ToyWeapon.
+
+<https://game-kg.local/entity/kid's_toy> a ent:Toy.
+
+ent:double_jump a ent:MovementAbility.
+
+ent:dash a ent:MovementAbility.
+
+ent:hovering a ent:MovementAbility.
+
+ent:slide a ent:MovementAbility.
+
+ent:spinning_tail a ent:MovementAbility;
+    pred:enables ent:hovering.
+
+ent:tail a ent:BodyPart;
+    pred:partOf ent:Jack_Pepper.
+
+ent:lockpick a ent:Tool.
+
+ent:tail_lockpick a ent:Mechanic;
+    pred:usesBodyPart ent:tail;
+    pred:usesToolRole ent:lockpick;
+    pred:appliesTo ent:safes.
+
+ent:time-limited_locks a ent:LockConstraint.
+
+ent:limited-move_locks a ent:LockConstraint.
+
+ent:safes pred:canContain ent:good_stuff.
+
+ent:good_stuff a ent:Reward.
+
+ent:fragile_walls pred:canBe ent:blown_up.
+
+ent:doors_marked_with_a_skull pred:isEnterable "false".
+
+ent:combat a ent:System;
+    pred:carriesToEndOf ent:campaign.
+
+ent:campaign a ent:Campaign;
+    pred:durationHours "12".
+
+ent:normal_difficulty a ent:DifficultyLevel.
+
+ent:health_items pred:availability ent:generous.
+
+ent:caseboard a ent:InvestigationSystem;
+    pred:usedBy ent:Jack_Pepper;
+    pred:stores ent:clues;
+    pred:pins ent:clues;
+    pred:leadsTo ent:automatic_destination_deduction.
+
+ent:clues a ent:Evidence.
+
+ent:baseball_card_minigame a ent:Minigame;
+    pred:locatedIn ent:local_bar;
+    pred:playedAt ent:local_bar;
+    pred:uses ent:players, ent:abilities;
+    pred:hasPhase ent:pitching, ent:batting;
+    pred:objective ent:score_runs.
+
+ent:players a ent:CardType;
+    pred:canAppearIn ent:baseball_card_minigame.
+
+ent:abilities a ent:CardType;
+    pred:canAppearIn ent:baseball_card_minigame.
+
+ent:pitching a ent:BaseballPhase.
+
+ent:batting a ent:BaseballPhase.
+
+ent:score_runs a ent:Objective.
+
+ent:weapon_upgrade_schematics a ent:Collectible;
+    pred:usedFor ent:weapon_upgrades.
+
+ent:newspapers a ent:Collectible.
+
+ent:cash a ent:Collectible.
+
+ent:baseball_cards a ent:Collectible;
+    pred:usedIn ent:baseball_card_minigame.
+
+ent:spinach_power-up a ent:PowerUp;
+    pred:grants ent:Popeye_arms.
+
+ent:Popeye_arms a ent:PowerUpEffect;
+    pred:inspiredBy ent:Popeye.
+
+ent:steamboat_named_Willie a ent:Reference.
+
+ent:robot_boss_fights a ent:EncounterSequence;
+    pred:count "3";
+    pred:involves ent:Jack_Pepper;
+    pred:followsPattern ent:rule_of_three.
+
+ent:rule_of_three a ent:NarrativePattern.
+
+ent:robot_bosses a ent:EnemyType.
+
+ent:room_lockdown_encounters pred:endsWhen ent:all_baddies_are_dead;
+    pred:throwsAtPlayer ent:baddies.
+
+ent:all_baddies_are_dead a ent:EncounterEndState.
+
+ent:baddies a ent:EnemyType.
+
+ent:local_police_department a ent:Institution;
+    pred:locatedIn ent:Mouseburg;
+    pred:associatedWith ent:police.
+
+ent:police a ent:Faction.
+
+ent:mob a ent:Faction.
+
+ent:police_station_scenario pred:location ent:police_station;
+    pred:involves ent:Jack_Pepper, ent:local_police_department;
+    pred:includesAction ent:breaking_into_police_station, ent:slaughtering_police_en_masse;
+    pred:followedBy ent:Jack_Pepper_goes_about_his_day.
+
+ent:opera_house_scenario pred:location ent:opera_house;
+    pred:involves ent:Jack_Pepper, ent:opera_singer, ent:mayoral_candidate;
+    pred:includesEvent ent:opera_house_fire;
+    pred:includesAction ent:Jack_Pepper_burns_down_opera_house, ent:Jack_Pepper_shoots_opera_singer;
+    pred:includesQuestion ent:whether_opera_singer_dies, ent:whether_actress_is_left_unconscious_in_burning_building.
+
+ent:opera_house_fire a ent:Event.
+
+<https://game-kg.local/entity/Tinsel_Bros._Studios_sequence> pred:location <https://game-kg.local/entity/Tinsel_Bros._Studios>;
+    pred:involves ent:Jack_Pepper;
+    pred:includesAction ent:eradicating_mob.
+
+ent:lady_mouse a ent:Character;
+    pred:hasVoice ent:sultry_voice;
+    pred:describedAs ent:gorgonzola_piccante_slapped_on_a_mozzarella_platter.
+
+ent:sultry_voice a ent:VoiceQuality.
+
+ent:gorgonzola_piccante a ent:Cheese.
+
+ent:mozzarella_platter a ent:Food.
+
+ent:cottage_curds a ent:Food.
+
+ent:cheeselegger a ent:VillainLabel.
+
+ent:moldy_cheese a ent:Food.
+
+ent:bad_guy a ent:CharacterRole;
+    pred:called ent:cheeselegger.
+
+# 1. Overall Experience Assessment
+ent:Mouse_PI_for_Hire_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:gorgeous_presentation, ent:solid_retro_fps_combat, ent:stylish_movement, ent:highly_enjoyable_baseball_card_minigame, ent:charming_visual_details ;
+    pred:negative ent:ludonarrative_dissonance, ent:overly_referential_writing, ent:automated_investigation, ent:weak_weapon_impact, ent:repetitive_encounter_design, ent:jarring_lockpicking_inconsistency ;
+    pred:mixedQuality ent:haphazard_marriage_of_genres, ent:surface-level_fps_enjoyment_without_thinking ;
+    pred:comparedTo ent:Doom, ent:Quake, ent:Looney_Tunes, ent:Tomb_Raider, ent:Indiana_Jones, ent:Conan_the_Barbarian ;
+    pred:summary "Mouse: P.I. for Hire is an amusing and visually gorgeous boomer shooter that nails its 1930s cartoon and noir aesthetics, offering satisfying core shooting and a fun baseball card minigame. However, it suffers from a major thematic incoherence and ludonarrative dissonance where the fast-paced, high-body-count gameplay directly contradicts its serious detective narrative. The experience is further weighed down by overly referential writing, automated investigation mechanics, weak weapon audio, repetitive level layouts, and inconsistent minigame difficulty, resulting in a game that works on a superficial level but falls apart under closer inspection." .
+
+# 2. World and Presentation Assessment
+ent:Mouse_PI_for_Hire_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:absolutely_gorgeous_visuals, ent:black_and_white_art_style, ent:blend_of_spritework_and_3D_models, ent:stylish_reload_animations, ent:charming_visual_details, ent:admirable_voice_acting ;
+    pred:negative ent:weak_shotgun_audio ;
+    pred:summary "The visual presentation of Mouse: P.I. for Hire is outstanding, showcasing an absolutely gorgeous black-and-white aesthetic that blends 2D spritework and 3D models. The game is dressed to the nines with stylish reload animations, random ambient conversations, and highly appealing 1930s cartoon art. The voice acting, led by Troy Baker, is admirable, though the audio design is slightly undercut by a weak shotgun kick that sounds like a popgun." .
+
+# 3. Narrative and Characters Assessment
+ent:Mouse_PI_for_Hire_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:negative ;
+    pred:positive ent:solid_detective_premise, ent:requisite_twists_and_turns ;
+    pred:negative ent:overly_referential_writing, ent:painfully_constant_cheese_jokes, ent:severe_ludonarrative_dissonance, ent:walking_catastrophe_protagonist, ent:poorly_integrated_violence, ent:unresolved_character_scenarios, ent:contradictory_financial_motivation ;
+    pred:observation ent:everyone_is_a_mouse, ent:bigger_mice_oppress_smaller_shrews, ent:missing_magician_case, ent:mayoral_candidate_conspiracy, ent:massive_body_count ;
+    pred:comparedTo ent:Raymond_Chandler, ent:Elliot_Chaze, ent:Young_Frankenstein, ent:Looney_Tunes, ent:Black_Wings_Has_My_Angel, ent:Phillip_Marlowe ;
+    pred:summary "The narrative and characters are heavily criticized due to severe ludonarrative dissonance and a mismatch between the game's noir aspirations and its violent, comical action. While the core detective conspiracy starts solid and has standard twists, the writing is overly referential, constant cheese puns quickly become tiresome, and Jack Pepper is characterized as a mass murderer rather than an everyman. Crucial plot points, like the police station massacre and burning the opera house, are handled with zero narrative accountability, contrasting poorly with classic noir works like Raymond Chandler's books or Black Wings Has My Angel." .
+
+# 4. Combat Assessment
+ent:Mouse_PI_for_Hire_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:pistol, ent:fists, ent:shotgun, ent:dynamite, ent:James_Gun, ent:Devarnisher, ent:double_jump, ent:dash, ent:hovering, ent:slide, ent:room_lockdown_encounters ;
+    pred:positive ent:feels_good_to_play, ent:stylish_movement_abilities, ent:satisfying_core_shooting, ent:unique_weapons ;
+    pred:negative ent:weak_weapon_impact, ent:unrealistic_enemy_spawn_doors, ent:repetitive_room_lockdown_encounters, ent:lack_of_combat_challenge ;
+    pred:comparedTo ent:Doom, ent:Quake ;
+    pred:summary "The retro FPS combat feels generally good and features satisfying core shooting, stylish movement mechanics (double jump, dash, slide, tail hovering), and unique weapons like the skeleton-melting Devarnisher. However, combat is held back by weak weapon feedback—particularly a shotgun that sounds like a toy—and a repetitive encounter design that frequently locks players in rooms, alongside generic enemy spawns out of non-interactive skull doors and a lack of challenge due to generous health drops." .
+
+# 5. Systems and Onboarding Assessment
+ent:Mouse_PI_for_Hire_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:negative ;
+    pred:feature ent:tail_lockpick, ent:caseboard, ent:investigation ;
+    pred:positive ent:accessible_clue_organization ;
+    pred:negative ent:jarring_lockpicking_inconsistency, ent:fully_automated_investigation, ent:lack_of_onboarding_agency ;
+    pred:summary "The gameplay systems are poorly integrated and lack player agency. The detective investigation system is completely automated; clues are pinned to a caseboard and Jack immediately intuits the next destination without any player involvement, robbing the experience of detective fantasy. The tail-lockpicking system is also highly inconsistent, alternating jarringly between strict time limits and trivial, brainless puzzles." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:Mouse_PI_for_Hire_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:hub, ent:hub-and-level_structure, ent:weapon_upgrades, ent:baseball_card_minigame, ent:secrets ;
+    pred:positive ent:highly_enjoyable_baseball_card_minigame, ent:abundant_secrets_to_find, ent:solid_hub-and-level_structure ;
+    pred:negative ent:repetitive_level_progression ;
+    pred:summary "Progression and side activities are a mixed bag but have strong highlights. The hub-and-level structure works well, and searching for secrets like newspapers, cash, and schematics provides classic boomer shooter fun. The absolute highlight is the baseball card minigame in the bar, which is highly entertaining and features engaging strategic card play. However, main level progression can feel repetitive with predictable level transitions." .
+
+# 7. Technical Performance Assessment
+ent:Mouse_PI_for_Hire_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:platform ent:PC ;
+    pred:positive ent:no_game-breaking_issues ;
+    pred:summary "The game runs smoothly on PC without any technical issues, crashes, or major performance complaints reported by the reviewer, ensuring a stable playthrough of the 12-hour campaign." .
+
+# 8. Recommendation Assessment
+ent:Mouse_PI_for_Hire_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:mixed ;
+    pred:recommendedFor ent:boomer_shooter_fans, ent:players_seeking_superficial_shooting_fun, ent:fans_of_1930s_cartoon_aesthetics ;
+    pred:notRecommendedFor ent:players_seeking_compelling_detective_stories, ent:players_annoyed_by_constant_cheese_puns, ent:players_who_dislike_ludonarrative_dissonance ;
+    pred:summary "Mouse: P.I. for Hire is a mixed recommendation. It is recommended for fans of retro boomer shooters and 1930s cartoon aesthetics who want lighthearted, visually stunning shooting fun and do not mind a mindless, superficial experience. It is not recommended for players looking for a serious detective story, meaningful noir writing, or players easily irritated by endless cheese jokes and severe narrative-gameplay inconsistencies." .

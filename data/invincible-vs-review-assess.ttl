@@ -1,0 +1,324 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+# --- LAYER 1: DIRECT FACTUAL TRIPLES ---
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Invincible_VS .
+ent:article1 pred:reviewer ent:Shawn_McDowell .
+ent:article1 pred:publication ent:Giant_Bomb .
+ent:article1 pred:publicationDate "April 30, 2026" .
+ent:article1 pred:reviewScore "3.5 out of 5 stars" .
+
+ent:Invincible_VS a ent:FightingGame .
+ent:Invincible_VS pred:subgenre ent:TagTeamFighter .
+ent:Invincible_VS pred:basedOn ent:Invincible_IP .
+ent:Invincible_VS pred:developer ent:Quarter_Up .
+ent:Invincible_VS pred:hasCombatSystem <https://game-kg.local/entity/3v3_combat_system> .
+ent:Invincible_VS pred:hasPlane <https://game-kg.local/entity/2D_plane> .
+ent:Invincible_VS pred:hasFocus ent:tagging_between_characters .
+ent:Invincible_VS pred:hasFocus ent:combo_extension .
+ent:Invincible_VS pred:hasMode ent:story_mode .
+ent:Invincible_VS pred:hasMode ent:arcade_mode .
+ent:Invincible_VS pred:hasMode ent:online_matches .
+ent:Invincible_VS pred:hasMode ent:standard_matches .
+ent:Invincible_VS pred:hasMode ent:multiplayer .
+ent:Invincible_VS pred:hasMode ent:single-player .
+ent:Invincible_VS pred:hasSystem ent:combo_meter .
+ent:Invincible_VS pred:hasSystem ent:Active_Tag .
+ent:Invincible_VS pred:hasSystem ent:pushblocking .
+ent:Invincible_VS pred:hasSystem ent:Heroic_Strike .
+ent:Invincible_VS pred:hasSystem ent:Counter_Tags .
+ent:Invincible_VS pred:hasSystem ent:Assist_Breakers .
+ent:Invincible_VS pred:hasSystem ent:Boost_gauge .
+ent:Invincible_VS pred:hasSystem ent:simplified_control_scheme .
+ent:Invincible_VS pred:hasSystem ent:motion_control_scheme .
+ent:Invincible_VS pred:hasSystem ent:tutorial .
+ent:Invincible_VS pred:hasSystem ent:online_leaderboard .
+ent:Invincible_VS pred:hasPresentationFeature ent:original_animation .
+ent:Invincible_VS pred:hasPresentationFeature ent:Spider-Verse-esque_art_direction .
+ent:Invincible_VS pred:hasPresentationFeature ent:soundtrack .
+ent:Invincible_VS pred:hasPresentationFeature ent:voice_acting .
+ent:Invincible_VS pred:hasPresentationFeature ent:personalized_voice_lines .
+ent:Invincible_VS pred:hasPresentationFeature ent:character_banter .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Invincible .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Atom_Eve .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Bulletproof .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Omni-Man .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Thula .
+ent:Invincible_VS pred:hasPriceUSD "50" .
+ent:Invincible_VS pred:priceCategory ent:slightly_budget-priced .
+ent:Invincible_VS pred:playerModeFocus ent:competition .
+ent:Invincible_VS pred:targetAudience ent:FGC .
+ent:Invincible_VS pred:targetAudience ent:tournament_players .
+ent:Invincible_VS pred:targetAudience ent:new_players .
+ent:Invincible_VS pred:targetAudience ent:hardcore_players .
+ent:Invincible_VS pred:targetAudience ent:casual_players .
+ent:Invincible_VS pred:targetAudience ent:Offline_Warriors .
+ent:Invincible_VS pred:comparedTo <https://game-kg.local/entity/Marvel_vs._Capcom> .
+ent:Invincible_VS pred:comparedTo ent:Dragon_Ball_FighterZ .
+ent:Invincible_VS pred:comparedTo ent:Killer_Instinct_2013 .
+ent:Invincible_VS pred:comparedTo ent:Street_Fighter .
+ent:Invincible_VS pred:comparedTo ent:Marvel_Tokon .
+
+ent:Invincible_IP a ent:IP .
+ent:Invincible_IP pred:hasMedium ent:television_show .
+ent:Invincible_IP pred:hasMedium ent:comic .
+
+ent:Quarter_Up a ent:Company .
+ent:Quarter_Up pred:developerOf ent:Invincible_VS .
+ent:Quarter_Up pred:hasStaffFrom ent:Killer_Instinct_2013 .
+
+ent:Killer_Instinct_2013 a ent:FightingGame .
+ent:Killer_Instinct_2013 pred:releaseYear "2013" .
+ent:Killer_Instinct_2013 pred:hasMechanicInfluence ent:combo_meter .
+ent:Killer_Instinct_2013 pred:hasMechanicInfluence ent:combo_glue .
+
+<https://game-kg.local/entity/Marvel_vs._Capcom> a ent:FightingGameSeries .
+
+<https://game-kg.local/entity/Marvel_vs._Capcom_2> a ent:FightingGame .
+<https://game-kg.local/entity/Marvel_vs._Capcom_2> pred:knownFor ent:broken_mechanics .
+
+ent:Dragon_Ball_FighterZ a ent:FightingGame .
+
+ent:Marvel_Tokon a ent:FightingGame .
+
+ent:Street_Fighter a ent:FightingGameSeries .
+
+ent:Invincible a ent:Character .
+ent:Invincible pred:hasLevel3SuperLine "Just fucking die!!!" .
+
+ent:Atom_Eve a ent:Character .
+
+ent:Bulletproof a ent:Character .
+
+ent:Omni-Man a ent:Character .
+
+ent:Thula a ent:Character .
+
+ent:Ella a ent:Character .
+
+ent:Aleks_Le a ent:VoiceActor .
+ent:Aleks_Le pred:voicesCharacter ent:Invincible .
+
+<https://game-kg.local/entity/3v3_combat_system> a ent:CombatSystem .
+<https://game-kg.local/entity/3v3_combat_system> pred:teamSize "3" .
+<https://game-kg.local/entity/3v3_combat_system> pred:playedOn <https://game-kg.local/entity/2D_plane> .
+<https://game-kg.local/entity/3v3_combat_system> pred:uses ent:tagging_between_characters .
+<https://game-kg.local/entity/3v3_combat_system> pred:uses ent:combo_extension .
+
+ent:combo_meter a ent:System .
+ent:combo_meter pred:inspiredBy ent:Killer_Instinct_2013 .
+ent:combo_meter pred:fillsWhen ent:hits_land .
+ent:combo_meter pred:causesWhenFull ent:combo_fallout .
+ent:combo_meter pred:decreasedBy ent:Active_Tag .
+ent:combo_meter pred:encourages ent:whole_team_usage .
+
+ent:Active_Tag a ent:System .
+ent:Active_Tag pred:usedFor ent:tagging_mid-combo .
+ent:Active_Tag pred:usedFor ent:combo_extension .
+ent:Active_Tag pred:decreases ent:combo_meter .
+ent:Active_Tag pred:causes ent:incoming_character_homes_in_on_opponent .
+
+ent:pushblocking a ent:DefensiveOption .
+ent:pushblocking pred:effect ent:shove_opponent_away .
+
+ent:Heroic_Strike a ent:DefensiveOption .
+ent:Heroic_Strike pred:availability ent:while_blocking .
+ent:Heroic_Strike pred:similarTo ent:Focus_Attacks .
+ent:Heroic_Strike pred:similarTo ent:Drive_Impacts .
+ent:Heroic_Strike pred:usedFor ent:retaliation .
+
+ent:Focus_Attacks pred:appearsIn ent:Street_Fighter .
+
+ent:Drive_Impacts pred:appearsIn ent:Street_Fighter .
+
+ent:Counter_Tags a ent:DefensiveOption .
+ent:Counter_Tags pred:usedFor ent:parry_Active_Tag .
+ent:Counter_Tags pred:effect ent:cut_combo_short .
+
+ent:Assist_Breakers a ent:DefensiveOption .
+ent:Assist_Breakers a ent:ComboBreakerEquivalent .
+ent:Assist_Breakers pred:costs ent:Boost_gauge .
+ent:Assist_Breakers pred:converts ent:benched_character_health .
+ent:Assist_Breakers pred:creates ent:recoverable_health .
+ent:Assist_Breakers pred:effect ent:rescue_lead_character .
+
+ent:Boost_gauge a ent:Meter .
+ent:Boost_gauge pred:usedFor ent:EX_moves .
+ent:Boost_gauge pred:spentBy ent:Assist_Breakers .
+
+ent:simplified_control_scheme a ent:ControlScheme .
+ent:simplified_control_scheme pred:status ent:default .
+ent:simplified_control_scheme pred:inputFocus ent:pad-centric .
+
+ent:motion_control_scheme a ent:ControlScheme .
+ent:motion_control_scheme pred:status ent:optional .
+ent:motion_control_scheme pred:supportsInput ent:Z_motion .
+
+ent:story_mode a ent:GameMode .
+ent:story_mode pred:hasOriginalAnimationMinutes "25" .
+ent:story_mode pred:animationStyle <https://game-kg.local/entity/3D_animation> .
+ent:story_mode pred:intersperses ent:playable_fights .
+ent:story_mode pred:durationHours "a little over an hour" .
+ent:story_mode pred:reviewerPlaythroughMinutes "90" .
+ent:story_mode pred:scenarioType ent:what-if_scenario .
+ent:story_mode pred:marketedAs "like watching an episode of the television show" .
+
+ent:arcade_mode a ent:GameMode .
+ent:arcade_mode pred:structure ent:traditional_ladder-style_experience .
+ent:arcade_mode pred:hasOpponentType ent:computer-controlled_teams .
+ent:arcade_mode pred:hasScoring ent:point_system .
+ent:arcade_mode pred:hasLeaderboard ent:online_leaderboard .
+ent:arcade_mode pred:hasReward ent:short_barely-animated_cutscene .
+ent:arcade_mode pred:lacksFeature ent:lead-in_stories .
+ent:arcade_mode pred:lacksFeature ent:custom_between-fight_interactions .
+
+ent:single-player a ent:PlayerMode .
+ent:single-player pred:includes ent:story_mode .
+ent:single-player pred:includes ent:arcade_mode .
+
+ent:multiplayer a ent:PlayerMode .
+ent:multiplayer pred:hasCore <https://game-kg.local/entity/3v3_combat_system> .
+
+ent:FGC a ent:Community .
+ent:FGC pred:fullName ent:Fighting_Game_Community .
+ent:FGC pred:associatedWith ent:fighting_games .
+
+ent:Offline_Warriors a ent:AudienceSegment .
+ent:Offline_Warriors pred:preference ent:offline_play .
+
+ent:Invincible_television_show a ent:TVSeries .
+
+# --- LAYER 2: CONSOLIDATED FACET ASSESSMENTS ---
+
+ent:Invincible_VS pred:hasAssessment ent:Invincible_VS_OverallAssessment ,
+                                     ent:Invincible_VS_WorldPresentationAssessment ,
+                                     ent:Invincible_VS_NarrativeCharacterAssessment ,
+                                     ent:Invincible_VS_CombatAssessment ,
+                                     ent:Invincible_VS_SystemsOnboardingAssessment ,
+                                     ent:Invincible_VS_ActivitiesProgressionAssessment ,
+                                     ent:Invincible_VS_PerformanceAssessment ,
+                                     ent:Invincible_VS_RecommendationAssessment .
+
+ent:Invincible_VS_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:mixedQuality ent:torn_overall_reaction ,
+                      ent:two_distinct_halves_uneven_whole ,
+                      ent:double-edged_sword_FGC_focus ;
+    pred:positive ent:incredibly_fun_core_fighting_game ,
+                  ent:brilliantly_flashy_presentation ;
+    pred:negative ent:thin_single-player_offerings ,
+                  ent:un-creamy_center_value_proposition ;
+    pred:summary """Shawn McDowell is deeply torn on Invincible VS, describing it as an uneven whole of two distinct halves: an incredibly fun, satisfying, and brilliantly flashy core tag team fighting game developed by KI (2013) veterans, contrasted against disappointingly thin single-player content and a barebones tutorial that leave casual offline players wanting. It functions as a double-edged sword that serves the FGC well but struggles as a complete consumer product at its $50 price point.""" .
+
+ent:Invincible_VS_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:feature ent:original_animation ,
+                 ent:Spider-Verse-esque_art_direction ,
+                 ent:soundtrack ,
+                 ent:voice_acting ,
+                 ent:personalized_voice_lines ,
+                 ent:character_banter ;
+    pred:positive ent:beautiful_art_direction ,
+                  ent:Spider-Verse-esque_art_style ,
+                  ent:bumpin_soundtrack ,
+                  ent:excellent_voice_acting ,
+                  ent:personalized_voice_lines ,
+                  ent:character_banter ,
+                  ent:Aleks_Le_voice_performance ;
+    pred:comparedTo ent:Invincible_television_show ;
+    pred:summary """The game's presentation is overwhelmingly fantastic and brilliantly flashy. It features beautiful Spider-Verse-esque art direction that is arguably more appealing than the television show itself, an energetic and melodic electronic soundtrack, and excellent voice acting across the board (most notably Aleks Le's delivery of Invincible's level 3 super line). The extensive personalized voice lines and character banter successfully spark interest in the relationships and world of Invincible.""" .
+
+ent:Invincible_VS_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:negative ;
+    pred:observation ent:reviewer_not_fan_of_IP ,
+                     ent:what-if_scenario_story_mode ,
+                     ent:marketed_as_watching_an_episode ,
+                     ent:character_lore_explanations_arcade ;
+    pred:positive ent:personalized_character_banter_relationships ;
+    pred:negative ent:incomplete_singular_episode_story ,
+                  ent:boring_misunderstanding_what-if_scenario ,
+                  ent:hollow_narrative_feeling ,
+                  ent:obvious_character_statements_arcade_endings ,
+                  ent:lack_of_character_lore_depth ;
+    pred:summary """While the personalized banter between characters successfully builds interest in the relationships and world of Invincible, the actual narrative content is a major letdown. The story mode's singular, what-if scenario relies on a boring 'big misunderstanding' trope that feels incomplete and leaves a hollow feeling rather than driving interest in the IP. Furthermore, the arcade mode endings consist of uninspired, obvious statements of hero/villain status that fail to provide any meaningful character lore for fans.""" .
+
+ent:Invincible_VS_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature <https://game-kg.local/entity/3v3_combat_system> ,
+                 ent:Active_Tag ,
+                 ent:combo_meter ,
+                 ent:high-damage_attacks ,
+                 ent:Heroic_Strike ,
+                 ent:Assist_Breakers ,
+                 ent:Counter_Tags ,
+                 ent:pushblocking ;
+    pred:positive ent:incredibly_fun_core_combat ,
+                  ent:smart_tag_team_formula_twists ,
+                  ent:combo_fallout_prevention ,
+                  ent:homing_active_tag_combo_extension ,
+                  ent:encourages_whole_team_usage ,
+                  ent:satisfying_tag_fighter_focus ,
+                  ent:smart_defensive_options ,
+                  ent:prevents_uncontrollable_chaos ,
+                  ent:competitive_depth_for_hardcore_players ,
+                  ent:combo_meter_chicken_depth ;
+    pred:comparedTo <https://game-kg.local/entity/Marvel_vs._Capcom> ,
+                    ent:Dragon_Ball_FighterZ ,
+                    ent:Killer_Instinct_2013 ,
+                    ent:Street_Fighter ,
+                    ent:Marvel_Tokon ;
+    pred:summary """The core 3v3 tag team combat on a 2D plane is brilliantly designed and incredibly fun, representing a satisfying double-down on the subgenre's team-focused appeal. It smartly implements twists that address classic tag-fighter issues, such as a Killer Instinct-inspired combo meter that prevents players from getting stuck in long combos, and an Active Tag mechanic with homing 'glue' that facilitates smooth character transitions and whole-team play. Additionally, the combat features excellent competitive depth through defensive mechanics like pushblocking, armored Heroic Strikes, Counter Tags, and Assist Breakers, keeping the chaotic speed balanced without sacrificing hardcore complexity.""" .
+
+ent:Invincible_VS_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:simplified_control_scheme ,
+                 ent:motion_control_scheme ,
+                 ent:tutorial ;
+    pred:positive ent:accessible_to_newcomers ,
+                  ent:easy_flashy_offensive_strings ,
+                  ent:optional_motion_scheme_preserves_muscle_memory ,
+                  ent:welcomes_everyone ;
+    pred:negative ent:barebones_button-only_tutorial ,
+                  ent:throws_players_into_the_deep_end ;
+    pred:summary """Onboarding is a mixed bag. The game makes outstanding strides in mechanical accessibility by offering a simplified, pad-centric control scheme as the default—allowing newcomers to easily perform flashy combos and rewarding defense—while keeping an optional motion control scheme (supporting traditional Z-motions) to satisfy veterans. However, the game fails to provide a gradual onboarding experience, offering only a basic tutorial that simply explains button mappings before throwing players directly into the deep end of the complex combat systems.""" .
+
+ent:Invincible_VS_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:negative ;
+    pred:feature ent:story_mode ,
+                 ent:arcade_mode ,
+                 ent:online_leaderboard ,
+                 ent:standard_matches ;
+    pred:positive ent:gorgeous_story_mode_animation ;
+    pred:negative ent:thin_single-player_offerings ,
+                  ent:very_short_story_mode_duration ,
+                  ent:overly_traditional_arcade_mode ,
+                  ent:disappointing_barely-animated_arcade_endings ,
+                  ent:lacks_lead-in_stories_and_custom_interactions ,
+                  ent:nothing_to_do_offline_but_cpu_rematches ;
+    pred:comparedTo ent:Street_Fighter ;
+    pred:summary """The single-player and offline activities are disappointingly thin and lack depth. The main story mode features gorgeous, action-packed 3D animation, but is extremely short, lasting just over an hour (90 minutes for the reviewer). Arcade mode is an overly traditional, barebones ladder that lacks lead-in stories or custom between-fight interactions, rewarding players with disappointing, barely-animated cutscene endings. Casual offline players are ultimately left with very little to do besides repetitive standard matches against the CPU.""" .
+
+ent:Invincible_VS_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:positive ent:gorgeous_3D_animation_performance ;
+    pred:summary """While specific technical performance metrics or platforms were not detailed in the review, the visual execution is described as gorgeous, action-packed, and highly polished, with high-quality 3D animations running smoothly.""" .
+
+ent:Invincible_VS_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:mixed ;
+    pred:recommendedFor ent:FGC ,
+                         ent:tournament_players ,
+                         ent:hardcore_players ;
+    pred:notRecommendedFor ent:Offline_Warriors ,
+                            ent:casual_players ,
+                            ent:hardcore_Invincible_fans ;
+    pred:summary """The game is a double-edged sword. It is highly recommended for members of the Fighting Game Community (FGC), tournament players, and hardcore fighting game fans who will appreciate the deep competitive mechanics and fun 3v3 tag team combat. However, it is not recommended for 'Offline Warriors,' casual players, or hardcore Invincible fans who are looking for rich single-player content, character lore, or a meaningful gateway to the IP, as the offline offerings are extremely sparse and unlikely to justify the $50 price tag for them.""" .

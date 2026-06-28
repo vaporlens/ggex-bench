@@ -1,0 +1,623 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review;
+    pred:reviewOf <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:reviewer ent:Will_Borger;
+    pred:claims ent:claim1, ent:claim2, ent:claim3, ent:claim4, ent:claim5, ent:claim6, ent:claim7, ent:claim8, ent:claim9, ent:claim10, ent:claim11, ent:claim12, ent:claim13, ent:claim14, ent:claim15, ent:claim16, ent:claim17, ent:claim18, ent:claim19, ent:claim20, ent:claim21, ent:claim22, ent:claim23, ent:claim24, ent:claim25, ent:claim26, ent:claim27, ent:claim28, ent:claim29, ent:claim30, ent:claim31, ent:claim32, ent:claim33, ent:claim34, ent:claim35, ent:claim36, ent:claim37, ent:claim38, ent:claim39, ent:claim40, ent:claim41, ent:claim42, ent:claim43, ent:claim44, ent:claim45, ent:claim46, ent:claim47, ent:claim48, ent:claim49, ent:claim50, ent:claim51, ent:claim52, ent:claim53, ent:claim54, ent:claim55, ent:claim56, ent:claim57, ent:claim58, ent:claim59, ent:claim60, ent:claim61, ent:claim62, ent:claim63, ent:claim64, ent:claim65, ent:claim66, ent:claim67, ent:claim68, ent:claim69, ent:claim70, ent:claim71, ent:claim72, ent:claim73.
+<https://game-kg.local/entity/Mouse%3A_P.I._for_Hire> a ent:FirstPersonShooter;
+    pred:developer ent:Fumi_Games;
+    pred:hasGenreInfluence ent:old_school_FPSes;
+    pred:genreLabel ent:boomer_shooter, ent:hardboiled_detective_mystery;
+    pred:hasProtagonist ent:Jack_Pepper;
+    pred:hasPlayableCharacter ent:Jack_Pepper;
+    pred:setInLocation ent:Mouseburg;
+    pred:setInWorld ent:world_where_everyone_is_a_mouse;
+    pred:hasLocation ent:hub, <https://game-kg.local/entity/Jack's_office>, ent:local_bar, ent:store, ent:weapon_upgrade_shop, ent:police_station, ent:opera_house, <https://game-kg.local/entity/Tinsel_Bros._Studios>;
+    pred:hasFaction ent:mob, ent:police;
+    pred:hasCharacter ent:Wanda_Fuller, ent:missing_magician, ent:opera_singer, ent:mayoral_candidate, ent:Cheeselegging_Foreman, ent:Maw-Maw;
+    pred:hasCharacterType ent:cartoon_mice;
+    pred:hasEnemyType ent:robot_bosses, ent:baddies, ent:police, ent:mob;
+    pred:hasCollectible ent:newspapers, ent:cash, ent:weapon_upgrade_schematics, ent:baseball_cards;
+    pred:hasItem ent:health_items, ent:safes, ent:fragile_walls, ent:doors_marked_with_a_skull;
+    pred:hasSystem ent:combat, ent:hub, ent:caseboard, ent:investigation, ent:lockpicking, ent:weapon_upgrades, ent:baseball_card_minigame, ent:normal_difficulty, ent:secrets;
+    pred:hasStructure ent:hub-and-level_structure;
+    pred:hasMechanic ent:double_jump, ent:dash, ent:hovering, ent:slide, ent:tail_lockpick, ent:time-limited_locks, ent:limited-move_locks, ent:room_lockdown_encounters, ent:one-shot_safe_rewards;
+    pred:hasPowerUp ent:spinach_power-up;
+    pred:hasNarrativeElement ent:missing_magician_case, ent:larger_conspiracy, <https://game-kg.local/entity/attempt_on_a_mayoral_candidate's_life>, ent:racially_motivated_mouse-on-mouse_violence, ent:bigger_mice_oppressing_smaller_shrews;
+    pred:hasAesthetic ent:noir, <https://game-kg.local/entity/1930s_cartoons>, ent:classic_noir_films, ent:classic_noir_novels, ent:retro-style_FPS;
+    pred:hasReferenceType ent:mouse-cheese_references, ent:old_cartoon_references, ent:video_game_references;
+    pred:hasWritingStyle ent:cheesy_one-liners;
+    pred:hasVisualStyle ent:black_and_white;
+    pred:hasVisualElement ent:black_ichor, ent:white_world;
+    pred:usesArtStyle ent:spritework, <https://game-kg.local/entity/3D_models>;
+    pred:renders ent:reload_animations, ent:random_conversations;
+    pred:estimatedDurationHours "12";
+    pred:hasCampaign ent:campaign;
+    pred:comparedTo ent:Doom, ent:Quake, ent:Looney_Tunes, ent:Tomb_Raider, ent:Indiana_Jones, ent:Conan_the_Barbarian;
+    pred:hasVoiceActor ent:Troy_Baker.
+ent:Fumi_Games a ent:Company;
+    pred:developerOf <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>.
+ent:Will_Borger a ent:Reviewer;
+    pred:likesGenre ent:noir;
+    pred:likesNoirType ent:hardboiled_detective, ent:seedy_crime_story, ent:neo_noir, ent:classic_pulp.
+ent:Mouseburg a ent:City;
+    pred:partOf ent:world_where_everyone_is_a_mouse;
+    pred:hasNewspaper ent:Mouseburg_Herald;
+    pred:hasLocation <https://game-kg.local/entity/Jack's_office>, ent:local_bar, ent:store, ent:weapon_upgrade_shop, ent:police_station, ent:opera_house, <https://game-kg.local/entity/Tinsel_Bros._Studios>;
+    pred:hasInstitution ent:local_police_department;
+    pred:hasResidentSpecies ent:mice, ent:shrews;
+    pred:hasSocialConflict ent:bigger_mice_oppressing_smaller_shrews.
+ent:world_where_everyone_is_a_mouse a ent:World;
+    pred:hasResidentSpecies ent:mice, ent:shrews.
+ent:mice a ent:Species;
+    pred:likes ent:cheese.
+ent:shrews a ent:Species;
+    pred:relativeSize ent:smaller.
+ent:Jack_Pepper a ent:Character;
+    pred:characterRole ent:private_eye, <https://game-kg.local/entity/P.I.>;
+    pred:livesIn ent:Mouseburg;
+    pred:usesWeapon ent:pistol, ent:fists, ent:shotgun, ent:dynamite, ent:James_Gun, ent:Devarnisher;
+    pred:canUseAbility ent:double_jump, ent:dash, ent:spinning_tail, ent:hovering, ent:slide, ent:lockpicking;
+    pred:hasMotivation ent:needs_money;
+    pred:isPortrayedAs <https://game-kg.local/entity/down-on-his-luck_everyman_P.I.>;
+    pred:takesCase ent:missing_magician_case;
+    pred:laughsAt ent:own_joke.
+ent:Wanda_Fuller a ent:Character;
+    pred:worksFor ent:Mouseburg_Herald;
+    pred:opensCase ent:missing_magician_case;
+    pred:assignsCaseTo ent:Jack_Pepper.
+ent:Mouseburg_Herald a ent:Newspaper;
+    pred:employs ent:Wanda_Fuller;
+    pred:locatedIn ent:Mouseburg.
+ent:missing_magician a ent:Character;
+    pred:profession ent:magician.
+ent:missing_magician_case a ent:Case;
+    pred:targets ent:missing_magician;
+    pred:assignedTo ent:Jack_Pepper;
+    pred:openedBy ent:Wanda_Fuller;
+    pred:leadsTo ent:larger_conspiracy.
+ent:larger_conspiracy pred:includes <https://game-kg.local/entity/attempt_on_a_mayoral_candidate's_life>, ent:racially_motivated_mouse-on-mouse_violence.
+<https://game-kg.local/entity/attempt_on_a_mayoral_candidate's_life> a ent:AssassinationAttempt;
+    pred:targets ent:mayoral_candidate.
+ent:racially_motivated_mouse-on-mouse_violence a ent:Violence;
+    pred:perpetratedBy ent:bigger_mice;
+    pred:targets ent:smaller_shrews.
+ent:bigger_mice_oppressing_smaller_shrews a ent:SocialConflict.
+ent:bigger_mice a ent:SpeciesGroup;
+    pred:oppress ent:smaller_shrews.
+ent:smaller_shrews a ent:SpeciesGroup.
+ent:mayoral_candidate a ent:Character;
+    pred:runsFor ent:mayor.
+ent:opera_singer a ent:Character;
+    pred:profession ent:actress;
+    pred:worksAt ent:opera_house.
+ent:Cheeselegging_Foreman a ent:Character;
+    pred:isJokedAboutAs ent:mini-boss.
+ent:mini-boss a ent:EnemyRole.
+ent:Maw-Maw a ent:Character;
+    pred:associatedWith ent:cottage_curds.
+ent:Troy_Baker a ent:VoiceActor.
+ent:Phillip_Marlowe a ent:DetectiveCharacter;
+    pred:appearsInBooksBy ent:Raymond_Chandler.
+ent:Raymond_Chandler a ent:Writer.
+ent:Elliot_Chaze a ent:Writer.
+ent:Black_Wings_Has_My_Angel a ent:Novel;
+    pred:author ent:Elliot_Chaze;
+    pred:hasNarrativeElement ent:armored_car_robbery.
+ent:Looney_Tunes a ent:CartoonSeries.
+ent:Young_Frankenstein a ent:Film.
+ent:Popeye a ent:Character.
+ent:Doom a ent:Game.
+ent:Quake a ent:Game.
+ent:Tomb_Raider a ent:GameSeries.
+ent:Indiana_Jones a ent:FilmSeries.
+ent:Conan_the_Barbarian a ent:Character.
+ent:old_school_FPSes a ent:GenreInfluence;
+    pred:includes ent:Doom, ent:Quake.
+ent:boomer_shooter a ent:GenreLabel.
+ent:hardboiled_detective_mystery a ent:GenreLabel.
+ent:noir a ent:Genre.
+<https://game-kg.local/entity/1930s_cartoons> a ent:AestheticInfluence.
+ent:classic_noir_films a ent:AestheticInfluence.
+ent:classic_noir_novels a ent:AestheticInfluence.
+ent:retro-style_FPS a ent:GenreStyle.
+ent:mouse-cheese_references a ent:ReferenceType.
+ent:old_cartoon_references a ent:ReferenceType.
+ent:video_game_references a ent:ReferenceType.
+ent:cheesy_one-liners a ent:WritingStyle.
+ent:black_and_white a ent:VisualStyle.
+ent:spritework a ent:ArtStyle.
+<https://game-kg.local/entity/3D_models> a ent:ArtStyle.
+ent:cartoon_mice a ent:CharacterType.
+ent:hardboiled_detective a ent:NoirType.
+ent:seedy_crime_story a ent:NoirType.
+ent:neo_noir a ent:NoirType.
+ent:classic_pulp a ent:NoirType.
+ent:private_eye a ent:DetectiveRole.
+<https://game-kg.local/entity/P.I.> a ent:DetectiveRole.
+ent:mayor a ent:Role.
+<https://game-kg.local/entity/Jack's_office> a ent:Office;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub.
+ent:local_bar a ent:Bar;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub.
+ent:store a ent:Store;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub.
+ent:weapon_upgrade_shop a ent:Shop;
+    pred:locatedIn ent:Mouseburg;
+    pred:partOf ent:hub;
+    pred:provides ent:weapon_upgrades.
+ent:police_station a ent:Location;
+    pred:locatedIn ent:Mouseburg.
+ent:opera_house a ent:Location;
+    pred:locatedIn ent:Mouseburg.
+<https://game-kg.local/entity/Tinsel_Bros._Studios> a ent:Studio;
+    pred:locatedIn ent:Mouseburg;
+    pred:containsFaction ent:mob.
+ent:hub a ent:Hub;
+    pred:includes <https://game-kg.local/entity/Jack's_office>, ent:local_bar, ent:store, ent:weapon_upgrade_shop.
+ent:pistol a ent:Weapon.
+ent:fists a ent:Weapon;
+    pred:partOf ent:Jack_Pepper.
+ent:shotgun a ent:Weapon;
+    pred:comparedTo ent:popgun;
+    pred:soundsLike <https://game-kg.local/entity/kid's_toy>.
+ent:dynamite a ent:Explosive.
+ent:James_Gun a ent:Weapon;
+    pred:equivalentTo ent:Tommy_gun.
+ent:Tommy_gun a ent:Weapon.
+ent:Devarnisher a ent:Weapon;
+    pred:fires ent:glue-like_substance, <https://game-kg.local/entity/Elmer's_glue>;
+    pred:effectOnEnemies ent:melts_flesh_from_bones;
+    pred:leavesBehind ent:skeleton.
+ent:glue-like_substance a ent:Substance;
+    pred:resembles <https://game-kg.local/entity/Elmer's_glue>.
+<https://game-kg.local/entity/Elmer's_glue> a ent:Substance.
+ent:skeleton a ent:Remains.
+ent:black_ichor a ent:Substance.
+ent:white_world a ent:VisualSetting.
+ent:popgun a ent:ToyWeapon.
+<https://game-kg.local/entity/kid's_toy> a ent:Toy.
+ent:double_jump a ent:MovementAbility.
+ent:dash a ent:MovementAbility.
+ent:hovering a ent:MovementAbility.
+ent:slide a ent:MovementAbility.
+ent:spinning_tail a ent:MovementAbility;
+    pred:enables ent:hovering.
+ent:tail a ent:BodyPart;
+    pred:partOf ent:Jack_Pepper.
+ent:lockpick a ent:Tool.
+ent:tail_lockpick a ent:Mechanic;
+    pred:usesBodyPart ent:tail;
+    pred:usesToolRole ent:lockpick;
+    pred:appliesTo ent:safes.
+ent:time-limited_locks a ent:LockConstraint.
+ent:limited-move_locks a ent:LockConstraint.
+ent:safes pred:canContain ent:good_stuff.
+ent:good_stuff a ent:Reward.
+ent:fragile_walls pred:canBe ent:blown_up.
+ent:doors_marked_with_a_skull pred:isEnterable "false".
+ent:combat a ent:System;
+    pred:carriesToEndOf ent:campaign.
+ent:campaign a ent:Campaign;
+    pred:durationHours "12".
+ent:normal_difficulty a ent:DifficultyLevel.
+ent:health_items pred:availability ent:generous.
+ent:caseboard a ent:InvestigationSystem;
+    pred:usedBy ent:Jack_Pepper;
+    pred:stores ent:clues;
+    pred:pins ent:clues;
+    pred:leadsTo ent:automatic_destination_deduction.
+ent:clues a ent:Evidence.
+ent:baseball_card_minigame a ent:Minigame;
+    pred:locatedIn ent:local_bar;
+    pred:playedAt ent:local_bar;
+    pred:uses ent:players, ent:abilities;
+    pred:hasPhase ent:pitching, ent:batting;
+    pred:objective ent:score_runs.
+ent:players a ent:CardType;
+    pred:canAppearIn ent:baseball_card_minigame.
+ent:abilities a ent:CardType;
+    pred:canAppearIn ent:baseball_card_minigame.
+ent:pitching a ent:BaseballPhase.
+ent:batting a ent:BaseballPhase.
+ent:score_runs a ent:Objective.
+ent:weapon_upgrade_schematics a ent:Collectible;
+    pred:usedFor ent:weapon_upgrades.
+ent:newspapers a ent:Collectible.
+ent:cash a ent:Collectible.
+ent:baseball_cards a ent:Collectible;
+    pred:usedIn ent:baseball_card_minigame.
+ent:spinach_power-up a ent:PowerUp;
+    pred:grants ent:Popeye_arms.
+ent:Popeye_arms a ent:PowerUpEffect;
+    pred:inspiredBy ent:Popeye.
+ent:steamboat_named_Willie a ent:Reference.
+ent:robot_boss_fights a ent:EncounterSequence;
+    pred:count "3";
+    pred:involves ent:Jack_Pepper;
+    pred:followsPattern ent:rule_of_three.
+ent:rule_of_three a ent:NarrativePattern.
+ent:robot_bosses a ent:EnemyType.
+ent:room_lockdown_encounters pred:endsWhen ent:all_baddies_are_dead;
+    pred:throwsAtPlayer ent:baddies.
+ent:all_baddies_are_dead a ent:EncounterEndState.
+ent:baddies a ent:EnemyType.
+ent:local_police_department a ent:Institution;
+    pred:locatedIn ent:Mouseburg;
+    pred:associatedWith ent:police.
+ent:police a ent:Faction.
+ent:mob a ent:Faction.
+ent:police_station_scenario pred:location ent:police_station;
+    pred:involves ent:Jack_Pepper, ent:local_police_department;
+    pred:includesAction ent:breaking_into_police_station, ent:slaughtering_police_en_masse;
+    pred:followedBy ent:Jack_Pepper_goes_about_his_day.
+ent:opera_house_scenario pred:location ent:opera_house;
+    pred:involves ent:Jack_Pepper, ent:opera_singer, ent:mayoral_candidate;
+    pred:includesEvent ent:opera_house_fire;
+    pred:includesAction ent:Jack_Pepper_burns_down_opera_house, ent:Jack_Pepper_shoots_opera_singer;
+    pred:includesQuestion ent:whether_opera_singer_dies, ent:whether_actress_is_left_unconscious_in_burning_building.
+ent:opera_house_fire a ent:Event.
+<https://game-kg.local/entity/Tinsel_Bros._Studios_sequence> pred:location <https://game-kg.local/entity/Tinsel_Bros._Studios>;
+    pred:involves ent:Jack_Pepper;
+    pred:includesAction ent:eradicating_mob.
+ent:lady_mouse a ent:Character;
+    pred:hasVoice ent:sultry_voice;
+    pred:describedAs ent:gorgonzola_piccante_slapped_on_a_mozzarella_platter.
+ent:sultry_voice a ent:VoiceQuality.
+ent:gorgonzola_piccante a ent:Cheese.
+ent:mozzarella_platter a ent:Food.
+ent:cottage_curds a ent:Food.
+ent:cheeselegger a ent:VillainLabel.
+ent:moldy_cheese a ent:Food.
+ent:bad_guy a ent:CharacterRole;
+    pred:called ent:cheeselegger.
+ent:claim1 a ent:Praise;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:style_awareness;
+    pred:sentiment ent:positive;
+    pred:evidence "Mouse: P.I. for Hire clearly understands the style and tropes of classic noir films and novels, as well as 1930s cartoons more broadly".
+ent:claim2 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:understanding_of_noir_function;
+    pred:sentiment ent:negative;
+    pred:evidence "it doesn't seem to get why those things are there, or how they are used to tell compelling stories".
+ent:claim3 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:genre_fusion;
+    pred:evidence "By fusing a hardboiled detective mystery with a fast, retro-style FPS".
+ent:claim4 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:theme_coherence;
+    pred:sentiment ent:negative;
+    pred:evidence "developer Fumi Games has made a shooter that is thematically incoherent".
+ent:claim5 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:story-action_alignment;
+    pred:sentiment ent:negative;
+    pred:evidence "the apparent aspirations of its story contradicted at every point by the actual action".
+ent:claim6 a ent:Observation;
+    pred:about ent:Jack_Pepper;
+    pred:aspect ent:premise;
+    pred:evidence "Mouse follows Jack Pepper, a private eye in a world where everyone is a mouse".
+ent:claim7 a ent:Observation;
+    pred:about ent:Wanda_Fuller;
+    pred:aspect ent:story_role;
+    pred:evidence "Wanda Fuller from the Mouseburg Herald sets him on the case of a missing magician".
+ent:claim8 a ent:Observation;
+    pred:about ent:story;
+    pred:aspect ent:scope;
+    pred:evidence "that spirals into a much larger conspiracy that includes an attempt on a mayoral candidate's life and racially motivated mouse-on-mouse violence".
+ent:claim9 a ent:Praise;
+    pred:about ent:story;
+    pred:aspect ent:detective_plotting;
+    pred:sentiment ent:positive;
+    pred:evidence "the requisite twists and turns you'd expect from any good detective story make this tale solid enough".
+ent:claim10 a ent:Critique;
+    pred:about ent:writing;
+    pred:aspect ent:referentiality;
+    pred:sentiment ent:negative;
+    pred:evidence "how overly-referential so much of it is".
+ent:claim11 a ent:Observation;
+    pred:about ent:worldbuilding;
+    pred:aspect ent:mouse-cheese_references;
+    pred:evidence "This is a world of mice, so everything is about cheese. Everything.".
+ent:claim12 a ent:MixedEvaluation;
+    pred:about ent:mouse-cheese_references;
+    pred:aspect ent:novelty;
+    pred:sentiment ent:mixed;
+    pred:evidence "This is charming initially. Then it never stops.".
+ent:claim13 a ent:Praise;
+    pred:about ent:steamboat_named_Willie;
+    pred:aspect ent:reference_quality;
+    pred:sentiment ent:positive;
+    pred:evidence "one of the first things I saw was a steamboat named Willie, but at least that and the spinach power-up that gives you Popeye arms is cute".
+ent:claim14 a ent:Critique;
+    pred:about ent:writing;
+    pred:aspect ent:constant_joke_density;
+    pred:sentiment ent:negative;
+    pred:evidence "nothing in Mouseburg is allowed to just be".
+ent:claim15 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:emotional_engagement;
+    pred:sentiment ent:negative;
+    pred:evidence "It's hard to care about anything in Mouse: PI For Hire because it never stops making jokes about everything".
+ent:claim16 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:derivativeness;
+    pred:sentiment ent:negative;
+    pred:evidence "It just wants to remind you of other, better things".
+ent:claim17 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:genre;
+    pred:evidence "Mouse is the latest in a recent wave of 'boomer shooters,' and it's a decent one".
+ent:claim18 a ent:Praise;
+    pred:about ent:shooting;
+    pred:aspect ent:overall_quality;
+    pred:sentiment ent:positive;
+    pred:evidence "At least the shooting is better".
+ent:claim19 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:influences;
+    pred:comparedTo ent:Doom, ent:Quake;
+    pred:evidence "inspired by old school FPSes like Doom or Quake".
+ent:claim20 a ent:Praise;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:boomer_shooter_quality;
+    pred:sentiment ent:positive;
+    pred:evidence "it's a decent one at that".
+ent:claim21 a ent:Observation;
+    pred:about ent:Jack_Pepper;
+    pred:aspect ent:starting_loadout;
+    pred:evidence "You start with a pistol and Jack's fists".
+ent:claim22 a ent:Observation;
+    pred:about ent:arsenal;
+    pred:aspect ent:weapons;
+    pred:evidence "you'll soon acquire a shotgun, dynamite, a James Gun ... and more unique stuff like the Devarnisher".
+ent:claim23 a ent:Observation;
+    pred:about ent:Devarnisher;
+    pred:aspect ent:effect;
+    pred:evidence "shoots what looks like Elmer's glue that melts the flesh from your enemies' bones, leaving only a skeleton".
+ent:claim24 a ent:Observation;
+    pred:about ent:movement;
+    pred:aspect ent:options;
+    pred:evidence "Throw in stuff like a double jump, dash, spinning tail for hovering, and a slide".
+ent:claim25 a ent:Praise;
+    pred:about ent:Jack_Pepper;
+    pred:aspect ent:movement_style;
+    pred:sentiment ent:positive;
+    pred:evidence "Jack's got some stylish moves when the bad guys show up".
+ent:claim26 a ent:Praise;
+    pred:about ent:combat;
+    pred:aspect ent:feel;
+    pred:sentiment ent:positive;
+    pred:evidence "This ain't Quake, but it does feel good".
+ent:claim27 a ent:Praise;
+    pred:about ent:visuals;
+    pred:aspect ent:rendering;
+    pred:sentiment ent:positive;
+    pred:evidence "rendered in an absolutely gorgeous black and white mix of spritework and 3D models".
+ent:claim28 a ent:Critique;
+    pred:about ent:worldbuilding;
+    pred:aspect ent:depth;
+    pred:sentiment ent:negative;
+    pred:evidence "The worldbuilding may be thin".
+ent:claim29 a ent:Praise;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:presentation;
+    pred:sentiment ent:positive;
+    pred:evidence "Mouse: P.I. for Hire is still dressed to the nines".
+ent:claim30 a ent:Critique;
+    pred:about ent:weapons;
+    pred:aspect ent:power;
+    pred:sentiment ent:negative;
+    pred:evidence "Weapons can feel weak, especially the shotgun".
+ent:claim31 a ent:Critique;
+    pred:about ent:shotgun;
+    pred:aspect ent:audio;
+    pred:sentiment ent:negative;
+    pred:evidence "it's got the audio kick of a popgun".
+ent:claim32 a ent:Critique;
+    pred:about ent:enemy_spawns;
+    pred:aspect ent:sense_of_place;
+    pred:sentiment ent:negative;
+    pred:evidence "Enemies mostly come out of doors marked with a skull that you can't enter, robbing those areas of anything remotely resembling a sense of place".
+ent:claim33 a ent:Critique;
+    pred:about ent:levels;
+    pred:aspect ent:encounter_design;
+    pred:sentiment ent:negative;
+    pred:evidence "Levels also really like to pull the 'we're going to lock you in a room and throw baddies at you until they're dead or you are' schtick a little too much for my taste".
+ent:claim34 a ent:Observation;
+    pred:about ent:campaign;
+    pred:aspect ent:length;
+    pred:evidence "the roughly 12-hour campaign".
+ent:claim35 a ent:MixedEvaluation;
+    pred:about ent:combat;
+    pred:aspect ent:consistency;
+    pred:sentiment ent:mixed;
+    pred:evidence "the combat is fundamentally good enough to carry you to the end ... but sometimes it feels like being at a show that's never quite bad enough to leave".
+ent:claim36 a ent:Critique;
+    pred:about ent:normal_difficulty;
+    pred:aspect ent:challenge;
+    pred:sentiment ent:negative;
+    pred:evidence "health items are so generous there's rarely a challenge".
+ent:claim37 a ent:Praise;
+    pred:about ent:secrets;
+    pred:aspect ent:abundance;
+    pred:sentiment ent:positive;
+    pred:evidence "Like any good boomer shooter, there are plenty of secrets to find".
+ent:claim38 a ent:Observation;
+    pred:about ent:lockpicking;
+    pred:aspect ent:implementation;
+    pred:evidence "locked safes to open with your tail, which pulls double duty as a lockpick".
+ent:claim39 a ent:MixedEvaluation;
+    pred:about ent:locks;
+    pred:aspect ent:difficulty_balance;
+    pred:sentiment ent:mixed;
+    pred:evidence "Some of those locks are on a time limit or must be solved in a limited number moves ... others are so easy you could probably solve them by letting an actual mouse run across your keyboard".
+ent:claim40 a ent:Critique;
+    pred:about ent:locks;
+    pred:aspect ent:difficulty_consistency;
+    pred:sentiment ent:negative;
+    pred:evidence "It's very jarring".
+ent:claim41 a ent:Observation;
+    pred:about ent:hub;
+    pred:aspect ent:contents;
+    pred:evidence "it's back to the hub, which encompasses Jack's office, the local bar, store, weapon upgrade shop, and so on".
+ent:claim42 a ent:Praise;
+    pred:about ent:baseball_card_minigame;
+    pred:aspect ent:enjoyment;
+    pred:sentiment ent:positive;
+    pred:evidence "My favorite thing here is the baseball card minigame you can play at the bar".
+ent:claim43 a ent:Praise;
+    pred:about ent:baseball_card_minigame;
+    pred:aspect ent:quality;
+    pred:sentiment ent:positive;
+    pred:evidence "It's fun!".
+ent:claim44 a ent:Critique;
+    pred:about ent:detective_gameplay;
+    pred:aspect ent:player_agency;
+    pred:sentiment ent:negative;
+    pred:evidence "What I like less is the whole 'being a detective' thing, mostly because I never got to actually do it".
+ent:claim45 a ent:Observation;
+    pred:about ent:caseboard;
+    pred:aspect ent:function;
+    pred:evidence "Any clues you find will be pinned to Jack's caseboard".
+ent:claim46 a ent:Critique;
+    pred:about ent:investigation;
+    pred:aspect ent:automation;
+    pred:sentiment ent:negative;
+    pred:evidence "once you get them there, Jack will just intuit where to go. No work on your part required".
+ent:claim47 a ent:Critique;
+    pred:about ent:detective_fantasy;
+    pred:aspect ent:fulfillment;
+    pred:sentiment ent:negative;
+    pred:evidence "What's the point of being a gumshoe if all the answers are handed right to me?".
+ent:claim48 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:ludonarrative_dissonance;
+    pred:sentiment ent:negative;
+    pred:evidence "it's an actual issue here".
+ent:claim49 a ent:Critique;
+    pred:about ent:Jack_Pepper;
+    pred:aspect ent:body_count;
+    pred:sentiment ent:negative;
+    pred:evidence "Jack Pepper is a P.I. who kills more people in a single mission than Phillip Marlowe has in every book Raymond Chandler ever wrote combined".
+ent:claim50 a ent:Critique;
+    pred:about ent:police_station_scenario;
+    pred:aspect ent:plausibility;
+    pred:sentiment ent:negative;
+    pred:evidence "a private detective can't break into a police station and slaughter them en masse and then go about his day".
+ent:claim51 a ent:Observation;
+    pred:about ent:opera_house_scenario;
+    pred:aspect ent:sequence;
+    pred:evidence "Jack inadvertently burns down an opera house to save a guy running for mayor, and he ends up fighting... an opera singer?".
+ent:claim52 a ent:Critique;
+    pred:about ent:opera_house_scenario;
+    pred:aspect ent:narrative_clarity;
+    pred:sentiment ent:negative;
+    pred:evidence "Mouse: P.I. for Hire doesn't tell me, and doesn't seem to care either way".
+ent:claim53 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:character_emphasis;
+    pred:evidence "you spend a lot of time talking about these characters and Jack's motivations".
+ent:claim54 a ent:Observation;
+    pred:about ent:noir;
+    pred:aspect ent:violence_role;
+    pred:evidence "violence usually has a purpose".
+ent:claim55 a ent:Observation;
+    pred:about ent:Black_Wings_Has_My_Angel;
+    pred:aspect ent:violence_framing;
+    pred:evidence "the book builds to that - it's a big deal when it finally happens, and the characters have to reckon with the fallout once it does".
+ent:claim56 a ent:Critique;
+    pred:about ent:Jack_Pepper;
+    pred:aspect ent:characterization;
+    pred:sentiment ent:negative;
+    pred:evidence "Jack Pepper, on the other hand, is a walking catastrophe and nobody in Mouseburg seems to care".
+ent:claim57 a ent:Critique;
+    pred:about ent:Jack_Pepper;
+    pred:aspect ent:moral_framing;
+    pred:sentiment ent:negative;
+    pred:evidence "he is, at best, a mass murderer".
+ent:claim58 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:noir_quality;
+    pred:sentiment ent:negative;
+    pred:evidence "it's bad noir, and a worse detective tale".
+ent:claim59 a ent:Critique;
+    pred:about <https://game-kg.local/entity/violence_in_Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:meaning;
+    pred:sentiment ent:negative;
+    pred:evidence "Here, it's just entertainment, and that weakens the whole concept".
+ent:claim60 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:tone_aspiration;
+    pred:comparedTo ent:Looney_Tunes;
+    pred:evidence "this is a goofy, Looney Tunes FPS".
+ent:claim61 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:self-seriousness;
+    pred:evidence "Mouse wants you to. It wants you to believe that this is important".
+ent:claim62 a ent:Critique;
+    pred:about ent:Jack_Pepper_motivation;
+    pred:aspect ent:money_premise;
+    pred:sentiment ent:negative;
+    pred:evidence "he allegedly needs the money ... and doesn't track when I'm super rich from all the killing".
+ent:claim63 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Tinsel_Bros._Studios_sequence>;
+    pred:aspect ent:action_scope;
+    pred:evidence "you've gone to Tinsel Bros. Studios and single-handedly eradicated the mob hanging out there".
+ent:claim64 a ent:Observation;
+    pred:about <https://game-kg.local/entity/Tinsel_Bros._Studios_sequence>;
+    pred:aspect ent:references;
+    pred:comparedTo ent:Tomb_Raider, ent:Indiana_Jones, ent:Conan_the_Barbarian;
+    pred:evidence "all while doing a bunch of Tomb Raider/Indiana Jones/Conan the Barbarian impressions".
+ent:claim65 a ent:Critique;
+    pred:about ent:Jack_Pepper;
+    pred:aspect ent:believability_as_regular_guy;
+    pred:sentiment ent:negative;
+    pred:evidence "It's hard to buy into Jack as the regular guy who needs to gather evidence I'm told he is when he's just wiped out the local police department".
+ent:claim66 a ent:Praise;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:cartoon_aesthetics;
+    pred:sentiment ent:positive;
+    pred:evidence "Mouse: P.I. for Hire nails the aesthetics of both the 1930s cartoons".
+ent:claim67 a ent:Praise;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:detective_aesthetics;
+    pred:sentiment ent:positive;
+    pred:evidence "and the detective stories that inspired it".
+ent:claim68 a ent:Praise;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:shooter_fun;
+    pred:sentiment ent:positive;
+    pred:evidence "it's also an amusing boomer shooter that largely feels good as you're playing it".
+ent:claim69 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:story-gameplay_marriage;
+    pred:sentiment ent:negative;
+    pred:evidence "its haphazard marriage of noir storytelling tropes and shooter gameplay are often at odds with each other in uncomfortable ways that weaken both aspects".
+ent:claim70 a ent:Critique;
+    pred:about ent:writing;
+    pred:aspect ent:reference_overload;
+    pred:sentiment ent:negative;
+    pred:evidence "the writing is so busy making references to other things that it's actually painful to sit through at times".
+ent:claim71 a ent:MixedEvaluation;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:surface-level_enjoyment;
+    pred:sentiment ent:mixed;
+    pred:evidence "This FPS is solid enough if you just want to blast some cartoon mice and not think about it too hard".
+ent:claim72 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:structural_seams;
+    pred:sentiment ent:negative;
+    pred:evidence "once you do, all you'll see are the seams where disparate ideas have been fused together".
+ent:claim73 a ent:Critique;
+    pred:about <https://game-kg.local/entity/Mouse%3A_P.I._for_Hire>;
+    pred:aspect ent:overall_aftertaste;
+    pred:sentiment ent:negative;
+    pred:comparedTo ent:moldy_cheese;
+    pred:evidence "no trenchcoat can hide the stink of that moldy cheese".

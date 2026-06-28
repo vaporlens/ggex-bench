@@ -1,0 +1,269 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Directive_8020 .
+ent:article1 pred:reviewer ent:Mark_Delaney .
+ent:article1 pred:publicationDate "2026-05-11" .
+ent:article1 pred:publicationTime "7:00AM PDT" .
+ent:article1 pred:title "The Dark Pictures Anthology Has Never Been More Adrift | Directive 8020 Review" .
+ent:Mark_Delaney a ent:Person .
+ent:Directive_8020 a ent:HorrorGame .
+ent:Directive_8020 a ent:InteractiveDrama .
+ent:Directive_8020 a ent:ThirdPersonActionGame .
+ent:Directive_8020 a ent:OneOffTitle .
+ent:Directive_8020 pred:developer ent:Supermassive_Games .
+ent:Directive_8020 pred:partOfSeries ent:The_Dark_Pictures_Anthology .
+ent:Directive_8020 pred:seriesEntryNumber "5" .
+ent:Directive_8020 pred:setting ent:outer_space .
+ent:Directive_8020 pred:isFirstSeriesEntryWithSetting ent:outer_space .
+ent:Directive_8020 pred:hasPlanet ent:Tau_Ceti_f .
+ent:Directive_8020 pred:hasCreature ent:alien_organism .
+ent:Directive_8020 pred:hasEnemyType ent:shapeshifting_monster .
+ent:Directive_8020 pred:hasCharacterGroup ent:crew_of_heroes-to-be .
+ent:Directive_8020 pred:hasCharacterRole ent:commanding_officer .
+ent:Directive_8020 pred:hasGameplayElement ent:branching_gameplay .
+ent:Directive_8020 pred:hasGameplayElement ent:story_choices .
+ent:Directive_8020 pred:hasGameplayElement ent:quick-time_events .
+ent:Directive_8020 pred:hasGameplayElement ent:permadeath .
+ent:Directive_8020 pred:hasGameplayElement ent:environmental_puzzles .
+ent:Directive_8020 pred:hasGameplayElement ent:stealth_sequences .
+ent:Directive_8020 pred:hasGameplayElement ent:crouch-walking .
+ent:Directive_8020 pred:hasGameplayElement ent:cover_movement .
+ent:Directive_8020 pred:hasGameplayElement ent:button-mashing .
+ent:Directive_8020 pred:hasSystem ent:Turning_Points_system .
+ent:Directive_8020 pred:hasSystem ent:multiplayer_mechanics .
+ent:Directive_8020 pred:hasSystem ent:permadeath_system .
+ent:Directive_8020 pred:hasSystem ent:story_timeline .
+ent:Directive_8020 pred:hasPerspective ent:over-the-shoulder_third-person .
+ent:Directive_8020 pred:hasCollectible ent:secrets .
+ent:Directive_8020 pred:inspiredBy ent:Alien .
+ent:Directive_8020 pred:inspiredBy ent:The_Thing .
+ent:Directive_8020 pred:comparedTo ent:Role_Models .
+ent:Directive_8020 pred:comparedTo ent:The_Faculty .
+ent:Directive_8020 pred:comparedTo ent:Among_Us .
+ent:Directive_8020 pred:comparedTo ent:Forza .
+ent:Directive_8020 pred:comparedTo ent:latter-era_Telltale_games .
+ent:Directive_8020 pred:comparedTo ent:Until_Dawn .
+ent:Directive_8020 pred:hasReleaseChange ent:Halloween_window_delay .
+ent:The_Dark_Pictures_Anthology a ent:GameSeries .
+ent:The_Dark_Pictures_Anthology pred:genre ent:Horror .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:Directive_8020 .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:Man_of_Medan .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:Little_Hope .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:House_of_Ashes .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:The_Devil_in_Me .
+ent:The_Dark_Pictures_Anthology pred:hasOffshoot ent:The_Quarry .
+ent:The_Dark_Pictures_Anthology pred:hasOffshoot ent:The_Casting_of_Frank_Stone .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:branching_gameplay .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:story_choices .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:quick-time_events .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:permadeath .
+ent:The_Dark_Pictures_Anthology pred:formerlyUsed ent:fixed_camera_angles .
+ent:The_Dark_Pictures_Anthology pred:formerlyHadQuality ent:cinematic_flair .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:foundational_jank .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:aging_formula .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:technical_woes .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:shoddy_voice_work .
+ent:The_Dark_Pictures_Anthology pred:plannedFutureInstallments ent:several_more_installments .
+ent:The_Dark_Pictures_Anthology pred:needs ent:modernity .
+ent:Supermassive_Games a ent:Company .
+ent:Supermassive_Games pred:developerOf ent:Directive_8020 .
+ent:Supermassive_Games pred:developerOf ent:Until_Dawn .
+ent:Supermassive_Games pred:developerOf ent:The_Quarry .
+ent:Supermassive_Games pred:developerOf ent:The_Casting_of_Frank_Stone .
+ent:Supermassive_Games pred:makes ent:movie-like_games .
+ent:Supermassive_Games pred:hasPastQuality ent:cinematic_flair .
+ent:Supermassive_Games pred:hasRecentTrend ent:moving_away_from_fixed_camera_angles .
+ent:Supermassive_Games pred:mayNeed ent:extra_development_time .
+ent:Until_Dawn a ent:Game .
+ent:Until_Dawn pred:releaseYear "2015" .
+ent:Until_Dawn pred:developer ent:Supermassive_Games .
+ent:Until_Dawn pred:hasPresentationStyle ent:fixed_camera_angles .
+ent:Until_Dawn pred:hasPresentationStyle ent:cinematic_touch .
+ent:Until_Dawn pred:setHighBarFor ent:The_Dark_Pictures_Anthology .
+ent:Man_of_Medan a ent:Game .
+ent:Man_of_Medan pred:storyFocus ent:cursed_shipwreck .
+ent:Little_Hope a ent:Game .
+ent:Little_Hope pred:storyFocus ent:New_England_witchcraft .
+ent:House_of_Ashes a ent:Game .
+ent:House_of_Ashes pred:storyFocus ent:monster-infested_caves .
+ent:The_Devil_in_Me a ent:Game .
+ent:The_Devil_in_Me pred:storyFocus <https://game-kg.local/entity/modern_slasher_inspired_by_H.H._Holmes> .
+ent:The_Quarry a ent:Game .
+ent:The_Casting_of_Frank_Stone a ent:Game .
+<https://game-kg.local/entity/H.H._Holmes> a ent:Person .
+ent:Tau_Ceti_f a ent:Planet .
+ent:Tau_Ceti_f pred:surveyedAs ent:potential_new_home_planet_for_humanity .
+ent:Tau_Ceti_f pred:intendedFor ent:humanity .
+ent:crew_of_heroes-to-be a ent:CharacterGroup .
+ent:crew_of_heroes-to-be pred:surveys ent:Tau_Ceti_f .
+ent:crew_of_heroes-to-be pred:strandedOn ent:Tau_Ceti_f .
+ent:alien_organism a ent:Creature .
+ent:alien_organism pred:canSteal ent:organic_likenesses .
+ent:alien_organism pred:canSteal ent:human_faces .
+ent:alien_organism pred:canSteal ent:human_bodies .
+ent:alien_organism pred:canKillAndReplace ent:characters .
+ent:shapeshifting_monster a ent:Enemy .
+ent:shapeshifting_monster pred:patrols ent:dangerous_hallways .
+ent:shapeshifting_monster pred:hasPathing ent:predictable_pathing .
+ent:shapeshifting_monster pred:steals <https://game-kg.local/entity/people's_likenesses> .
+ent:shapeshifting_monster pred:canCause ent:trust_tension .
+ent:Turning_Points_system a ent:System .
+ent:Turning_Points_system pred:letsPlayerExplore ent:unseen_story_branches .
+ent:Turning_Points_system pred:canRewindAfter ent:pivotal_outcome .
+ent:Turning_Points_system pred:uses ent:story_timeline .
+ent:Turning_Points_system pred:supports ent:completionists .
+ent:Turning_Points_system pred:supports ent:curious_players .
+ent:Turning_Points_system pred:supports ent:regret_correction .
+ent:Turning_Points_system pred:activatedBy ent:simple_button_press .
+ent:multiplayer_mechanics a ent:System .
+ent:multiplayer_mechanics pred:assignsPlayers ent:different_characters .
+ent:multiplayer_mechanics pred:requiresPlayersToNurture ent:assigned_characters .
+ent:multiplayer_mechanics pred:creates ent:conflict .
+ent:multiplayer_mechanics pred:supportsChoice ent:save_own_character .
+ent:multiplayer_mechanics pred:supports ent:self-serving_choices .
+ent:permadeath_system a ent:System .
+ent:permadeath_system pred:affectedBy ent:branching_choices .
+ent:permadeath_system pred:affectedBy ent:button-mashing_sequences .
+ent:permadeath_system pred:affectedBy ent:character_personality_shaping .
+ent:bioscanner_scene a ent:Scene .
+ent:bioscanner_scene pred:appearsIn ent:Directive_8020 .
+ent:bioscanner_scene pred:hasPurpose ent:prove_humanity .
+ent:bioscanner_scene pred:orderedBy ent:commanding_officer .
+ent:bioscanner_scene pred:comparedTo ent:The_Faculty .
+ent:bioscanner_scene pred:comparedTo ent:Among_Us .
+ent:bioscanner a ent:Device .
+ent:commanding_officer a ent:CharacterRole .
+ent:Alien a ent:Film .
+ent:Alien pred:genre ent:Horror .
+ent:Alien pred:influenced ent:countless_horror_stories .
+ent:The_Thing a ent:Film .
+ent:The_Thing pred:genre ent:Horror .
+ent:The_Thing pred:creator ent:John_Carpenter .
+ent:John_Carpenter a ent:Filmmaker .
+ent:Role_Models a ent:Film .
+ent:Role_Models pred:releaseYear "2008" .
+ent:Role_Models pred:genre ent:Comedy .
+ent:Role_Models pred:hasCharacter ent:Augie .
+ent:Role_Models pred:criticalStatus ent:underappreciated .
+ent:Augie a ent:Character .
+ent:Augie pred:appearsIn ent:Role_Models .
+ent:Augie pred:playedBy ent:Christopher_Mintz-Plasse .
+ent:Augie pred:characterTrait ent:exceedingly_nerdy .
+ent:Augie pred:says "I like the idea of it more than I actually like it" .
+ent:Christopher_Mintz-Plasse a ent:Actor .
+ent:Coca-Cola a ent:Product .
+ent:The_Faculty a ent:Film .
+ent:Among_Us a ent:Game .
+ent:Forza a ent:GameSeries .
+ent:latter-era_Telltale_games a ent:GameGroup .
+ent:latter-era_Telltale_games pred:hasIssue ent:chugging_engine .
+ent:latter-era_Telltale_games pred:hasCharm ent:writing .
+ent:latter-era_Telltale_games pred:hasCharm ent:player-driven_decisions .
+ent:latter-era_Telltale_games pred:hasIssue ent:aging_formula .
+ent:latter-era_Telltale_games pred:hasIssue ent:technical_woes .
+ent:fixed_camera_angles a ent:PresentationStyle .
+ent:fixed_camera_angles pred:mimic ent:feature_film_cinematic_touch .
+ent:fixed_camera_angles pred:canBe ent:clunky .
+ent:over-the-shoulder_third-person a ent:CameraPerspective .
+ent:environmental_puzzles a ent:GameplayElement .
+ent:environmental_puzzles pred:canBe ent:boringly_obvious .
+ent:environmental_puzzles pred:canBe ent:surprisingly_obtuse .
+ent:stealth_sequences a ent:GameplayElement .
+ent:stealth_sequences pred:require ent:crouch-walking .
+ent:stealth_sequences pred:useCover ent:waist-high_walls .
+ent:stealth_sequences pred:useRoute ent:air_ducts .
+ent:stealth_sequences pred:useRoute ent:stairwells .
+ent:waist-high_walls a ent:Cover .
+ent:air_ducts a ent:TraversalRoute .
+ent:stairwells a ent:TraversalRoute .
+ent:Halloween_window_delay a ent:ReleaseChange .
+ent:Halloween_window a ent:ReleaseWindow .
+ent:Halloween_window pred:betterFits ent:Directive_8020 .
+ent:technical_overhaul a ent:PotentialFutureChange .
+ent:modernity a ent:DesiredSeriesState .
+ent:Sorkin-style_walk-and-talk a ent:DialogueStagingStyle .
+ent:Sorkin-style_walk-and-talk pred:involves ent:walking_and_talking_at_the_same_time .
+ent:secrets a ent:Collectible .
+ent:generative_AI a ent:Technology .
+ent:one-true-path a ent:Playstyle .
+ent:reviewer pred:prefers ent:one-true-path .
+ent:reviewer pred:wouldTake ent:new_Dark_Pictures_game_every_year_forever .
+
+ent:Directive_8020 pred:hasAssessment ent:Directive_8020_OverallAssessment,
+        ent:Directive_8020_WorldPresentationAssessment,
+        ent:Directive_8020_NarrativeCharacterAssessment,
+        ent:Directive_8020_CombatAssessment,
+        ent:Directive_8020_SystemsOnboardingAssessment,
+        ent:Directive_8020_ActivitiesProgressionAssessment,
+        ent:Directive_8020_PerformanceAssessment,
+        ent:Directive_8020_RecommendationAssessment .
+
+ent:Directive_8020_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:key_gameplay_innovation, ent:intriguing_storyline_and_monster, ent:tense_multiplayer_tension_wrinkle ;
+    pred:negative ent:rougher_anthology_entry, ent:adrift_anthology_state, ent:grating_performances, ent:rote_stealth_sequences, ent:aging_formula, ent:foundational_jank, ent:worsening_cinematic_rejection ;
+    pred:mixedQuality ent:idea_favored_over_execution, ent:malleable_story_with_poor_performances ;
+    pred:comparedTo ent:latter-era_Telltale_games, ent:Until_Dawn ;
+    pred:summary "Directive 8020 is perceived as one of the rougher and more adrift entries in The Dark Pictures Anthology, suffering from an aging formula, technical woes, grating performances, and a less immersive camera perspective, though it is slightly redeemed by the innovative Turning Points system and a tense, identity-stealing multiplayer setup." .
+
+ent:Directive_8020_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:negative ;
+    pred:feature ent:over-the-shoulder_third-person, ent:outer_space, ent:Tau_Ceti_f ;
+    pred:positive ent:exciting_space_setting ;
+    pred:negative ent:less_immersive_third_person_camera, ent:less_visually_interesting_perspective, ent:rejection_of_past_cinematic_flair, ent:oddly_slow_cutscene_camera_movement, ent:shirked_cinematic_quality ;
+    pred:comparedTo ent:Until_Dawn ;
+    pred:summary "The presentation shifts from the series' signature fixed cinematic camera angles to a standard over-the-shoulder third-person perspective. This change is perceived as a significant downgrade that makes the game less immersive and visually interesting, with oddly slow, thoughtless cutscene camera movements that reject the studio's past cinematic flair." .
+
+ent:Directive_8020_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:observation ent:crew_of_heroes-to-be, ent:alien_organism, ent:bioscanner_scene ;
+    pred:positive ent:intriguing_central_monster_and_storyline, ent:tropey_but_welcome_bioscanner_scene ;
+    pred:negative ent:grating_performances, ent:distractingly_bad_acting, ent:shoddy_voice_work, ent:generative_AI_sounding_character, ent:lost_sense_of_character_identity, ent:jarringly_spliced_takes ;
+    pred:comparedTo ent:The_Faculty, ent:Among_Us, ent:Alien, ent:The_Thing ;
+    pred:summary "While the core sci-fi horror premise, the identity-stealing central monster, and specific homage scenes like the bioscanner are intriguing and welcome, the narrative is severely compromised by distractingly bad, grating performances, shoddy voice work that feels like generative AI, and jarred editing that splices takes and erases character clarity." .
+
+ent:Directive_8020_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:negative ;
+    pred:feature ent:stealth_sequences, ent:crouch-walking, ent:cover_movement, ent:shapeshifting_monster ;
+    pred:negative ent:rote_stealth_sequences, ent:predictable_monster_pathing, ent:unexciting_action_gameplay ;
+    pred:summary "Combat and action encounters, consisting mostly of rote stealth sequences requiring player crouch-walking behind waist-high walls, are perceived as unexciting and formulaic, further undercut by the predictable pathing of the patrolling shapeshifting monster." .
+
+ent:Directive_8020_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:Turning_Points_system, ent:story_timeline ;
+    pred:positive ent:cool_turning_points_innovation, ent:easy_story_branch_exploration, ent:quick_rewind_button_press, ent:regret_correction_implementation ;
+    pred:negative ent:exposes_poor_performances ;
+    pred:comparedTo ent:Forza ;
+    pred:summary "The Turning Points system is highly praised as a stellar innovation, allowing players to easily explore alternate story branches, correct regretful outcomes, and navigate the timeline. Its implementation is excellent, providing a swift, intuitive rewind mechanism comparable to Forza." .
+
+ent:Directive_8020_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:environmental_puzzles, ent:secrets, ent:multiplayer_mechanics, ent:permadeath_system ;
+    pred:positive ent:tense_identity_questioning_multiplayer, ent:self-serving_choice_conflict, ent:malleable_storyline_for_completionists ;
+    pred:negative ent:boringly_obvious_puzzles, ent:surprisingly_obtuse_puzzles, ent:puzzles_hurt_cinematic_pacing, ent:shallow_mechanics ;
+    pred:summary "The activities and progression design are mixed to negative: while the multiplayer system successfully leverages the identity-stealing monster to create tense trust dynamics and self-serving conflict, the traditional action activities are dragged down by environmental puzzles that are either boringly obvious or obtuse, breaking the cinematic pacing and grinding players down." .
+
+ent:Directive_8020_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:negative ;
+    pred:feature ent:latter-era_Telltale_games, ent:Sorkin-style_walk-and-talk ;
+    pred:negative ent:foundational_jank, ent:chugging_engine, ent:uncanny_scene_blocking_limitations, ent:inability_to_walk_and_talk, ent:grinding_gears_to_finish_line ;
+    pred:comparedTo ent:latter-era_Telltale_games ;
+    pred:summary "Technical performance is perceived as highly problematic, showing significant technical limitations and foundational jank. The game's engine chugs as if grinding gears to the finish line, and scene blocking is restricted by an inability to have characters walk and talk simultaneously, creating an uncanny, stiff feel reminiscent of latter-era Telltale games." .
+
+ent:Directive_8020_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:negative ;
+    pred:feature ent:Halloween_window_delay, ent:The_Dark_Pictures_Anthology ;
+    pred:recommendedFor ent:completionists, ent:exceedingly_curious_players, ent:reviewer_interest_in_series ;
+    pred:notRecommendedFor ent:players_seeking_polished_cinematic_horror, ent:players_sensitive_to_shoddy_voice_work, ent:players_easily_frustrated_by_obtuse_puzzles ;
+    pred:comparedTo ent:Until_Dawn ;
+    pred:summary "The game is not generally recommended due to diminishing returns and persistent technical hang-ups, representing a drop in quality from the high bar set by Until Dawn. It is recommended only for completionists or exceedingly curious players who want to utilize the malleable Turning Points system to collect secrets." .

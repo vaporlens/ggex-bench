@@ -1,0 +1,192 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#>.
+
+ent:article1 a ent:Review;
+    pred:reviewOf ent:Crimson_Desert;
+    pred:reviewer ent:Lewis_Gordon;
+    pred:sourceFormat ent:assessment_extraction.
+
+ent:Crimson_Desert a ent:Game, ent:OpenWorldGame;
+    pred:developer ent:Pearl_Abyss;
+    pred:setInWorld ent:Pywel;
+    pred:hasRegion ent:Hernand, ent:marshes, ent:redwood_forests;
+    pred:hasLocation ent:floating_technological_sky_fortress, ent:quarry, ent:Sunset_Valley, ent:Scholastone, ent:cliffs;
+    pred:hasFaction ent:Greymanes, ent:Black_Bears;
+    pred:hasProtagonist ent:Kliff;
+    pred:hasPlayableCharacter ent:Kliff, ent:Damiane, ent:Oongka;
+    pred:hasEnemyType ent:bandit, ent:knights, ent:criminal;
+    pred:hasCreature ent:deer, ent:ducks, ent:rabbits, ent:ostriches, ent:trolls;
+    pred:hasPlant ent:wildflowers;
+    pred:hasWeatherFeature ent:wind;
+    pred:hasActivity ent:fetch_quests, ent:hunting_criminals, ent:reassembling_Greymane_comrades, ent:harvesting, ent:crafting, ent:player_housing, ent:base_management, ent:horse_taming, ent:armour_dyeing, ent:dragon_riding, ent:cooking;
+    pred:hasSystem ent:tutorials, ent:combat, ent:learning-by-observation_system, ent:resource_harvesting, ent:crafting, ent:lock-on_system, ent:camera_system, ent:story_chapters;
+    pred:hasStructure ent:sandbox;
+    pred:hasItem ent:cloak_of_feathers;
+    pred:hasMount ent:horse;
+    pred:hasLoadingScreenCount "3"^^xsd:integer;
+    pred:loads ent:shaders;
+    pred:playerMode ent:SinglePlayer;
+    pred:progressionStyle ent:MMORPG-style_grind;
+    pred:estimatedDurationMinHours "50"^^xsd:integer;
+    pred:estimatedDurationMaxHours "100"^^xsd:integer;
+    pred:comparedTo ent:Candy_Crush, <https://game-kg.local/entity/Dragon's_Dogma>, ent:The_Witcher;
+    pred:hasAssessment ent:Crimson_Desert_OverallAssessment,
+        ent:Crimson_Desert_WorldPresentationAssessment,
+        ent:Crimson_Desert_NarrativeCharacterAssessment,
+        ent:Crimson_Desert_CombatAssessment,
+        ent:Crimson_Desert_SystemsOnboardingAssessment,
+        ent:Crimson_Desert_ActivitiesProgressionAssessment,
+        ent:Crimson_Desert_PerformanceAssessment,
+        ent:Crimson_Desert_RecommendationAssessment.
+
+ent:Pearl_Abyss a ent:Company;
+    pred:locatedIn ent:South_Korea;
+    pred:developerOf ent:Black_Desert_Online;
+    pred:providedReviewCodeFor ent:article1.
+
+ent:Black_Desert_Online a ent:MMORPG;
+    pred:releasedBefore ent:Crimson_Desert;
+    pred:releaseYear "2015"^^xsd:gYear.
+
+ent:Pywel a ent:GameWorld;
+    pred:hasWorldProperty ent:MultiSpeciesWorld.
+
+ent:Hernand a ent:Region;
+    pred:regionOrder ent:first_major_area;
+    pred:hasInhabitant ent:peasants;
+    pred:hasIndustry ent:beekeeping, ent:husbandry, ent:fishing, ent:growing_vegetables.
+
+ent:Sunset_Valley a ent:Village;
+    pred:comparedTo ent:Rivendell.
+
+ent:Scholastone a ent:CentreOfLearning;
+    pred:locatedIn ent:mountains;
+    pred:comparedTo <https://game-kg.local/entity/Dr._Doolittle>, ent:Snow_White.
+
+ent:Greymanes a ent:Faction;
+    pred:hadConflictWith ent:Black_Bears.
+
+ent:Black_Bears a ent:Faction.
+
+ent:Kliff a ent:Character;
+    pred:voiceAccent ent:Scottish;
+    pred:memberOf ent:Greymanes;
+    pred:usesWeapon ent:melee_weapons, ent:shield;
+    pred:combatStyle ent:taekwondo;
+    pred:canUseAbility ent:Axiom_Force, ent:Force_Palm, ent:shield_bash, ent:special_moves, ent:kick, ent:air_attack, ent:blinding_light, ent:finishing_moves, ent:grapple_enemies, ent:throw_enemies, ent:throw_objects, ent:spinning_attacks, ent:evasive_roll, ent:pump_kick.
+
+ent:Damiane a ent:Character;
+    pred:characterClass ent:gunslinger;
+    pred:usesWeapon ent:flintlock.
+
+ent:Oongka a ent:Character;
+    pred:characterClass ent:bruiser;
+    pred:usesWeapon ent:axe.
+
+ent:Axiom_Force a ent:Ability;
+    pred:abilityType ent:grappling_hook;
+    pred:acquiredIn ent:early_game;
+    pred:similarTo ent:Ultra_Hand.
+
+ent:Force_Palm a ent:Ability;
+    pred:abilityType ent:physical_strike;
+    pred:acquiredIn ent:early_game.
+
+ent:Ultra_Hand a ent:Ability;
+    pred:appearsIn ent:Tears_of_the_Kingdom.
+
+ent:cloak_of_feathers a ent:Item;
+    pred:grantsTransformation ent:bird-like_creature.
+
+ent:horse a ent:Mount;
+    pred:canDo ent:drift;
+    pred:comparedTo ent:Mario_Kart.
+
+ent:cooking pred:comparedTo ent:Breath_of_the_Wild.
+
+ent:crafting pred:prerequisiteFor ent:gear_upgrades.
+
+ent:iron_ore pred:locatedIn ent:cliffs;
+    pred:requiredFor ent:crafting.
+
+ent:combat a ent:System;
+    pred:hasQuality ent:weighty;
+    pred:comparedTo ent:fighting_games, ent:Devil_May_Cry.
+
+ent:learning-by-observation_system a ent:System;
+    pred:learnsBy ent:observing_enemies;
+    pred:teaches ent:combat_moves, ent:food_ingredients, ent:character_names.
+
+ent:food_ingredients pred:learnedBy ent:hovering_in_shops.
+
+ent:character_names pred:learnedBy ent:speaking_with_characters.
+
+ent:reassembling_Greymane_comrades a ent:Goal;
+    pred:isGoalOf ent:Crimson_Desert;
+    pred:goalDescription "finding and reassembling his Greymane comrades".
+
+ent:world_of_Crimson_Desert a ent:MultiSpeciesWorld.
+
+ent:Crimson_Desert_OverallAssessment a ent:OverallAssessment;
+    pred:category ent:overall_experience;
+    pred:polarity ent:mixed;
+    pred:positive ent:vast_world, ent:vast_MMO-like_activities, ent:glittering_fidelity, ent:technical_proficiency;
+    pred:negative ent:lack_of_character, ent:lack_of_texture, ent:lack_of_charm, ent:time_consumption, ent:lack_of_distinctiveness;
+    pred:mixedQuality ent:modern_bombast_and_banality, ent:maximalist_fever-dream_design, ent:barmy_horse_ledge_launch;
+    pred:comparedTo ent:Candy_Crush, ent:The_Witcher;
+    pred:summary "Crimson Desert is perceived as a vast, technically proficient, maximalist open-world game with glittering presentation, but also as overlarge, time-consuming, and lacking character, texture, charm, and distinctiveness.".
+
+ent:Crimson_Desert_WorldPresentationAssessment a ent:PresentationAssessment;
+    pred:category ent:world_and_presentation;
+    pred:polarity ent:mixed;
+    pred:positive ent:heavenly_Hernand_atmosphere, ent:lovely_and_inviting_vibe, ent:Pywel_gigantic_scale, ent:Pywel_gleaming_prettiness, ent:Sunset_Valley_reveal, ent:Scholastone_setting, ent:towering_trolls, ent:multi-species_world, ent:ravishing_presentation;
+    pred:negative ent:Pywel_lacks_distinctiveness, ent:weak_sensory_texture;
+    pred:comparedTo ent:Rivendell, <https://game-kg.local/entity/Dr._Doolittle>, ent:Snow_White, ent:The_Witcher, ent:cardboard;
+    pred:summary "The world presentation is perceived as beautiful, inviting, huge, and sometimes memorable, especially Hernand, Sunset Valley, Scholastone, and the trolls, but Pywel is also perceived as insufficiently distinctive or textured.".
+
+ent:Crimson_Desert_NarrativeCharacterAssessment a ent:NarrativeAssessment;
+    pred:category ent:narrative_and_characters;
+    pred:polarity ent:negative;
+    pred:observation ent:Greymanes_disbanded_after_conflict, ent:Kliff_survives_abdominal_sword_wound, ent:Greymanes_use_profane_dialogue, ent:story_chapter_structure;
+    pred:negative ent:unconvincing_Greymanes, ent:Kliff_as_vanilla_avatar, ent:undercooked_characters, ent:undercooked_story;
+    pred:summary "The characters and story are perceived as weak: Kliff reads more like a vanilla avatar, the Greymanes do not convince as people, and the characters and story are undercooked despite digestible chaptering.".
+
+ent:Crimson_Desert_CombatAssessment a ent:GameplayAssessment;
+    pred:category ent:combat;
+    pred:polarity ent:mixed;
+    pred:feature ent:taekwondo_combat, ent:melee_weapons, ent:shield, ent:Axiom_Force, ent:Force_Palm, ent:shield_bash, ent:special_moves, ent:kick, ent:air_attack, ent:blinding_light, ent:finishing_moves, ent:grapple_enemies, ent:throw_enemies, ent:throw_objects, ent:spinning_attacks, ent:evasive_roll, ent:pump_kick;
+    pred:positive ent:terrific_fun, ent:weighty_strikes, ent:judicious_hit-stops, ent:fighting_game_cadence, ent:Devil_May_Cry-like_oomph, ent:killer_combat, ent:swaying_grass_field_showdown;
+    pred:negative ent:pesky_camera_issues, ent:erratic_lock-on_system;
+    pred:comparedTo ent:fighting_games, ent:Devil_May_Cry, ent:Sonic_the_Hedgehog, ent:classic_martial_arts_cinema;
+    pred:summary "Combat is perceived as one of the game's strongest areas: fun, weighty, and comparable to fighting games or Devil May Cry, with a swaying grass field showdown that evokes classic martial arts cinema, but it is held back by camera and lock-on issues.".
+
+ent:Crimson_Desert_SystemsOnboardingAssessment a ent:GameplayAssessment;
+    pred:category ent:systems_and_onboarding;
+    pred:polarity ent:mixed;
+    pred:feature ent:madcap_mechanics, ent:loading_screens, ent:shader_loading, ent:learning-by-observation_system, ent:tutorials;
+    pred:positive ent:elegant_learning_by_observation, ent:curiosity_encouragement;
+    pred:negative ent:breakneck_opening_hours, ent:chaotic_mechanic_mass, ent:overwhelming_mechanic_mass, ent:dizzying_mechanical_complexity, ent:system_explanation_burden, ent:tutorials_past_hour_15;
+    pred:summary "The game's systems are perceived as mechanically rich and sometimes inventive, especially the learning-by-observation system, but also dizzying, overwhelming, and burdened by extended tutorials and explanation.".
+
+ent:Crimson_Desert_ActivitiesProgressionAssessment a ent:GameplayAssessment;
+    pred:category ent:activities_progression_and_quest_design;
+    pred:polarity ent:negative;
+    pred:feature ent:fetch_quests, ent:rote_tasks, ent:hunting_criminals, ent:harvesting, ent:crafting, ent:gear_upgrades, ent:bandit-clearing_missions, ent:player_housing, ent:base_management, ent:horse_taming, ent:armour_dyeing, ent:dragon_riding, ent:cooking;
+    pred:negative ent:MMORPG-style_grind, ent:painfully_slow_resource_harvesting, ent:painfully_slow_crafting, ent:crafting_distorts_action_RPG_flow, ent:regressive_quest_design, ent:cynical_approach_to_player_time, ent:unengaging_side_activities, ent:bandit_missions_require_killing_hundreds;
+    pred:comparedTo ent:Black_Desert_Online, ent:Breath_of_the_Wild, <https://game-kg.local/entity/Dragon's_Dogma>;
+    pred:summary "The activity and progression layer is perceived negatively: many activities exist, but resource harvesting and crafting are slow, quest design is regressive, side activities are not especially engaging, and the single-player structure inherits an MMO-like grind.".
+
+ent:Crimson_Desert_PerformanceAssessment a ent:PerformanceAssessment;
+    pred:category ent:technical_performance;
+    pred:polarity ent:positive;
+    pred:platform ent:aged_PC_meeting_recommended_specifications;
+    pred:positive ent:ravishing_presentation_shines_on_aged_PC, ent:technical_proficiency;
+    pred:summary "Technical performance is perceived positively: the ravishing presentation shines even on an aged PC that merely meets the recommended specifications, and the game is technically proficient.".
+
+ent:Crimson_Desert_RecommendationAssessment a ent:RecommendationAssessment;
+    pred:category ent:recommendation;
+    pred:polarity ent:mixed;
+    pred:recommendedFor ent:players_who_value_killer_combat, ent:players_who_value_spectacular_visual_scale, ent:players_who_like_maximalist_open_worlds;
+    pred:notRecommendedFor ent:players_who_dislike_MMO-like_grind, ent:players_who_need_strong_characters_and_story, ent:players_who_dislike_slow_harvesting_and_crafting, ent:players_sensitive_to_time_consumption;
+    pred:summary "The perceived recommendation is conditional: Crimson Desert fits players drawn to killer combat, technical proficiency, and spectacular maximalist scale, but is a poor fit for players who prioritize distinctive writing, engaging side activities, or respect for their time.".

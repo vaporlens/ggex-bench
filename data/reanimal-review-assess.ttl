@@ -1,0 +1,415 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Reanimal .
+ent:article1 pred:reviewer ent:Matt_Wales .
+ent:article1 pred:reviewerRole ent:News_Reporter .
+ent:article1 pred:title "Reanimal review - a thing of phenomenal artistry and mood" .
+ent:Reanimal a ent:HorrorGame .
+ent:Reanimal pred:developer ent:Tarsier .
+ent:Reanimal pred:usesFormula ent:Little_Nightmares_formula .
+ent:Reanimal pred:hasFoundation ent:familiar_foundation .
+ent:Reanimal pred:hasMechanicalFoundation ent:mechanical_foundation .
+ent:Reanimal pred:hasProtagonist ent:Boy .
+ent:Reanimal pred:hasProtagonist ent:Girl .
+ent:Reanimal pred:hasPlayableCharacter ent:Boy .
+ent:Reanimal pred:hasPlayableCharacter ent:Girl .
+ent:Reanimal pred:hasCharacterGroup ent:children .
+ent:Reanimal pred:hasWorld ent:shattered_island .
+ent:Reanimal pred:hasLocation ent:well .
+ent:Reanimal pred:hasLocation ent:threatening_sky .
+ent:Reanimal pred:hasLocation ent:eerie-calm_waters .
+ent:Reanimal pred:hasLocation ent:crumbling_abyssal_caverns .
+ent:Reanimal pred:hasLocation ent:winding_mine-littered_inlets .
+ent:Reanimal pred:hasLocation ent:vast_concrete_fortress .
+ent:Reanimal pred:hasLocation ent:abandoned_industry .
+ent:Reanimal pred:hasLocation ent:desolate_rail_yards .
+ent:Reanimal pred:hasLocation ent:crumbling_urban_squalor .
+ent:Reanimal pred:hasLocation ent:forgotten_farmland .
+ent:Reanimal pred:hasLocation ent:weather-battered_coastlines .
+ent:Reanimal pred:hasLocation ent:carparks .
+ent:Reanimal pred:hasLocation ent:supermarkets .
+ent:Reanimal pred:hasLocation ent:taxi_cabs .
+ent:Reanimal pred:hasLocation ent:school_buses .
+ent:Reanimal pred:hasLocation ent:fog-smothered_oceans .
+ent:Reanimal pred:hasLocation ent:flooded_streets .
+ent:Reanimal pred:hasLocation ent:burnt_out_forests .
+ent:Reanimal pred:hasLocation ent:forgotten_industry .
+ent:Reanimal pred:hasCreature ent:screaming_gulls .
+ent:Reanimal pred:hasCreature ent:amassing_birds .
+ent:Reanimal pred:hasCreature ent:grasping_limbs .
+ent:Reanimal pred:hasEnemyType ent:boss_characters .
+ent:Reanimal pred:hasEnemyType ent:wretched_tortured_creatures .
+ent:Reanimal pred:hasStructure ent:episodic_creature_encounters .
+ent:Reanimal pred:hasStructure ent:introduction_escalation_confrontation_formula .
+ent:Reanimal pred:hasStructure ent:predictable_ebb_and_flow_of_events .
+ent:Reanimal pred:hasSystem ent:camera .
+ent:Reanimal pred:hasSystem ent:voices .
+ent:Reanimal pred:hasSystem ent:dialogue .
+ent:Reanimal pred:hasSystem ent:simple_puzzles .
+ent:Reanimal pred:hasSystem ent:one-button_combat .
+ent:Reanimal pred:hasSystem ent:light_platforming .
+ent:Reanimal pred:hasSystem ent:driving .
+ent:Reanimal pred:hasSystem ent:sailing_segments .
+ent:Reanimal pred:hasSystem ent:checkpointing .
+ent:Reanimal pred:hasSystem ent:failstates .
+ent:Reanimal pred:hasSystem ent:collectibles .
+ent:Reanimal pred:hasMechanic ent:environmental_puzzles .
+ent:Reanimal pred:hasMechanic ent:basic_one-button_combat .
+ent:Reanimal pred:hasMechanic ent:light_platforming .
+ent:Reanimal pred:hasMechanic ent:driving .
+ent:Reanimal pred:hasMechanic ent:sailing .
+ent:Reanimal pred:hasCollectible ent:masks .
+ent:Reanimal pred:hasCollectible ent:concept_art .
+ent:Reanimal pred:hasCollectible ent:esoteric_things .
+ent:Reanimal pred:hasSetPiece ent:collapsing_train-top_chase .
+ent:Reanimal pred:hasSetPiece ent:precarious_cliffside_escape .
+ent:Reanimal pred:hasSetPiece ent:vertiginous_staircase_pursuit .
+ent:Reanimal pred:hasSetPiece ent:bus_stop_transition .
+ent:Reanimal pred:hasSetPiece ent:spectacular_fog_reveal .
+ent:Reanimal pred:hasOpeningImage ent:mouldering_mouth_of_a_well .
+ent:Reanimal pred:hasOpeningTease ent:enigmatic_opening_tease .
+ent:Reanimal pred:hasStoryElement ent:wilfully_elusive_story .
+ent:Reanimal pred:hasStoryElement ent:enigmatic_ending .
+ent:Reanimal pred:hasStoryElement ent:intentionally_anticlimactic_ending .
+ent:Reanimal pred:hasStoryTheme ent:humanity_and_nature_locked_in_a_doomed_cycle_of_corruption .
+ent:Reanimal pred:hasStorytellingMode ent:environmental_design .
+ent:Reanimal pred:hasStorytellingMode ent:mood_piece .
+ent:Reanimal pred:hasUpcomingContent ent:story_DLC .
+ent:Reanimal pred:estimatedDurationHours "8" .
+ent:Reanimal pred:hasTone ent:bleak .
+ent:Reanimal pred:hasTone ent:nasty .
+ent:Reanimal pred:hasTone ent:menacing .
+ent:Reanimal pred:hasTone ent:vicious .
+ent:Reanimal pred:hasTone ent:violent .
+ent:Reanimal pred:hasTone ent:disturbing .
+ent:Reanimal pred:hasTone ent:grimier .
+ent:Reanimal pred:hasTone ent:hopeless .
+ent:Reanimal pred:hasAtmosphere ent:claustrophobic .
+ent:Reanimal pred:hasAtmosphere ent:haunted_isolation .
+ent:Reanimal pred:hasAtmosphere ent:genuine_menace .
+ent:Reanimal pred:hasQuality ent:phenomenal_mood .
+ent:Reanimal pred:hasQuality ent:phenomenal_artistry .
+ent:Reanimal pred:hasQuality ent:utterly_compelling .
+ent:Reanimal pred:hasQuality ent:meaningful_evolution .
+ent:Reanimal pred:hasQuality ent:could_be_more_radical .
+ent:Reanimal pred:hasQuality ent:not_quite_fulfilling .
+ent:Reanimal pred:hasQuality ent:not_especially_scary .
+ent:Reanimal pred:hasDesignIssue ent:adherence_to_routine .
+ent:Reanimal pred:hasDesignIssue ent:familiarity .
+ent:Reanimal pred:hasVisualFeature ent:stark_shadowplay .
+ent:Reanimal pred:hasVisualFeature ent:searing_stabs_of_red .
+ent:Reanimal pred:hasAnimationStyle ent:grotesque_animation_work .
+ent:Reanimal pred:hasSoundDesign ent:relentlessly_oppressive_sound_design .
+ent:Reanimal pred:comparedTo ent:Little_Nightmares .
+ent:Reanimal pred:comparedTo ent:Burton-esque_whimsy .
+ent:Tarsier a ent:Company .
+ent:Tarsier a ent:Studio .
+ent:Tarsier pred:developerOf ent:Little_Nightmares .
+ent:Tarsier pred:developerOf ent:Reanimal .
+ent:Tarsier pred:departedSeries ent:Little_Nightmares .
+ent:Tarsier pred:returnsToGenre ent:horror .
+ent:Tarsier pred:hasFamiliarFormula ent:Little_Nightmares_formula .
+ent:Tarsier pred:hasSetPieceWork ent:meticulous_choreography .
+ent:Little_Nightmares_formula a ent:GameFormula .
+ent:Little_Nightmares_formula pred:usedBy ent:Little_Nightmares .
+ent:Little_Nightmares_formula pred:evolvedBy ent:Reanimal .
+ent:Little_Nightmares a ent:GameSeries .
+ent:Little_Nightmares pred:developedBy ent:Tarsier .
+ent:Little_Nightmares pred:releasedBefore ent:Reanimal .
+ent:Little_Nightmares pred:hasInstallment ent:Little_Nightmares_3 .
+ent:Little_Nightmares pred:hasAffectation ent:enigmatic_opening_tease .
+ent:Little_Nightmares pred:hasAffectation ent:death_return .
+ent:Little_Nightmares_3 a ent:Game .
+ent:Little_Nightmares_3 pred:handledBy ent:elsewhere .
+ent:Little_Nightmares_3 pred:hasResult ent:middling_results .
+ent:Boy a ent:Character .
+ent:Boy pred:characterRole ent:protagonist .
+ent:Boy pred:hasAppearance ent:spindly_limbed_moppet .
+ent:Boy pred:hasQuality ent:precocious .
+ent:Boy pred:siblingOf ent:Girl .
+ent:Boy pred:travelsWith ent:Girl .
+ent:Boy pred:usesVehicle ent:rowboat .
+ent:Boy pred:returnsFromDeathWith ent:Girl .
+ent:Girl a ent:Character .
+ent:Girl pred:characterRole ent:protagonist .
+ent:Girl pred:hasAppearance ent:spindly_limbed_moppet .
+ent:Girl pred:hasQuality ent:precocious .
+ent:Girl pred:siblingOf ent:Boy .
+ent:Girl pred:travelsWith ent:Boy .
+ent:Girl pred:usesVehicle ent:rowboat .
+ent:Girl pred:returnsFromDeathWith ent:Boy .
+ent:rowboat a ent:Vehicle .
+ent:rowboat pred:usedDuring ent:opening_journey .
+ent:rowboat pred:runsAgroundNear ent:vast_concrete_fortress .
+ent:well a ent:Location .
+ent:well pred:hasQuality ent:mouldering .
+ent:well pred:opensOnto ent:threatening_sky .
+ent:threatening_sky a ent:Location .
+ent:threatening_sky pred:hasQuality ent:threatening .
+ent:eerie-calm_waters a ent:Location .
+ent:eerie-calm_waters pred:appearsIn ent:opening_journey .
+ent:crumbling_abyssal_caverns a ent:Location .
+ent:crumbling_abyssal_caverns pred:hasQuality ent:crumbling .
+ent:winding_mine-littered_inlets a ent:Location .
+ent:winding_mine-littered_inlets pred:hasQuality ent:winding .
+ent:winding_mine-littered_inlets pred:hasQuality ent:mine-littered .
+ent:vast_concrete_fortress a ent:Location .
+ent:vast_concrete_fortress pred:hasQuality ent:vast .
+ent:vast_concrete_fortress pred:hasMaterial ent:concrete .
+ent:vast_concrete_fortress pred:castsShadowOver ent:rowboat .
+ent:shattered_island a ent:GameWorld .
+ent:shattered_island pred:worldState ent:ripped_asunder_by_the_ocean .
+ent:shattered_island pred:hasWorldProperty ent:contemporary_dystopia .
+ent:shattered_island pred:hasWorldProperty ent:immediately_familiar .
+ent:shattered_island pred:hasWorldProperty ent:entirely_alien .
+ent:shattered_island pred:contains ent:abandoned_industry .
+ent:shattered_island pred:contains ent:desolate_rail_yards .
+ent:shattered_island pred:contains ent:crumbling_urban_squalor .
+ent:shattered_island pred:contains ent:forgotten_farmland .
+ent:shattered_island pred:contains ent:weather-battered_coastlines .
+ent:abandoned_industry a ent:Location .
+ent:desolate_rail_yards a ent:Location .
+ent:desolate_rail_yards pred:hasQuality ent:desolate .
+ent:crumbling_urban_squalor a ent:Location .
+ent:crumbling_urban_squalor pred:hasQuality ent:crumbling .
+ent:forgotten_farmland a ent:Location .
+ent:forgotten_farmland pred:hasQuality ent:forgotten .
+ent:weather-battered_coastlines a ent:Location .
+ent:weather-battered_coastlines pred:hasQuality ent:weather-battered .
+ent:screaming_gulls a ent:Creature .
+ent:screaming_gulls pred:guide ent:opening_journey .
+ent:amassing_birds a ent:CreatureGroup .
+ent:amassing_birds pred:blight ent:precarious_cliffside_escape .
+ent:wretched_tortured_creatures a ent:EnemyType .
+ent:wretched_tortured_creatures pred:hasQuality ent:genuinely_unsettling .
+ent:wretched_tortured_creatures pred:hasQuality ent:warped .
+ent:wretched_tortured_creatures pred:formedFrom ent:ungodly_fusions .
+ent:ungodly_fusions a ent:CreatureDesign .
+ent:ungodly_fusions pred:formedFrom ent:other_more_terrible_things .
+ent:camera a ent:System .
+ent:camera pred:hasQuality ent:restless .
+ent:camera pred:hasQuality ent:shifting .
+ent:camera pred:hasQuality ent:roving .
+ent:camera pred:breaksAwayFrom ent:side-on_perspective .
+ent:camera pred:frames ent:cinematic_third-person_action .
+ent:camera pred:builds ent:atmosphere .
+ent:camera pred:builds ent:tension .
+ent:camera pred:canCause ent:navigation_frustration .
+ent:camera pred:canCreate ent:spectacular_reveal .
+ent:camera pred:canUnmoor ent:sense_of_reality .
+ent:camera pred:canShift ent:mood .
+ent:camera pred:hasTradeoff ent:form_occasionally_exceeds_function .
+ent:voices a ent:System .
+ent:voices pred:areFirstBigSurpriseOf ent:Reanimal .
+ent:voices pred:couldHaveUndermined ent:haunted_isolation .
+ent:voices pred:hasDeliveryQuality ent:nailed .
+ent:voices pred:deliveryPossiblyBy ent:real_children .
+ent:dialogue a ent:System .
+ent:dialogue pred:firstLine "I thought you were dead" .
+ent:dialogue pred:hasQuality ent:meek .
+ent:dialogue pred:hasQuality ent:accusatory .
+ent:dialogue pred:hasQuality ent:chilling .
+ent:dialogue pred:hasQuality ent:ambiguous .
+ent:dialogue pred:approximateLineCount "12" .
+ent:simple_puzzles a ent:System .
+ent:simple_puzzles pred:typicalStructure ent:find_thing_use_it_here .
+ent:one-button_combat a ent:System .
+ent:one-button_combat pred:usedFor ent:sudden_shock_of_tension .
+ent:collectibles a ent:System .
+ent:collectibles pred:includes ent:masks .
+ent:collectibles pred:includes ent:concept_art .
+ent:collectibles pred:includes ent:esoteric_things .
+ent:exploration a ent:System .
+ent:exploration pred:hasFeature ent:impasses .
+ent:exploration pred:hasFeature ent:half-hidden_passageways .
+ent:exploration pred:hasFeature ent:mysterious_alcoves .
+ent:exploration pred:canBeUsedFor ent:finding_solutions .
+ent:sailing_segments a ent:System .
+ent:sailing_segments pred:hasQuality ent:more_open-ended .
+ent:sailing_segments pred:approximateQuantity ent:handful .
+ent:sailing_segments pred:function ent:palette_cleanser_between_major_areas .
+ent:checkpointing a ent:System .
+ent:checkpointing pred:hasQuality ent:sensible .
+ent:failstates a ent:System .
+ent:failstates pred:hasQuality ent:more_forgiving .
+ent:controls a ent:System .
+ent:controls pred:hasQuality ent:tighter .
+ent:mechanical_foundation a ent:DesignFoundation .
+ent:mechanical_foundation pred:hasQuality ent:perfectly_solid .
+ent:mechanical_foundation pred:hasQuality ent:perhaps_unremarkable .
+ent:forward_momentum a ent:DesignPriority .
+ent:forward_momentum pred:prioritisedBy ent:Tarsier .
+ent:mechanical_escalation a ent:DesignAspect .
+ent:mechanical_escalation pred:deprioritisedBy ent:Reanimal .
+ent:set-piece_work a ent:DesignAspect .
+ent:set-piece_work pred:hasQuality ent:properly_astonishing .
+ent:set-piece_work pred:hasQuality ent:meticulous .
+ent:set-piece_work pred:uses ent:choreography .
+ent:set-piece_work pred:switchesFrom ent:foreboding_silence .
+ent:set-piece_work pred:switchesTo ent:all-out_action .
+ent:spectacle a ent:DesignAspect .
+ent:spectacle pred:creates ent:convincing_sense_of_peril .
+ent:spectacle pred:pairedWith ent:pure_cinema .
+ent:pure_cinema a ent:PresentationQuality .
+ent:pure_cinema pred:createdBy ent:shifting_camera .
+ent:trial-and-error_frustrations a ent:Frustration .
+ent:trial-and-error_frustrations pred:associatedWith ent:Little_Nightmares .
+ent:trial-and-error_frustrations pred:sidesteppedBy ent:Reanimal .
+ent:creature_encounters a ent:Structure .
+ent:creature_encounters pred:hasStep ent:introduction .
+ent:creature_encounters pred:hasStep ent:escalation .
+ent:creature_encounters pred:hasStep ent:final_confrontation .
+ent:collapsing_train-top_chase a ent:SetPiece .
+ent:collapsing_train-top_chase pred:takesPlaceOn ent:train-top .
+ent:precarious_cliffside_escape a ent:SetPiece .
+ent:precarious_cliffside_escape pred:takesPlaceAt ent:cliffside .
+ent:precarious_cliffside_escape pred:blightedBy ent:amassing_birds .
+ent:vertiginous_staircase_pursuit a ent:SetPiece .
+ent:vertiginous_staircase_pursuit pred:viewedFrom ent:above .
+ent:vertiginous_staircase_pursuit pred:features ent:grasping_limbs .
+ent:vertiginous_staircase_pursuit pred:features ent:rising_shadows .
+ent:bus_stop_transition a ent:SetPiece .
+ent:bus_stop_transition pred:usesTechnique ent:tightening_the_frame .
+ent:bus_stop_transition pred:changes ent:mood .
+ent:spectacular_fog_reveal a ent:SetPiece .
+ent:spectacular_fog_reveal pred:features ent:vast_shapes_emerging_through_fog .
+ent:Reddit_theorycrafting a ent:AudienceActivity .
+ent:Reddit_theorycrafting pred:associatedWith ent:ending .
+ent:adherence_to_routine a ent:DesignIssue .
+ent:adherence_to_routine pred:undermines <https://game-kg.local/entity/Reanimal's_thrills> .
+ent:familiarity a ent:HorrorIssue .
+ent:familiarity pred:isEnemyOf ent:horror .
+ent:death_return a ent:GameEvent .
+ent:death_return pred:participants ent:Boy .
+ent:death_return pred:participants ent:Girl .
+ent:death_return pred:posture ent:huddled_together .
+ent:death_return pred:comparedTo ent:premonitory_dream .
+
+# Facet Assessments Link
+ent:Reanimal pred:hasAssessment ent:Reanimal_OverallAssessment,
+    ent:Reanimal_WorldPresentationAssessment,
+    ent:Reanimal_NarrativeCharacterAssessment,
+    ent:Reanimal_CombatAssessment,
+    ent:Reanimal_SystemsOnboardingAssessment,
+    ent:Reanimal_ActivitiesProgressionAssessment,
+    ent:Reanimal_PerformanceAssessment,
+    ent:Reanimal_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:Reanimal_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:phenomenal_mood,
+                  ent:phenomenal_artistry,
+                  ent:meaningful_evolution,
+                  ent:grimly_compelling_journey,
+                  ent:inarguable_thrills,
+                  ent:wildly_more_ambitious ;
+    pred:negative ent:predictable_episodic_structure,
+                  ent:adherence_to_routine,
+                  ent:unfulfilling_narrative_resolution,
+                  ent:lack_of_radicalism ;
+    pred:mixedQuality ent:lack_of_fear_but_full_of_menace,
+                      ent:familiar_foundation ;
+    pred:comparedTo ent:Little_Nightmares ;
+    pred:summary "Reanimal is a game of phenomenal mood and artistry that builds upon Tarsier's familiar Little Nightmares formula in a meaningful and wildly ambitious way. While its relentless pacing, compelling atmosphere, and stellar set-pieces create a grimly fascinating journey, the experience is slightly held back by its predictable episodic structure, a lack of radical departure from established routine, and a wilfully elusive narrative that leaves the ending feeling somewhat unfulfilling." .
+
+# 2. World and Presentation Assessment
+ent:Reanimal_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:stark_shadowplay,
+                  ent:searing_stabs_of_red,
+                  ent:grotesque_animation_work,
+                  ent:relentlessly_oppressive_sound_design,
+                  ent:pure_cinema,
+                  ent:spectacular_reveal,
+                  ent:dystopian_contemporary_aesthetic,
+                  ent:excellent_voice_delivery ;
+    pred:summary "The audiovisual presentation is a masterclass in horror artistry, showcasing pure cinema through a restless shifting camera that frames spectacular vistas. The game constructs a grim contemporary dystopia through stark shadowplay, searing stabs of red, grotesque animation work, and a relentlessly oppressive sound design, all supported by exceptionally delivered, chilling child voice acting that amplifies the atmosphere of genuine menace." .
+
+# 3. Narrative and Characters Assessment
+ent:Reanimal_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:compelling_environmental_storytelling,
+                  ent:chilling_voice_acting,
+                  ent:precocious_protagonists,
+                  ent:intriguing_opening_tease ;
+    pred:negative ent:wilfully_elusive_story,
+                  ent:anticlimactic_ending,
+                  ent:unsatisfying_narrative_resolution ;
+    pred:observation ent:doomed_cycle_of_corruption,
+                     ent:Boy_and_Girl_siblings,
+                     ent:minimal_dialogue ;
+    pred:summary "The narrative follows Boy and Girl, two spindly-limbed siblings, in an elusive story subtly suggested through environmental design rather than a coherent plot, touching on themes of humanity and nature locked in a doomed cycle of corruption. While the precocious protagonists and chillingly ambiguous child dialogue create an engaging mystery, the wilfully elusive plot and intentionally anticlimactic ending designed for theorycrafting leave the story feeling unfulfilling and lacking satisfying resolution." .
+
+# 4. Combat Assessment
+ent:Reanimal_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:one-button_combat,
+                 ent:episodic_creature_encounters,
+                 ent:crescendo_pursuits ;
+    pred:positive ent:shock_of_tension,
+                  ent:unsettling_creature_designs,
+                  ent:convincing_sense_of_peril,
+                  ent:stellar_pursuit_moments ;
+    pred:negative ent:predictable_episodic_framework,
+                  ent:basic_combat_mechanics ;
+    pred:comparedTo ent:Little_Nightmares ;
+    pred:summary "Combat consists of basic one-button mechanics used sparingly to inject tension, while the play is built around episodic creature encounters and dramatic crescendo pursuits. Although the terrifyingly designed bosses and brilliant camera work during chase sequences deliver a convincing sense of peril and panic, the progression of these encounters follows a highly predictable introduction-escalation-confrontation formula borrowed directly from Little Nightmares." .
+
+# 5. Systems and Onboarding Assessment
+ent:Reanimal_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:tighter_controls,
+                 ent:sensible_checkpointing,
+                 ent:forgiving_failstates,
+                 ent:restless_camera ;
+    pred:positive ent:frustration_reduction,
+                  ent:tighter_movement_controls,
+                  ent:sensible_checkpoints,
+                  ent:forgiving_failstates ;
+    pred:negative ent:camera_navigation_issues ;
+    pred:comparedTo ent:Little_Nightmares ;
+    pred:summary "The gameplay systems and player onboarding are highly successful, offering tighter controls, sensible checkpointing, and more forgiving failstates that neatly sidestep the frequent trial-and-error frustrations of Little Nightmares. While the shifting, cinematic camera is spectacular, its form occasionally exceeds function, resulting in occasional navigation frustrations where players can feel lost in sweeping vistas." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:Reanimal_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:simple_puzzles,
+                 ent:light_platforming,
+                 ent:driving,
+                 ent:sailing_segments,
+                 ent:exploration,
+                 ent:collectibles ;
+    pred:positive ent:forward_momentum,
+                  ent:palette_cleanser_sailing,
+                  ent:secrets_and_collectibles,
+                  ent:non-linear_breathing_room ;
+    pred:summary "Activities are designed to prioritize forward momentum with only gentle friction, featuring simple find-and-use puzzles, light platforming, and brief driving sequences. The pacing is enhanced by non-linear breathing room, including exploration for hidden secrets like masks and concept art, alongside open-ended sailing segments that serve as excellent palette cleansers between major areas." .
+
+# 7. Technical Performance Assessment
+ent:Reanimal_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:positive ent:polished_cinematic_execution,
+                  ent:grotesque_animation_performance ;
+    pred:summary "While specific technical performance metrics or hardware platforms were not detailed in the review, the game's cinematic execution is highly polished, with outstanding grotesque animation work and stark shadowplay rendering smoothly to build its compelling, oppressive atmosphere." .
+
+# 8. Recommendation Assessment
+ent:Reanimal_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:horror_fans_seeking_compelling_atmosphere,
+                         ent:fans_of_artistry_and_mood,
+                         ent:Little_Nightmares_fans_seeking_evolution ;
+    pred:notRecommendedFor ent:players_seeking_highly_radical_innovation,
+                            ent:players_seeking_complete_and_clear_narrative_resolution,
+                            ent:players_demanding_highly_complex_combat_systems ;
+    pred:summary "Reanimal is highly recommended for horror enthusiasts, fans of exceptional mood and artistry, and Little Nightmares followers seeking a darker, more mature, and meaningfully evolved successor. It is less recommended for players who demand highly complex mechanical combat or a fully resolved, transparent storyline, given its wilfully elusive plot and reliance on familiar genre routine." .

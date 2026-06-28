@@ -1,0 +1,836 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Diablo_4_Lord_of_Hatred .
+ent:article1 pred:reviewer ent:Fexelea .
+ent:article1 pred:publicationDate "2026-04-21" .
+ent:article1 pred:publicationTime "12:59 PM EDT" .
+ent:Diablo_4_Lord_of_Hatred a ent:Expansion .
+ent:Diablo_4_Lord_of_Hatred pred:expansionOf ent:Diablo_4 .
+ent:Diablo_4_Lord_of_Hatred pred:developer ent:Blizzard .
+ent:Diablo_4_Lord_of_Hatred pred:series ent:Diablo .
+ent:Diablo_4_Lord_of_Hatred pred:genre ent:ARPG .
+ent:Diablo_4_Lord_of_Hatred pred:expansionNumber "2" .
+ent:Diablo_4_Lord_of_Hatred pred:followsExpansion ent:Vessel_of_Hatred .
+ent:Diablo_4_Lord_of_Hatred pred:hasCampaign ent:Lord_of_Hatred_campaign .
+ent:Diablo_4_Lord_of_Hatred pred:hasSetting ent:Isles_of_Skovos .
+ent:Diablo_4_Lord_of_Hatred pred:hasLocation ent:marble_ruins .
+ent:Diablo_4_Lord_of_Hatred pred:hasLocation ent:sun-drenched_coasts .
+ent:Diablo_4_Lord_of_Hatred pred:hasAntagonist ent:Mephisto .
+ent:Diablo_4_Lord_of_Hatred pred:hasClass ent:Paladin .
+ent:Diablo_4_Lord_of_Hatred pred:hasClass ent:Warlock .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:campaign_skip .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:skill_tree .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:level_cap .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Seals .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Charms .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Horadric_Cube .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:War_Plans .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:boss_lairs .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Lair_Keys .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Greater_Lair_Keys .
+ent:Diablo_4_Lord_of_Hatred pred:hasActivity ent:fishing .
+ent:Diablo_4_Lord_of_Hatred pred:hasActivity ent:The_Pit .
+ent:Diablo_4_Lord_of_Hatred pred:hasActivity ent:Infernal_Hordes .
+ent:Diablo_4_Lord_of_Hatred pred:hasEvent ent:Echoing_Hatred .
+ent:Diablo_4_Lord_of_Hatred pred:hasDifficultySystem ent:torment_difficulty_levels .
+ent:Diablo_4_Lord_of_Hatred pred:hasDifficultyLevels "12" .
+ent:Diablo_4_Lord_of_Hatred pred:hasStandardEditionPriceUSD "39.99" .
+ent:Diablo_4_Lord_of_Hatred pred:hasNewPlayerBundlePriceUSD "69.99" .
+ent:Diablo_4_Lord_of_Hatred pred:comparedTo ent:Reaper_of_Souls .
+ent:Diablo_4_Lord_of_Hatred pred:comparedTo ent:Titan_Quest .
+ent:Diablo_4 a ent:Game .
+ent:Diablo_4 pred:genre ent:ARPG .
+ent:Diablo_4 pred:hasExpansion ent:Vessel_of_Hatred .
+ent:Diablo_4 pred:hasExpansion ent:Diablo_4_Lord_of_Hatred .
+ent:Diablo_4 pred:hasBaseCampaign ent:base_campaign .
+ent:Diablo_4 pred:hasRegion ent:Nahantu .
+ent:Diablo_4 pred:hasSystem ent:Mercenary_system .
+ent:Diablo_4 pred:hasClass ent:Spiritborn .
+ent:Diablo_4 pred:hasUpdateHistoryYears "3" .
+ent:Diablo a ent:GameSeries .
+ent:Diablo pred:hasGame ent:Diablo_2 .
+ent:Diablo pred:hasGame ent:Diablo_4 .
+ent:Blizzard a ent:Company .
+ent:Blizzard pred:developerOf ent:Diablo_4 .
+ent:Blizzard pred:developerOf ent:Diablo_4_Lord_of_Hatred .
+ent:Fexelea a ent:Person .
+ent:Fexelea pred:fanOf ent:Diablo .
+ent:Fexelea pred:hasPlayed ent:all_Diablo_games .
+ent:Fexelea pred:playsSeasonally ent:Diablo_4 .
+ent:Vessel_of_Hatred a ent:Expansion .
+ent:Vessel_of_Hatred pred:expansionOf ent:Diablo_4 .
+ent:Vessel_of_Hatred pred:hasTheme ent:jungle .
+ent:Vessel_of_Hatred pred:hasRegion ent:Nahantu .
+ent:Vessel_of_Hatred pred:hasStoryline ent:Kurast_storyline .
+ent:Vessel_of_Hatred pred:introduced ent:Mephisto .
+ent:Vessel_of_Hatred pred:includesClass ent:Spiritborn .
+ent:Vessel_of_Hatred pred:includesSystem ent:Mercenary_system .
+ent:Mephisto a ent:Character .
+ent:Mephisto pred:role ent:Big_Bad .
+ent:Mephisto pred:appearsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Isles_of_Skovos a ent:Region .
+ent:Isles_of_Skovos pred:isAncestralHomeOf ent:humanity .
+ent:Isles_of_Skovos pred:hasVisualTheme ent:ancient_civilization .
+ent:Isles_of_Skovos pred:hasLocation ent:marble_ruins .
+ent:Isles_of_Skovos pred:hasLocation ent:sun-drenched_coasts .
+ent:Isles_of_Skovos pred:comparedTo ent:Titan_Quest .
+ent:Isles_of_Skovos pred:hasQuestStart ent:fishing .
+ent:base_campaign a ent:Campaign .
+ent:base_campaign pred:partOf ent:Diablo_4 .
+ent:base_campaign pred:hasEnvironment ent:wet_mud .
+ent:base_campaign pred:hasEnvironment ent:oppressive_swamps .
+ent:base_campaign pred:hasEnvironment ent:deserts .
+ent:Lord_of_Hatred_campaign a ent:Campaign .
+ent:Lord_of_Hatred_campaign pred:partOf ent:Diablo_4_Lord_of_Hatred .
+ent:Lord_of_Hatred_campaign pred:continuesCharactersFrom ent:previous_campaigns .
+ent:Lord_of_Hatred_campaign pred:hasTheme ent:celestial_conflict .
+ent:Lord_of_Hatred_campaign pred:hasTheme ent:Nepherim .
+ent:Lord_of_Hatred_campaign pred:resolvesThreadsFrom ent:launch .
+ent:Lord_of_Hatred_campaign pred:outperforms ent:Kurast_storyline .
+ent:campaign_skip a ent:Feature .
+ent:campaign_skip pred:allowsSkipping ent:base_campaign .
+ent:campaign_skip pred:allowsSkipping ent:expansion_campaigns .
+ent:campaign_skip pred:canCreate ent:endgame_character .
+ent:Paladin a ent:Class .
+ent:Paladin pred:appearsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Paladin pred:availableThrough ent:preorder .
+ent:Paladin pred:hasBuild ent:Juggernaut .
+ent:Paladin pred:hasQuality ent:powerful .
+ent:Paladin pred:hasQuality ent:tanky .
+ent:Diablo_2 a ent:Game .
+ent:Diablo_2 pred:hasBuild ent:Hammerdin .
+ent:Hammerdin a ent:Build .
+ent:Hammerdin pred:appearsIn ent:Diablo_2 .
+ent:Hammerdin pred:playedIn ent:Hardcore_D2 .
+ent:Hammerdin pred:wasLevel "70" .
+ent:Hardcore_D2 a ent:GameMode .
+ent:Hardcore_D2 pred:modeOf ent:Diablo_2 .
+ent:Juggernaut a ent:Build .
+ent:Juggernaut pred:buildOf ent:Paladin .
+ent:Juggernaut pred:hasFeel ent:RPG_paladin_fantasy .
+ent:Warlock a ent:Class .
+ent:Warlock pred:appearsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Warlock pred:similarTo ent:Necromancer .
+ent:Warlock pred:similarTo ent:Sorcerer .
+ent:Warlock pred:hasSkillLine <https://game-kg.local/entity/Abyss_%2F_Occult_line> .
+ent:Warlock pred:hasSpecialization ent:Abyss .
+ent:Warlock pred:hasSpecialization ent:Occult .
+ent:Warlock pred:hasSpecialization ent:hellfire .
+ent:Warlock pred:hasSpecialization ent:demonology .
+ent:Warlock pred:canBuildAs ent:summoner .
+ent:Warlock pred:canFocusOn ent:fire_damage .
+ent:Warlock pred:canUseAbility ent:Shadowform_teleport .
+ent:Necromancer a ent:Class .
+ent:Sorcerer a ent:Class .
+ent:Abyss a ent:Specialization .
+ent:Occult a ent:Specialization .
+ent:hellfire a ent:Specialization .
+ent:demonology a ent:Specialization .
+ent:summoner a ent:BuildStyle .
+ent:shadow_damage_build a ent:Build .
+ent:fire_damage a ent:DamageType .
+<https://game-kg.local/entity/Abyss_%2F_Occult_line> a ent:SkillLine .
+<https://game-kg.local/entity/Abyss_%2F_Occult_line> pred:hasQuality ent:mobility .
+ent:Shadowform_teleport a ent:Ability .
+ent:Shadowform_teleport pred:abilityType ent:teleport .
+ent:Shadowform_teleport pred:grants ent:stackable_stealth .
+ent:Shadowform_teleport pred:grants ent:unhindered_movement .
+ent:Shadowform_teleport pred:comparedTo ent:lightning_sorceress_movement_speed .
+ent:Shadowform_teleport pred:hasFeel ent:wraith_fantasy .
+ent:skill_tree a ent:System .
+ent:skill_tree pred:updatedIn ent:Diablo_4_Lord_of_Hatred .
+ent:skill_tree pred:hasAdditionalVariantsFor ent:all_classes .
+ent:skill_tree pred:unlockTiedTo ent:level-ups .
+ent:level_cap a ent:SystemChange .
+ent:level_cap pred:raisedTo "70" .
+ent:skill_points a ent:SystemChange .
+ent:skill_points pred:maxPointsPerSkill "15" .
+ent:skill_points pred:previousMaxPointsPerSkill "5" .
+ent:Seals a ent:ProgressionLayer .
+ent:Seals pred:uses ent:Charms .
+ent:Seals pred:supportsSetBuilding ent:true .
+ent:Seals pred:maxCharmsSlotted "6" .
+ent:Charms a ent:Item .
+ent:Charms pred:belongToSetCategory ent:damage .
+ent:Charms pred:belongToSetCategory ent:defense .
+ent:Charms pred:belongToSetCategory ent:utility .
+ent:Charms pred:belongToSetCategory ent:mixed_effects .
+ent:sets a ent:ItemizationConcept .
+ent:sets pred:introducedBy ent:Seals .
+ent:sets pred:doesNotReplace ent:legendaries .
+ent:sets pred:doesNotReplace ent:uniques .
+ent:sets pred:doesNotReplace ent:mythics .
+ent:Horadric_Cube a ent:System .
+ent:Horadric_Cube pred:returnsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Horadric_Cube pred:appearsNear ent:campaign_end .
+ent:Horadric_Cube pred:allows ent:gear_upgrades .
+ent:Horadric_Cube pred:allows ent:item_forging .
+ent:Horadric_Cube pred:supports ent:build-tailored_items .
+ent:Horadric_Cube pred:uses ent:items .
+ent:Horadric_Cube pred:uses ent:materials .
+ent:Horadric_Cube pred:uses ent:recipes .
+ent:Horadric_Cube pred:changesUseOf ent:farmed_items .
+ent:War_Plans a ent:System .
+ent:War_Plans pred:availableAfter ent:epilogue .
+ent:War_Plans pred:controls ent:activity_playlist .
+ent:War_Plans pred:maxActivitiesInPlaylist "5" .
+ent:War_Plans pred:canIncludeActivity ent:The_Pit .
+ent:War_Plans pred:canIncludeActivity ent:Infernal_Hordes .
+ent:War_Plans pred:rewards ent:unique_rewards .
+ent:War_Plans pred:hasFeature ent:map_teleport_feature .
+ent:activity_playlist a ent:Playlist .
+ent:activity_playlist pred:containsActivityCountMax "5" .
+ent:activity_playlist pred:startedBy ent:player .
+ent:map_teleport_feature a ent:Feature .
+ent:map_teleport_feature pred:partOf ent:War_Plans .
+ent:map_teleport_feature pred:teleportsTo ent:selected_activity .
+ent:boss_lairs a ent:System .
+ent:boss_lairs pred:usedFor ent:farming .
+ent:boss_lairs pred:uses ent:Lair_Keys .
+ent:boss_lairs pred:formerlyUsed ent:materials .
+ent:Lair_Keys a ent:Item .
+ent:Lair_Keys pred:usedFor ent:boss_lairs .
+ent:Greater_Lair_Keys a ent:Item .
+ent:Greater_Lair_Keys pred:usedFor ent:harder_bosses .
+ent:Greater_Lair_Keys pred:obtainedFrom ent:boss_lairs .
+ent:Duriel a ent:Boss .
+ent:Duriel pred:requires ent:Greater_Lair_Keys .
+ent:fishing a ent:Activity .
+ent:fishing pred:startsIn ent:Isles_of_Skovos .
+ent:fishing pred:appealsTo ent:collectors .
+ent:fishing pred:possiblyRequires ent:Diablo_4_Lord_of_Hatred .
+ent:Echoing_Hatred a ent:Event .
+ent:Echoing_Hatred pred:hasActivity ent:endless_dungeon .
+ent:torment_difficulty_levels a ent:DifficultySystem .
+ent:torment_difficulty_levels pred:countMax "12" .
+ent:torment_difficulty_levels pred:usedToTest ent:builds .
+ent:performance_issues a ent:TechnicalIssue .
+ent:performance_issues pred:severity ent:mild .
+ent:progression_bugs a ent:TechnicalIssue .
+ent:progression_bugs pred:severity ent:minor .
+ent:relog a ent:Workaround .
+ent:relog pred:resolves ent:most_technical_issues .
+ent:voice_performance a ent:AudioAspect .
+ent:soundtrack a ent:AudioAspect .
+ent:town_ambience a ent:AudioAspect .
+ent:Standard_Edition a ent:Edition .
+ent:Standard_Edition pred:editionOf ent:Diablo_4_Lord_of_Hatred .
+ent:Standard_Edition pred:priceUSD "39.99" .
+ent:Standard_Edition pred:includes ent:Vessel_of_Hatred .
+ent:Standard_Edition pred:targets ent:lapsed_players .
+ent:new_player_bundle a ent:Bundle .
+ent:new_player_bundle pred:includes ent:Diablo_4 .
+ent:new_player_bundle pred:includes ent:Vessel_of_Hatred .
+ent:new_player_bundle pred:includes ent:Diablo_4_Lord_of_Hatred .
+ent:new_player_bundle pred:priceUSD "69.99" .
+ent:new_player_bundle pred:targets ent:completely_new_players .
+ent:Reaper_of_Souls a ent:Expansion .
+ent:Reaper_of_Souls pred:associatedWith ent:Diablo .
+ent:Titan_Quest a ent:ARPG .
+ent:Titan_Quest pred:isFavoriteOf ent:Fexelea .
+ent:Spiritborn a ent:Class .
+ent:Nahantu a ent:Region .
+ent:Mercenary_system a ent:System .
+ent:Kurast_storyline a ent:Storyline .
+ent:lapsed_players a ent:PlayerType .
+ent:completely_new_players a ent:PlayerType .
+ent:loot_refinement_systems a ent:SystemGroup .
+ent:loot_refinement_systems pred:supports ent:player_creativity .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Observation .
+ent:claim1 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim1 pred:aspect ent:review_subject .
+ent:claim1 pred:evidence "we're taking a look at the second major expansion for Blizzard's ARPG" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about ent:reviewer .
+ent:claim2 pred:aspect ent:series_familiarity .
+ent:claim2 pred:evidence "I'm a huge fan of Diablo and have played all the games extensively" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Praise .
+ent:claim3 pred:about ent:Diablo_4 .
+ent:claim3 pred:aspect ent:reviewer_opinion .
+ent:claim3 pred:sentiment ent:positive .
+ent:claim3 pred:evidence "I quite like Diablo 4 and play it seasonally as well" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:Vessel_of_Hatred .
+ent:claim4 pred:aspect ent:theme .
+ent:claim4 pred:evidence "Last year, we got a jungle-themed expansion that brought about Mephisto" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Observation .
+ent:claim5 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim5 pred:aspect ent:antagonist_focus .
+ent:claim5 pred:evidence "Blizzard is finally bringing the fight back to the Big Bad himself: Mephisto" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Observation .
+ent:claim6 pred:about ent:review_process .
+ent:claim6 pred:aspect ent:playtime_and_scope .
+ent:claim6 pred:evidence "We've spent dozens of hours in the ancient Isles of Skovos, putting the massive system overhauls to the test and taking the new classes through the ringer" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Observation .
+ent:claim7 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim7 pred:aspect ent:comparison_framing .
+ent:claim7 pred:comparedTo ent:Reaper_of_Souls .
+ent:claim7 pred:evidence "Is this the \"Reaper of Souls\" moment for Diablo 4?" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:new_players .
+ent:claim8 pred:aspect ent:campaign_skip .
+ent:claim8 pred:evidence "if you are a completely new player, it seems you can opt to skip the base campaign and go straight into the second expansion" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Observation .
+ent:claim9 pred:about ent:second_characters .
+ent:claim9 pred:aspect ent:campaign_skip .
+ent:claim9 pred:evidence "you will be able to skip both the base game and expansions, and create an endgame character if you wish" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Recommendation .
+ent:claim10 pred:about ent:campaign_skip .
+ent:claim10 pred:aspect ent:first_playthrough .
+ent:claim10 pred:sentiment ent:negative .
+ent:claim10 pred:evidence "I would not recommend skipping any campaign the first time you play" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Observation .
+ent:claim11 pred:about ent:story .
+ent:claim11 pred:aspect ent:continuity .
+ent:claim11 pred:evidence "the story follows the same characters and you will be lost without the previous two zones" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim12 pred:aspect ent:narrative_purpose .
+ent:claim12 pred:evidence "aims to bring the narratives of the base game and expansion to a mix and end" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim13 pred:aspect ent:setting .
+ent:claim13 pred:evidence "You will travel to the Isles of Skovos, the ancestral home of humanity" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Praise .
+ent:claim14 pred:about ent:Isles_of_Skovos .
+ent:claim14 pred:aspect ent:first_impression .
+ent:claim14 pred:sentiment ent:positive .
+ent:claim14 pred:evidence "My first impression of this area was very positive" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Praise .
+ent:claim15 pred:about ent:art_team .
+ent:claim15 pred:aspect ent:visual_theme .
+ent:claim15 pred:sentiment ent:positive .
+ent:claim15 pred:evidence "the art team has absolutely nailed the \"ancient civilization\" vibe" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Praise .
+ent:claim16 pred:about ent:Isles_of_Skovos .
+ent:claim16 pred:aspect ent:environment .
+ent:claim16 pred:sentiment ent:positive .
+ent:claim16 pred:comparedTo ent:Titan_Quest .
+ent:claim16 pred:evidence "marble ruins and sun-drenched coasts where I was getting major Titan Quest vibes" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Praise .
+ent:claim17 pred:about ent:Isles_of_Skovos .
+ent:claim17 pred:aspect ent:tonal_contrast .
+ent:claim17 pred:sentiment ent:positive .
+ent:claim17 pred:evidence "It's a refreshing change from the wet mud, oppressive swamps and deserts of the base game" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Praise .
+ent:claim18 pred:about ent:campaign_story .
+ent:claim18 pred:aspect ent:tempo .
+ent:claim18 pred:sentiment ent:positive .
+ent:claim18 pred:evidence "The overall story of the campaign progresses with good tempo" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Praise .
+ent:claim19 pred:about ent:campaign_story .
+ent:claim19 pred:aspect ent:narrative_closure .
+ent:claim19 pred:sentiment ent:positive .
+ent:claim19 pred:evidence "finally bringing more of a feeling of conclusion to the narrative threads left hanging since launch" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Praise .
+ent:claim20 pred:about ent:Diablo_lore .
+ent:claim20 pred:aspect ent:subtleties .
+ent:claim20 pred:sentiment ent:positive .
+ent:claim20 pred:evidence "the subtleties here are well worth a little time invested in youtube videos" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:campaign_story .
+ent:claim21 pred:aspect ent:direction .
+ent:claim21 pred:evidence "the story went in a direction I did not expect" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Critique .
+ent:claim22 pred:about ent:campaign_story .
+ent:claim22 pred:aspect ent:plausibility .
+ent:claim22 pred:sentiment ent:negative .
+ent:claim22 pred:evidence "Some parts seemed a bit far fetched" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Praise .
+ent:claim23 pred:about ent:campaign_story .
+ent:claim23 pred:aspect ent:delivery .
+ent:claim23 pred:sentiment ent:positive .
+ent:claim23 pred:evidence "the overall campaign is well-delivered" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Praise .
+ent:claim24 pred:about ent:campaign_story .
+ent:claim24 pred:aspect ent:theme .
+ent:claim24 pred:sentiment ent:positive .
+ent:claim24 pred:evidence "refocuses the theme of the game in the celestial conflict and the Nepherim" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Praise .
+ent:claim25 pred:about ent:campaign_story .
+ent:claim25 pred:aspect ent:comparison .
+ent:claim25 pred:sentiment ent:positive .
+ent:claim25 pred:comparedTo ent:Kurast_storyline .
+ent:claim25 pred:evidence "it far outperforms the more sidestory feel of the Kurast storyline" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Praise .
+ent:claim26 pred:about ent:new_classes .
+ent:claim26 pred:aspect ent:class_design .
+ent:claim26 pred:sentiment ent:positive .
+ent:claim26 pred:evidence "Blizzard has delivered two distinct flavors of power fantasy here" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Praise .
+ent:claim27 pred:about ent:Paladin .
+ent:claim27 pred:aspect ent:power .
+ent:claim27 pred:sentiment ent:positive .
+ent:claim27 pred:evidence "this is a very powerful class" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Praise .
+ent:claim28 pred:about ent:Paladin .
+ent:claim28 pred:aspect ent:survivability .
+ent:claim28 pred:sentiment ent:positive .
+ent:claim28 pred:evidence "with just the right amount of tankiness to make you feel invincible" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Praise .
+ent:claim29 pred:about ent:Juggernaut .
+ent:claim29 pred:aspect ent:class_feel .
+ent:claim29 pred:sentiment ent:positive .
+ent:claim29 pred:evidence "the feel of the Juggernaut remains my favorite as it delivers on what I expect an RPG paladin to feel like" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Praise .
+ent:claim30 pred:about ent:Warlock .
+ent:claim30 pred:aspect ent:reviewer_preference .
+ent:claim30 pred:sentiment ent:positive .
+ent:claim30 pred:evidence "my actual favorite class of the expansion, the Warlock" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Observation .
+ent:claim31 pred:about ent:Warlock .
+ent:claim31 pred:aspect ent:class_identity .
+ent:claim31 pred:evidence "delivers a similar midpoint between a necromancer and sorcerer" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Praise .
+ent:claim32 pred:about <https://game-kg.local/entity/Abyss_%2F_Occult_line> .
+ent:claim32 pred:aspect ent:mobility .
+ent:claim32 pred:sentiment ent:positive .
+ent:claim32 pred:evidence "the incredibly fun mobility of the Abyss / Occult line" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Praise .
+ent:claim33 pred:about ent:shadow_damage_build .
+ent:claim33 pred:aspect ent:flow .
+ent:claim33 pred:sentiment ent:positive .
+ent:claim33 pred:evidence "which resulted in a shadow damage build, and the flow is incredible" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Praise .
+ent:claim34 pred:about ent:Shadowform_teleport .
+ent:claim34 pred:aspect ent:favorite_addition .
+ent:claim34 pred:sentiment ent:positive .
+ent:claim34 pred:evidence "My favorite addition by far is the new Shadowform teleport" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Observation .
+ent:claim35 pred:about ent:Shadowform_teleport .
+ent:claim35 pred:aspect ent:mechanics .
+ent:claim35 pred:evidence "it grants you a stackable stealth and unhindered movement" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Praise .
+ent:claim36 pred:about ent:Shadowform_teleport .
+ent:claim36 pred:aspect ent:movement_feel .
+ent:claim36 pred:sentiment ent:positive .
+ent:claim36 pred:comparedTo ent:lightning_sorceress_movement_speed .
+ent:claim36 pred:evidence "It feels a bit like the OG movement speed lightning sorc was meant to feel, but this one is done right" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Praise .
+ent:claim37 pred:about ent:Warlock .
+ent:claim37 pred:aspect ent:play_feel .
+ent:claim37 pred:sentiment ent:positive .
+ent:claim37 pred:evidence "it's such a joy to play" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Observation .
+ent:claim38 pred:about ent:Warlock .
+ent:claim38 pred:aspect ent:build_options .
+ent:claim38 pred:evidence "you can build a more traditional summoner or focus on heavy fire damage" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Observation .
+ent:claim39 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim39 pred:aspect ent:systems_overhaul .
+ent:claim39 pred:evidence "Lord of Hatred brings a total revamp to how we play" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Observation .
+ent:claim40 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim40 pred:aspect ent:patch_scale .
+ent:claim40 pred:evidence "This isn't just a patch; it's a restructuring" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Observation .
+ent:claim41 pred:about ent:builds .
+ent:claim41 pred:aspect ent:impact_of_overhaul .
+ent:claim41 pred:evidence "everyone will be remaking their builds" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:level_cap .
+ent:claim42 pred:aspect ent:increase .
+ent:claim42 pred:evidence "The level cap has been raised to 70" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Observation .
+ent:claim43 pred:about ent:skill_tree .
+ent:claim43 pred:aspect ent:class_variants .
+ent:claim43 pred:evidence "the skill tree has been updated with additional variants for all classes" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Observation .
+ent:claim44 pred:about ent:skill_tree .
+ent:claim44 pred:aspect ent:unlock_rules .
+ent:claim44 pred:evidence "You no longer have to put points into the top of the tree to unlock later areas, this is now tied to level-ups" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Observation .
+ent:claim45 pred:about ent:skill_points .
+ent:claim45 pred:aspect ent:point_cap .
+ent:claim45 pred:evidence "The skills have also been buffed from max 5 points to max 15" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Observation .
+ent:claim46 pred:about ent:Seals .
+ent:claim46 pred:aspect ent:progression .
+ent:claim46 pred:evidence "This is a dedicated progression layer where you slot Charms to activate set-building" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Observation .
+ent:claim47 pred:about ent:Seals .
+ent:claim47 pred:aspect ent:charm_capacity .
+ent:claim47 pred:evidence "You can have up to 6 charms slotted depending on the seal you have placed" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Observation .
+ent:claim48 pred:about ent:Charms .
+ent:claim48 pred:aspect ent:set_categories .
+ent:claim48 pred:evidence "charms belong to one of three or four sets that give damage, defense, utility or a mix of effects" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Praise .
+ent:claim49 pred:about ent:Seals .
+ent:claim49 pred:aspect ent:set_implementation .
+ent:claim49 pred:sentiment ent:positive .
+ent:claim49 pred:evidence "Adding these is a good idea" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Praise .
+ent:claim50 pred:about ent:Seals .
+ent:claim50 pred:aspect ent:itemization_compatibility .
+ent:claim50 pred:sentiment ent:positive .
+ent:claim50 pred:evidence "it allows the developers to introduce sets without killing legendaries, uniques and mythics" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about ent:Horadric_Cube .
+ent:claim51 pred:aspect ent:return_timing .
+ent:claim51 pred:evidence "Making its return near the end of the campaign" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Observation .
+ent:claim52 pred:about ent:Horadric_Cube .
+ent:claim52 pred:aspect ent:gear_crafting .
+ent:claim52 pred:evidence "the Cube allows you to upgrade gear and forge new items tailored to your build" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Praise .
+ent:claim53 pred:about ent:Horadric_Cube .
+ent:claim53 pred:aspect ent:customization .
+ent:claim53 pred:sentiment ent:positive .
+ent:claim53 pred:evidence "It brings unprecedented customization to the endgame" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Praise .
+ent:claim54 pred:about ent:Horadric_Cube .
+ent:claim54 pred:aspect ent:farmed_item_usage .
+ent:claim54 pred:sentiment ent:positive .
+ent:claim54 pred:evidence "it truly does change the way you can use your farmed items" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Praise .
+ent:claim55 pred:about ent:activities .
+ent:claim55 pred:aspect ent:reward_loop .
+ent:claim55 pred:sentiment ent:positive .
+ent:claim55 pred:evidence "every activity has the extra reward of feeding my horadric cube addiction" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Observation .
+ent:claim56 pred:about ent:War_Plans .
+ent:claim56 pred:aspect ent:availability .
+ent:claim56 pred:evidence "Accessible after the epilogue" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Observation .
+ent:claim57 pred:about ent:War_Plans .
+ent:claim57 pred:aspect ent:playlist_structure .
+ent:claim57 pred:evidence "lets you control a playlist of up to five activities that you can do in a row" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Observation .
+ent:claim58 pred:about ent:War_Plans .
+ent:claim58 pred:aspect ent:activity_examples .
+ent:claim58 pred:evidence "like The Pit or Infernal Hordes" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Praise .
+ent:claim59 pred:about ent:War_Plans .
+ent:claim59 pred:aspect ent:system_integration .
+ent:claim59 pred:sentiment ent:positive .
+ent:claim59 pred:evidence "a very smart way to bring together the somewhat disjointed systems of progression" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Praise .
+ent:claim60 pred:about ent:War_Plans .
+ent:claim60 pred:aspect ent:usability .
+ent:claim60 pred:sentiment ent:positive .
+ent:claim60 pred:evidence "It's also very easy to use" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Observation .
+ent:claim61 pred:about ent:War_Plans .
+ent:claim61 pred:aspect ent:teleport_feature .
+ent:claim61 pred:evidence "your map has an easy \"teleport\" feature that takes you to the activity right from where you are" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Observation .
+ent:claim62 pred:about ent:boss_lairs .
+ent:claim62 pred:aspect ent:simplification .
+ent:claim62 pred:evidence "the boss lairs we all use for farming got a bit simple with \"Lair Keys\" instead of weird materials" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Observation .
+ent:claim63 pred:about ent:Greater_Lair_Keys .
+ent:claim63 pred:aspect ent:boss_progression .
+ent:claim63 pred:evidence "kill it and get a \"Greater Lair Key\" for the harder bosses like Duriel" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Praise .
+ent:claim64 pred:about ent:boss_lairs .
+ent:claim64 pred:aspect ent:key_change .
+ent:claim64 pred:sentiment ent:positive .
+ent:claim64 pred:evidence "Overall a good change IMO" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Critique .
+ent:claim65 pred:about ent:fishing .
+ent:claim65 pred:aspect ent:usefulness .
+ent:claim65 pred:sentiment ent:negative .
+ent:claim65 pred:evidence "I'm mentioning this even though it's rather pointless" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Observation .
+ent:claim66 pred:about ent:fishing .
+ent:claim66 pred:aspect ent:audience .
+ent:claim66 pred:evidence "it'll probably appeal to the collectors out there" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:fishing .
+ent:claim67 pred:aspect ent:expansion_gating .
+ent:claim67 pred:evidence "since the quest starts in Skovos I think it's only for expansion players" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Observation .
+ent:claim68 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim68 pred:aspect ent:content_strategy .
+ent:claim68 pred:evidence "this expansion does less of adding more activities and instead expands or connects existing systems" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Praise .
+ent:claim69 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim69 pred:aspect ent:systems_refinement .
+ent:claim69 pred:sentiment ent:positive .
+ent:claim69 pred:evidence "refining and optimizing them with a large base patch" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Praise .
+ent:claim70 pred:about ent:content_usage .
+ent:claim70 pred:aspect ent:meaningfulness .
+ent:claim70 pred:sentiment ent:positive .
+ent:claim70 pred:evidence "using all the content in a much more meaningful way via the cube and the war plans" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Praise .
+ent:claim71 pred:about ent:developer_strategy .
+ent:claim71 pred:aspect ent:systems_focus .
+ent:claim71 pred:sentiment ent:positive .
+ent:claim71 pred:evidence "I think this was probably a smart move by the developers" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Critique .
+ent:claim72 pred:about ent:Diablo_4 .
+ent:claim72 pred:aspect ent:systems_bloat .
+ent:claim72 pred:sentiment ent:negative .
+ent:claim72 pred:evidence "there are too many mechanics and systems already" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Critique .
+ent:claim73 pred:about ent:endgame .
+ent:claim73 pred:aspect ent:direction .
+ent:claim73 pred:sentiment ent:negative .
+ent:claim73 pred:evidence "the endgame needs some sense of direction for the casual player to engage with it well" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Praise .
+ent:claim74 pred:about ent:Blizzard .
+ent:claim74 pred:aspect ent:vibe .
+ent:claim74 pred:sentiment ent:positive .
+ent:claim74 pred:evidence "Blizzard has always been the industry leader in \"vibe,\" and Lord of Hatred is no exception" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Praise .
+ent:claim75 pred:about ent:Isles_of_Skovos .
+ent:claim75 pred:aspect ent:realization .
+ent:claim75 pred:sentiment ent:positive .
+ent:claim75 pred:evidence "The isles of Skovos are very well realized" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Praise .
+ent:claim76 pred:about ent:monster_design .
+ent:claim76 pred:aspect ent:visual_design .
+ent:claim76 pred:sentiment ent:positive .
+ent:claim76 pred:evidence "I enjoyed seeing the new monster and dungeon designs" .
+ent:article1 pred:claims ent:claim77 .
+ent:claim77 a ent:Praise .
+ent:claim77 pred:about ent:dungeon_design .
+ent:claim77 pred:aspect ent:visual_design .
+ent:claim77 pred:sentiment ent:positive .
+ent:claim77 pred:evidence "I enjoyed seeing the new monster and dungeon designs" .
+ent:article1 pred:claims ent:claim78 .
+ent:claim78 a ent:Praise .
+ent:claim78 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim78 pred:aspect ent:visuals .
+ent:claim78 pred:sentiment ent:positive .
+ent:claim78 pred:evidence "The game is beautiful and looks amazing on my PC" .
+ent:article1 pred:claims ent:claim79 .
+ent:claim79 a ent:Praise .
+ent:claim79 pred:about ent:new_class_animations .
+ent:claim79 pred:aspect ent:animation .
+ent:claim79 pred:sentiment ent:positive .
+ent:claim79 pred:evidence "the animations for the new classes are really flashy and fun" .
+ent:article1 pred:claims ent:claim80 .
+ent:claim80 a ent:Critique .
+ent:claim80 pred:about ent:performance .
+ent:claim80 pred:aspect ent:review_build .
+ent:claim80 pred:sentiment ent:negative .
+ent:claim80 pred:evidence "I encountered mild performance issues" .
+ent:article1 pred:claims ent:claim81 .
+ent:claim81 a ent:Critique .
+ent:claim81 pred:about ent:progression_bugs .
+ent:claim81 pred:aspect ent:review_build .
+ent:claim81 pred:sentiment ent:negative .
+ent:claim81 pred:evidence "I encountered ... minor progression bugs" .
+ent:article1 pred:claims ent:claim82 .
+ent:claim82 a ent:Observation .
+ent:claim82 pred:about ent:technical_issues .
+ent:claim82 pred:aspect ent:workaround .
+ent:claim82 pred:evidence "Most were resolved by a simple relog" .
+ent:article1 pred:claims ent:claim83 .
+ent:claim83 a ent:Observation .
+ent:claim83 pred:about ent:technical_issues .
+ent:claim83 pred:aspect ent:developer_response .
+ent:claim83 pred:evidence "The developers said it's on their fix list" .
+ent:article1 pred:claims ent:claim84 .
+ent:claim84 a ent:Praise .
+ent:claim84 pred:about ent:voice_performance .
+ent:claim84 pred:aspect ent:audio .
+ent:claim84 pred:sentiment ent:positive .
+ent:claim84 pred:evidence "the game sustains its spectacular voice performance" .
+ent:article1 pred:claims ent:claim85 .
+ent:claim85 a ent:Praise .
+ent:claim85 pred:about ent:soundtrack .
+ent:claim85 pred:aspect ent:audio .
+ent:claim85 pred:sentiment ent:positive .
+ent:claim85 pred:evidence "delivers another excellent soundtrack that I have zero complaints about" .
+ent:article1 pred:claims ent:claim86 .
+ent:claim86 a ent:Praise .
+ent:claim86 pred:about ent:town_ambience .
+ent:claim86 pred:aspect ent:audio .
+ent:claim86 pred:sentiment ent:positive .
+ent:claim86 pred:evidence "Idling in town is a pleasure as always" .
+ent:article1 pred:claims ent:claim87 .
+ent:claim87 a ent:Observation .
+ent:claim87 pred:about ent:Standard_Edition .
+ent:claim87 pred:aspect ent:price .
+ent:claim87 pred:evidence "The most surprising part of the pricing strategy is that the Standard Edition ($39.99)" .
+ent:article1 pred:claims ent:claim88 .
+ent:claim88 a ent:Praise .
+ent:claim88 pred:about ent:Standard_Edition .
+ent:claim88 pred:aspect ent:included_expansion .
+ent:claim88 pred:sentiment ent:positive .
+ent:claim88 pred:evidence "actually includes the full Vessel of Hatred expansion for free if you don't already own it" .
+ent:article1 pred:claims ent:claim89 .
+ent:claim89 a ent:Praise .
+ent:claim89 pred:about ent:Standard_Edition .
+ent:claim89 pred:aspect ent:catch-up_value .
+ent:claim89 pred:sentiment ent:positive .
+ent:claim89 pred:evidence "making it an incredible \"catch-up\" mechanic for lapsed players" .
+ent:article1 pred:claims ent:claim90 .
+ent:claim90 a ent:Observation .
+ent:claim90 pred:about ent:Vessel_of_Hatred_bundle_contents .
+ent:claim90 pred:aspect ent:included_content .
+ent:claim90 pred:evidence "This effectively bundles the Spiritborn class, the Nahantu region, and the Mercenary system into your purchase" .
+ent:article1 pred:claims ent:claim91 .
+ent:claim91 a ent:Observation .
+ent:claim91 pred:about ent:new_player_bundle .
+ent:claim91 pred:aspect ent:price_and_contents .
+ent:claim91 pred:evidence "For completely new players you are getting the base game and the two expansions for $69.99" .
+ent:article1 pred:claims ent:claim92 .
+ent:claim92 a ent:Praise .
+ent:claim92 pred:about ent:new_player_bundle .
+ent:claim92 pred:aspect ent:value .
+ent:claim92 pred:sentiment ent:positive .
+ent:claim92 pred:evidence "It's a fantastic deal" .
+ent:article1 pred:claims ent:claim93 .
+ent:claim93 a ent:Praise .
+ent:claim93 pred:about ent:War_Plans .
+ent:claim93 pred:aspect ent:coherence .
+ent:claim93 pred:sentiment ent:positive .
+ent:claim93 pred:evidence "bring together the many game activities as one coherent objective" .
+ent:article1 pred:claims ent:claim94 .
+ent:claim94 a ent:Praise .
+ent:claim94 pred:about ent:War_Plans .
+ent:claim94 pred:aspect ent:flow .
+ent:claim94 pred:sentiment ent:positive .
+ent:claim94 pred:evidence "making it a lot easier to run from one thing to the next rather seamlessly" .
+ent:article1 pred:claims ent:claim95 .
+ent:claim95 a ent:Praise .
+ent:claim95 pred:about ent:Horadric_Cube .
+ent:claim95 pred:aspect ent:customization .
+ent:claim95 pred:sentiment ent:positive .
+ent:claim95 pred:evidence "the horadric cube and seals add more to customization" .
+ent:article1 pred:claims ent:claim96 .
+ent:claim96 a ent:Praise .
+ent:claim96 pred:about ent:Seals .
+ent:claim96 pred:aspect ent:customization .
+ent:claim96 pred:sentiment ent:positive .
+ent:claim96 pred:evidence "the horadric cube and seals add more to customization" .
+ent:article1 pred:claims ent:claim97 .
+ent:claim97 a ent:Observation .
+ent:claim97 pred:about ent:torment_difficulty_levels .
+ent:claim97 pred:aspect ent:build_testing .
+ent:claim97 pred:evidence "to test those builds, we now have up to 12 torment difficulty levels" .
+ent:article1 pred:claims ent:claim98 .
+ent:claim98 a ent:Observation .
+ent:claim98 pred:about ent:Echoing_Hatred .
+ent:claim98 pred:aspect ent:endless_dungeon .
+ent:claim98 pred:evidence "an endless dungeon in the Echoing Hatred event" .
+ent:article1 pred:claims ent:claim99 .
+ent:claim99 a ent:Praise .
+ent:claim99 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim99 pred:aspect ent:overall_impact .
+ent:claim99 pred:sentiment ent:positive .
+ent:claim99 pred:evidence "Lord of Hatred is an impactful expansion for Diablo 4" .
+ent:article1 pred:claims ent:claim100 .
+ent:claim100 a ent:Praise .
+ent:claim100 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim100 pred:aspect ent:content .
+ent:claim100 pred:sentiment ent:positive .
+ent:claim100 pred:evidence "not only adds classes and content" .
+ent:article1 pred:claims ent:claim101 .
+ent:claim101 a ent:Praise .
+ent:claim101 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim101 pred:aspect ent:cohesion .
+ent:claim101 pred:sentiment ent:positive .
+ent:claim101 pred:evidence "succeeds in bringing together three years of a development marathon and making the game feel cohesive" .
+ent:article1 pred:claims ent:claim102 .
+ent:claim102 a ent:Praise .
+ent:claim102 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim102 pred:aspect ent:completeness .
+ent:claim102 pred:sentiment ent:positive .
+ent:claim102 pred:evidence "making the game feel ... a complete experience" .
+ent:article1 pred:claims ent:claim103 .
+ent:claim103 a ent:Critique .
+ent:claim103 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim103 pred:aspect ent:landmass .
+ent:claim103 pred:sentiment ent:negative .
+ent:claim103 pred:evidence "While not the content powerhouse some may have expected in terms of landmass" .
+ent:article1 pred:claims ent:claim104 .
+ent:claim104 a ent:Observation .
+ent:claim104 pred:about ent:Diablo_4 .
+ent:claim104 pred:aspect ent:scale .
+ent:claim104 pred:evidence "Diablo 4 is such a massive game" .
+ent:article1 pred:claims ent:claim105 .
+ent:claim105 a ent:Praise .
+ent:claim105 pred:about ent:loot_refinement_systems .
+ent:claim105 pred:aspect ent:player_creativity .
+ent:claim105 pred:sentiment ent:positive .
+ent:claim105 pred:evidence "finally giving player creativity free reign via loot refinement systems" .
+ent:article1 pred:claims ent:claim106 .
+ent:claim106 a ent:Praise .
+ent:claim106 pred:about ent:Diablo_4_Lord_of_Hatred .
+ent:claim106 pred:aspect ent:recommendation .
+ent:claim106 pred:sentiment ent:positive .
+ent:claim106 pred:evidence "makes it well worth playing" .

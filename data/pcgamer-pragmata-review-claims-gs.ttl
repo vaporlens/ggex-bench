@@ -1,0 +1,518 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review.
+ent:article1 pred:reviewOf ent:Pragmata.
+ent:article1 pred:reviewer ent:Justin_Wagner.
+ent:article1 pred:publisher ent:PC_Gamer.
+ent:article1 pred:publishedDate "13 April 2026".
+ent:article1 pred:reviewYear "2026".
+ent:Pragmata a ent:ThirdPersonShooter.
+ent:Pragmata pred:developer ent:Capcom.
+ent:Pragmata pred:publisher ent:Capcom.
+ent:Pragmata pred:hasStructure ent:linear_campaign.
+ent:Pragmata pred:playerMode ent:SinglePlayer.
+ent:Pragmata pred:hasProtagonist ent:Hugh.
+ent:Pragmata pred:hasPlayableCharacter ent:Hugh.
+ent:Pragmata pred:hasPlayableCharacter ent:Diana.
+ent:Pragmata pred:hasCharacter ent:IDUS.
+ent:Pragmata pred:hasAntagonist ent:IDUS.
+ent:Pragmata pred:hasOrganization ent:Delphi_Corporation.
+ent:Pragmata pred:hasEnemyType ent:hostile_robots.
+ent:Pragmata pred:hasEnemyType ent:drone.
+ent:Pragmata pred:hasEnemyType ent:enemy_bots.
+ent:Pragmata pred:hasEnemyType ent:shielded_enemies.
+ent:Pragmata pred:hasEnemyType ent:automated_driller_worm.
+ent:Pragmata pred:hasLocation ent:collapsing_moonbase.
+ent:Pragmata pred:hasLocation ent:overgrown_terrarium.
+ent:Pragmata pred:hasLocation ent:desolate_crater.
+ent:Pragmata pred:hasLocation ent:AI-generated_New_York.
+ent:Pragmata pred:hasLocation ent:upgradeable_shelter.
+ent:Pragmata pred:hasLocation <https://game-kg.local/entity/child's_play_area>.
+ent:Pragmata pred:hasLocation ent:Earth.
+ent:Pragmata pred:hasLocation ent:ocean.
+ent:Pragmata pred:hasLocation ent:lunar_installation.
+ent:Pragmata pred:hasVisualElement ent:gleaming_spires.
+ent:Pragmata pred:hasVisualElement ent:3D-printed_filament_spikes.
+ent:Pragmata pred:hasVisualElement ent:mecha_flair.
+ent:Pragmata pred:hasVisualElement ent:motionless_taxi_cabs.
+ent:Pragmata pred:hasVisualElement ent:digital_clouds.
+ent:Pragmata pred:hasVisualElement ent:huge_LCD_screens.
+ent:Pragmata pred:hasCreature ent:holographic_animals.
+ent:Pragmata pred:hasSystem ent:shooting.
+ent:Pragmata pred:hasSystem ent:hacking_system.
+ent:Pragmata pred:hasSystem ent:upgrade_system.
+ent:Pragmata pred:hasSystem ent:postgame_challenges.
+ent:Pragmata pred:hasSystem ent:standard_difficulty.
+ent:Pragmata pred:hasMechanic ent:tile_maze_navigation.
+ent:Pragmata pred:hasMechanic ent:remote_hacking.
+ent:Pragmata pred:hasMechanic ent:weak_spot_exposure.
+ent:Pragmata pred:hasMechanic ent:slow-mo_dodge.
+ent:Pragmata pred:hasMechanic ent:jet_boost.
+ent:Pragmata pred:hasMechanic ent:weapon_swapping.
+ent:Pragmata pred:hasMechanic ent:disposable_guns.
+ent:Pragmata pred:hasMechanic ent:special_nodes.
+ent:Pragmata pred:hasMechanic ent:sticky_bombs.
+ent:Pragmata pred:hasMechanic ent:decoy_gun.
+ent:Pragmata pred:hasMechanic ent:ground_hazards.
+ent:Pragmata pred:hasMechanic ent:status_effects.
+ent:Pragmata pred:hasMechanic <https://game-kg.local/entity/New_Game+>.
+ent:Pragmata pred:hasMechanic ent:endgame_mission_mode.
+ent:Pragmata pred:hasMechanic ent:Lunatic_difficulty.
+ent:Pragmata pred:hasReward ent:new_costumes.
+ent:Pragmata pred:hasReward ent:weaponry.
+ent:Pragmata pred:hasTheme ent:reckless_technological_advancement.
+ent:Pragmata pred:hasTheme ent:humanity.
+ent:Pragmata pred:hasTheme ent:homesickness.
+ent:Pragmata pred:hasTheme ent:AI-poisoned_future.
+ent:Pragmata pred:hasTheme ent:space_exploration.
+ent:Pragmata pred:hasTheme ent:protecting_a_child.
+ent:Pragmata pred:hasTheme ent:shared_homesickness.
+ent:Pragmata pred:hasTheme ent:future_malaise.
+ent:Pragmata pred:hasMusic ent:Black_Dog.
+ent:Pragmata pred:estimatedDurationHours "under 10".
+ent:Pragmata pred:hasSkillCeiling ent:sky-high.
+ent:Pragmata pred:hasAesthetic ent:NASApunk.
+ent:Pragmata pred:hasAesthetic ent:late_aughts_throwback.
+ent:Pragmata pred:comparedTo ent:Xbox_360-era_linear_third-person_shooters.
+ent:Pragmata pred:comparedTo ent:Starfield.
+ent:Pragmata pred:comparedTo ent:Dead_Space.
+ent:Pragmata pred:comparedTo ent:Bayonetta.
+ent:Pragmata pred:comparedTo ent:cult_classic.
+ent:Pragmata pred:comparedTo ent:pinball.
+ent:Capcom a ent:Company.
+ent:PC_Gamer a ent:Publication.
+ent:Justin_Wagner a ent:Reviewer.
+ent:Hugh_and_Diana a ent:Duo.
+ent:Hugh_and_Diana pred:hasMember ent:Hugh.
+ent:Hugh_and_Diana pred:hasMember ent:Diana.
+ent:Hugh a ent:Character.
+ent:Hugh pred:characterRole ent:astronaut.
+ent:Hugh pred:strandedOn ent:collapsing_moonbase.
+ent:Hugh pred:usesWeapon ent:3D-printed_guns.
+ent:Hugh pred:usesWeapon ent:shotgun.
+ent:Hugh pred:usesWeapon ent:sticky_bombs.
+ent:Hugh pred:usesWeapon ent:decoy_gun.
+ent:Hugh pred:protects ent:Diana.
+ent:Hugh pred:fatherFigureTo ent:Diana.
+ent:Hugh pred:teachesAbout ent:Earth.
+ent:Hugh pred:values ent:humanity.
+ent:Diana a ent:Character.
+ent:Diana pred:characterRole ent:android.
+ent:Diana pred:characterRole ent:childlike_android.
+ent:Diana pred:canUseAbility ent:remote_hacking.
+ent:Diana pred:canHack ent:heat-seeking_bombs.
+ent:Diana pred:canHack ent:enemies_from_afar.
+ent:Diana pred:doesNotRemember ent:why_she_was_created.
+ent:Diana pred:doesNotUnderstand ent:birthdays.
+ent:Diana pred:doesNotUnderstand ent:sunsets.
+ent:Diana pred:couldBeRebuiltFrom ent:spare_parts.
+ent:Diana pred:wantsToLearnAbout ent:Earth.
+ent:Diana pred:longsToUnderstand ent:why_the_ocean_is_beautiful.
+ent:Diana pred:playsIn <https://game-kg.local/entity/child's_play_area>.
+ent:Diana pred:invitesToPlay ent:hide-and-seek.
+ent:Diana pred:nurtures ent:budding_humanity.
+ent:IDUS a ent:AI.
+ent:IDUS pred:characterRole ent:station_computer.
+ent:IDUS pred:isMalicious ent:true.
+ent:IDUS pred:isAntagonist ent:true.
+ent:IDUS pred:comparedTo ent:GLaDOS.
+ent:IDUS pred:comparedTo ent:AM.
+ent:IDUS pred:comparedTo ent:SHODAN.
+ent:Delphi_Corporation a ent:Corporation.
+ent:Delphi_Corporation pred:uses ent:AI.
+ent:Delphi_Corporation pred:recreates ent:Earth_things.
+ent:Delphi_Corporation pred:recreates ent:New_York_City.
+ent:collapsing_moonbase a ent:Moonbase.
+ent:collapsing_moonbase pred:inhabitedBy ent:hostile_robots.
+ent:overgrown_terrarium a ent:Stage.
+ent:overgrown_terrarium pred:populatedBy ent:holographic_animals.
+ent:desolate_crater a ent:Stage.
+ent:desolate_crater pred:ruledBy ent:automated_driller_worm.
+ent:AI-generated_New_York a ent:Stage.
+ent:AI-generated_New_York pred:hasVisualElement ent:motionless_taxi_cabs.
+ent:AI-generated_New_York pred:hasVisualElement ent:melting_sidewalks.
+ent:lunar_installation a ent:Location.
+ent:lunar_installation pred:hasTowerLabel ent:Babel.
+ent:Earth a ent:Planet.
+ent:ocean a ent:NaturalFeature.
+ent:hacking_system a ent:System.
+ent:hacking_system pred:uses ent:tile_maze.
+ent:hacking_system pred:usesInput ent:controller_face_buttons.
+ent:hacking_system pred:usesInput ent:side_mouse_button.
+ent:hacking_system pred:usesInput ent:cursor.
+ent:hacking_system pred:exposes ent:weak_spots.
+ent:hacking_system pred:canApplyEffect ent:more_damage.
+ent:hacking_system pred:canApplyEffect ent:armor_shred.
+ent:hacking_system pred:canApplyEffect ent:friendly_fire.
+ent:hacking_system pred:canApplyEffect ent:immobilization.
+ent:special_nodes a ent:Mechanic.
+ent:special_nodes pred:appearRandomly ent:true.
+ent:special_nodes pred:canApplyEffect ent:more_damage.
+ent:special_nodes pred:canApplyEffect ent:armor_shred.
+ent:special_nodes pred:canApplyEffect ent:friendly_fire.
+ent:special_nodes pred:canApplyEffect ent:immobilization.
+ent:sticky_bombs a ent:Weapon.
+ent:sticky_bombs pred:shrinks ent:hack_screen.
+ent:decoy_gun a ent:Weapon.
+ent:decoy_gun pred:canDistract ent:dangerous_bots.
+ent:disposable_guns a ent:Mechanic.
+ent:disposable_guns pred:discardedWhen ent:out_of_ammo.
+ent:upgradeable_shelter a ent:Shelter.
+ent:upgradeable_shelter pred:allows ent:restocking.
+ent:upgradeable_shelter pred:allows ent:upgrading.
+ent:upgradeable_shelter pred:allows ent:gazing_at_digital_clouds.
+ent:postgame_challenges a ent:Content.
+ent:postgame_challenges pred:includes <https://game-kg.local/entity/New_Game+>.
+ent:postgame_challenges pred:includes ent:endgame_mission_mode.
+ent:postgame_challenges pred:includes ent:Lunatic_difficulty.
+ent:endgame_mission_mode pred:returnsPlayerTo ent:cleared_areas.
+ent:endgame_mission_mode pred:unlocks ent:new_costumes.
+ent:endgame_mission_mode pred:unlocks ent:weaponry.
+ent:Black_Dog a ent:Song.
+ent:Black_Dog pred:artist ent:Led_Zeppelin.
+ent:Led_Zeppelin a ent:Band.
+ent:GLaDOS a ent:AI.
+ent:AM a ent:AI.
+ent:SHODAN a ent:AI.
+ent:Starfield pred:hasAesthetic ent:NASApunk.
+ent:article1 pred:claims ent:claim1.
+ent:claim1 a ent:Praise.
+ent:claim1 pred:about ent:Pragmata.
+ent:claim1 pred:aspect ent:overall_concept.
+ent:claim1 pred:sentiment ent:positive.
+ent:claim1 pred:evidence "Short and sweet, Pragmata is a snazzy late aughts throwback".
+ent:article1 pred:claims ent:claim2.
+ent:claim2 a ent:Praise.
+ent:claim2 pred:about ent:Pragmata.
+ent:claim2 pred:aspect ent:mechanics.
+ent:claim2 pred:sentiment ent:positive.
+ent:claim2 pred:evidence "elevated by a terrific sense of feedback and momentum".
+ent:article1 pred:claims ent:claim3.
+ent:claim3 a ent:Observation.
+ent:claim3 pred:about ent:Pragmata.
+ent:claim3 pred:aspect ent:overall_concept.
+ent:claim3 pred:comparedTo ent:Xbox_360-era_linear_third-person_shooters.
+ent:claim3 pred:evidence "a very familiar homage to Xbox 360-era linear third-person shooters".
+ent:article1 pred:claims ent:claim4.
+ent:claim4 a ent:Praise.
+ent:claim4 pred:about ent:Pragmata.
+ent:claim4 pred:aspect ent:overall_experience.
+ent:claim4 pred:sentiment ent:positive.
+ent:claim4 pred:evidence "one of the most entertaining adventures I've played in ages".
+ent:article1 pred:claims ent:claim5.
+ent:claim5 a ent:Observation.
+ent:claim5 pred:about ent:Pragmata.
+ent:claim5 pred:aspect ent:reputation.
+ent:claim5 pred:comparedTo ent:cult_classic.
+ent:claim5 pred:evidence "it feels like a cult classic in the making".
+ent:article1 pred:claims ent:claim6.
+ent:claim6 a ent:Observation.
+ent:claim6 pred:about ent:Hugh.
+ent:claim6 pred:aspect ent:role.
+ent:claim6 pred:evidence "You play as Hugh, an astronaut stranded on a collapsing moonbase".
+ent:article1 pred:claims ent:claim7.
+ent:claim7 a ent:Observation.
+ent:claim7 pred:about ent:Diana.
+ent:claim7 pred:aspect ent:role.
+ent:claim7 pred:evidence "Diana, a mysterious and powerful childlike android".
+ent:article1 pred:claims ent:claim8.
+ent:claim8 a ent:Observation.
+ent:claim8 pred:about ent:Diana.
+ent:claim8 pred:aspect ent:mechanics.
+ent:claim8 pred:evidence "Diana can remotely hack a heat-seeking bomb to fly back into the drone that shot it out".
+ent:article1 pred:claims ent:claim9.
+ent:claim9 a ent:Observation.
+ent:claim9 pred:about ent:Hugh.
+ent:claim9 pred:aspect ent:relationship.
+ent:claim9 pred:evidence "quickly takes on the role of her father and protector".
+ent:article1 pred:claims ent:claim10.
+ent:claim10 a ent:Observation.
+ent:claim10 pred:about ent:Hugh_and_Diana.
+ent:claim10 pred:aspect ent:relationship.
+ent:claim10 pred:evidence "they cultivate a shared homesickness".
+ent:article1 pred:claims ent:claim11.
+ent:claim11 a ent:Praise.
+ent:claim11 pred:about ent:Hugh_and_Diana.
+ent:claim11 pred:aspect ent:characters.
+ent:claim11 pred:sentiment ent:positive.
+ent:claim11 pred:evidence "I sort of love the pair".
+ent:article1 pred:claims ent:claim12.
+ent:claim12 a ent:Critique.
+ent:claim12 pred:about ent:Hugh.
+ent:claim12 pred:aspect ent:characterization.
+ent:claim12 pred:sentiment ent:negative.
+ent:claim12 pred:evidence "Hugh is kind of... vanilla".
+ent:article1 pred:claims ent:claim13.
+ent:claim13 a ent:Critique.
+ent:claim13 pred:about ent:Hugh.
+ent:claim13 pred:aspect ent:intellect.
+ent:claim13 pred:sentiment ent:negative.
+ent:claim13 pred:evidence "He's not got a lot rolling around in-between his ears".
+ent:article1 pred:claims ent:claim14.
+ent:claim14 a ent:Critique.
+ent:claim14 pred:about ent:narrative.
+ent:claim14 pred:aspect ent:presentation.
+ent:claim14 pred:sentiment ent:negative.
+ent:claim14 pred:evidence "I wish the game did a little more showing me why humanity is great instead of letting Hugh tell Diana".
+ent:article1 pred:claims ent:claim15.
+ent:claim15 a ent:Praise.
+ent:claim15 pred:about ent:Hugh_and_Diana.
+ent:claim15 pred:aspect ent:charm.
+ent:claim15 pred:sentiment ent:positive.
+ent:claim15 pred:evidence "the two's enthusiasm proved infectious".
+ent:article1 pred:claims ent:claim16.
+ent:claim16 a ent:Praise.
+ent:claim16 pred:about ent:narrative.
+ent:claim16 pred:aspect ent:emotional_investment.
+ent:claim16 pred:sentiment ent:positive.
+ent:claim16 pred:evidence "before long I yearned to see this duo make it home safe".
+ent:article1 pred:claims ent:claim17.
+ent:claim17 a ent:Critique.
+ent:claim17 pred:about ent:story.
+ent:claim17 pred:aspect ent:plot.
+ent:claim17 pred:sentiment ent:negative.
+ent:claim17 pred:evidence "The story doesn't go in any surprising directions".
+ent:article1 pred:claims ent:claim18.
+ent:claim18 a ent:Critique.
+ent:claim18 pred:about ent:IDUS.
+ent:claim18 pred:aspect ent:characterization.
+ent:claim18 pred:sentiment ent:negative.
+ent:claim18 pred:comparedTo ent:GLaDOS.
+ent:claim18 pred:comparedTo ent:AM.
+ent:claim18 pred:comparedTo ent:SHODAN.
+ent:claim18 pred:evidence "IDUS ... doesn't have the charisma nor the one-liners to join the pantheon of great evil AIs like GLaDOS, AM, and SHODAN".
+ent:article1 pred:claims ent:claim19.
+ent:claim19 a ent:MixedEvaluation.
+ent:claim19 pred:about ent:story.
+ent:claim19 pred:aspect ent:overall_experience.
+ent:claim19 pred:sentiment ent:mixed.
+ent:claim19 pred:evidence "Pragmata's rudimentary plot is complemented by arresting music and presentation".
+ent:article1 pred:claims ent:claim20.
+ent:claim20 a ent:Praise.
+ent:claim20 pred:about ent:visual_style.
+ent:claim20 pred:aspect ent:presentation.
+ent:claim20 pred:sentiment ent:positive.
+ent:claim20 pred:comparedTo ent:Starfield.
+ent:claim20 pred:evidence "a more successful execution of Starfield's proposed 'NASApunk' aesthetic".
+ent:article1 pred:claims ent:claim21.
+ent:claim21 a ent:Praise.
+ent:claim21 pred:about ent:stages.
+ent:claim21 pred:aspect ent:variety.
+ent:claim21 pred:sentiment ent:positive.
+ent:claim21 pred:evidence "Pragmata's impressively varied stages".
+ent:article1 pred:claims ent:claim22.
+ent:claim22 a ent:Observation.
+ent:claim22 pred:about ent:AI-generated_New_York.
+ent:claim22 pred:aspect ent:presentation.
+ent:claim22 pred:evidence "what's basically an AI-slop imitation of New York City, complete with motionless taxi cabs melting into the sidewalk".
+ent:article1 pred:claims ent:claim23.
+ent:claim23 a ent:Observation.
+ent:claim23 pred:about ent:Delphi_Corporation.
+ent:claim23 pred:aspect ent:goal.
+ent:claim23 pred:evidence "uses AI to recreate what arose on Earth organically".
+ent:article1 pred:claims ent:claim24.
+ent:claim24 a ent:Critique.
+ent:claim24 pred:about ent:themes.
+ent:claim24 pred:aspect ent:subtlety.
+ent:claim24 pred:sentiment ent:negative.
+ent:claim24 pred:evidence "Its critiques of reckless technological advancement aren't subtle".
+ent:article1 pred:claims ent:claim25.
+ent:claim25 a ent:Praise.
+ent:claim25 pred:about ent:narrative.
+ent:claim25 pred:aspect ent:emotional_impact.
+ent:claim25 pred:sentiment ent:positive.
+ent:claim25 pred:evidence "trying to protect a lost child who longs to understand why the ocean is beautiful hit me somewhere deep anyway".
+ent:article1 pred:claims ent:claim26.
+ent:claim26 a ent:Observation.
+ent:claim26 pred:about ent:upgradeable_shelter.
+ent:claim26 pred:aspect ent:function.
+ent:claim26 pred:evidence "the game offers rest stops in an upgradeable shelter where you can restock, upgrade, and gaze at digital clouds through huge LCD screens".
+ent:article1 pred:claims ent:claim27.
+ent:claim27 a ent:Praise.
+ent:claim27 pred:about ent:poignant_moments.
+ent:claim27 pred:aspect ent:narrative.
+ent:claim27 pred:sentiment ent:positive.
+ent:claim27 pred:evidence "Poignant moments like these help Pragmata's narrative punch above its weight".
+ent:article1 pred:claims ent:claim27a.
+ent:claim27a a ent:Critique.
+ent:claim27a pred:about ent:real-world_future.
+ent:claim27a pred:aspect ent:emotional_impact.
+ent:claim27a pred:sentiment ent:negative.
+ent:claim27a pred:evidence "I felt mournful, dispirited by the AI-poisoned future we are handing our children in the real world".
+ent:article1 pred:claims ent:claim28.
+ent:claim28 a ent:Praise.
+ent:claim28 pred:about ent:shooting.
+ent:claim28 pred:aspect ent:overall_experience.
+ent:claim28 pred:sentiment ent:positive.
+ent:claim28 pred:evidence "the shooting is the real headliner and I fell head over heels for it quickly".
+ent:article1 pred:claims ent:claim29.
+ent:claim29 a ent:Praise.
+ent:claim29 pred:about ent:hacking_system.
+ent:claim29 pred:aspect ent:mechanics.
+ent:claim29 pred:sentiment ent:positive.
+ent:claim29 pred:evidence "a novel hacking system sits atop the core action, and it's the ace up Pragmata's sleeve".
+ent:article1 pred:claims ent:claim30.
+ent:claim30 a ent:Observation.
+ent:claim30 pred:about ent:hacking_system.
+ent:claim30 pred:aspect ent:function.
+ent:claim30 pred:evidence "you aim at an enemy, navigate a small tile maze ... then blow them away as normal".
+ent:article1 pred:claims ent:claim31.
+ent:claim31 a ent:Observation.
+ent:claim31 pred:about ent:combat.
+ent:claim31 pred:aspect ent:multitasking.
+ent:claim31 pred:evidence "There's a real 'walking and chewing gum' aspect to it".
+ent:article1 pred:claims ent:claim32.
+ent:claim32 a ent:Critique.
+ent:claim32 pred:about ent:combat.
+ent:claim32 pred:aspect ent:attention_burden.
+ent:claim32 pred:sentiment ent:negative.
+ent:claim32 pred:evidence "the most dangerous thing in any encounter was my own tunnel vision".
+ent:article1 pred:claims ent:claim33.
+ent:claim33 a ent:Observation.
+ent:claim33 pred:about ent:shooting.
+ent:claim33 pred:aspect ent:dependency.
+ent:claim33 pred:evidence "forego hacks and your bullets turn into marshmallows".
+ent:article1 pred:claims ent:claim34.
+ent:claim34 a ent:Observation.
+ent:claim34 pred:about ent:special_nodes.
+ent:claim34 pred:aspect ent:effects.
+ent:claim34 pred:evidence "you can pile on extra effects: more damage, armor shred, friendly fire, immobilization".
+ent:article1 pred:claims ent:claim35.
+ent:claim35 a ent:Observation.
+ent:claim35 pred:about ent:guns.
+ent:claim35 pred:aspect ent:hack_interaction.
+ent:claim35 pred:evidence "the guns change how you hack".
+ent:article1 pred:claims ent:claim36.
+ent:claim36 a ent:Observation.
+ent:claim36 pred:about ent:combat.
+ent:claim36 pred:aspect ent:comparison.
+ent:claim36 pred:comparedTo ent:Dead_Space.
+ent:claim36 pred:evidence "not unlike blasting a necromorph's limbs off in Dead Space".
+ent:article1 pred:claims ent:claim37.
+ent:claim37 a ent:Observation.
+ent:claim37 pred:about ent:disposable_guns.
+ent:claim37 pred:aspect ent:mechanics.
+ent:claim37 pred:evidence "Guns are disposable and thrown away once you run out of ammo".
+ent:article1 pred:claims ent:claim38.
+ent:claim38 a ent:Praise.
+ent:claim38 pred:about ent:shooting.
+ent:claim38 pred:aspect ent:feel.
+ent:claim38 pred:sentiment ent:positive.
+ent:claim38 pred:evidence "one of the best-feeling shooters I've played in awhile".
+ent:article1 pred:claims ent:claim39.
+ent:claim39 a ent:Praise.
+ent:claim39 pred:about ent:Hugh_and_Diana.
+ent:claim39 pred:aspect ent:mechanics.
+ent:claim39 pred:sentiment ent:positive.
+ent:claim39 pred:evidence "I truly felt like I was inhabiting two characters".
+ent:article1 pred:claims ent:claim40.
+ent:claim40 a ent:Critique.
+ent:claim40 pred:about ent:Diana-absent_sections.
+ent:claim40 pred:aspect ent:mechanics.
+ent:claim40 pred:sentiment ent:negative.
+ent:claim40 pred:evidence "it suddenly felt like I was drumming with a hand tied behind my back".
+ent:article1 pred:claims ent:claim41.
+ent:claim41 a ent:Praise.
+ent:claim41 pred:about ent:Hugh_and_Diana.
+ent:claim41 pred:aspect ent:mechanics.
+ent:claim41 pred:sentiment ent:positive.
+ent:claim41 pred:evidence "It cemented their bond into gameplay in a way that I adored".
+ent:article1 pred:claims ent:claim42.
+ent:claim42 a ent:Praise.
+ent:claim42 pred:about ent:combat.
+ent:claim42 pred:aspect ent:flow.
+ent:claim42 pred:sentiment ent:positive.
+ent:claim42 pred:evidence "Once you find the rhythm, it's euphoric".
+ent:article1 pred:claims ent:claim43.
+ent:claim43 a ent:Observation.
+ent:claim43 pred:about ent:slow-mo_dodge.
+ent:claim43 pred:aspect ent:combat_sequence.
+ent:claim43 pred:evidence "triggering slow-mo with a last-second dodge into a panicked hack followed by a shotgun blast to the face".
+ent:article1 pred:claims ent:claim44.
+ent:claim44 a ent:Observation.
+ent:claim44 pred:about ent:Pragmata.
+ent:claim44 pred:aspect ent:overall_concept.
+ent:claim44 pred:evidence "takes Pragmata from a comforting throwback to an all-original action game".
+ent:article1 pred:claims ent:claim45.
+ent:claim45 a ent:Praise.
+ent:claim45 pred:about ent:difficulty.
+ent:claim45 pred:aspect ent:overall_experience.
+ent:claim45 pred:sentiment ent:positive.
+ent:claim45 pred:evidence "The game is never frustrating or even particularly hard on standard difficulty".
+ent:article1 pred:claims ent:claim46.
+ent:claim46 a ent:Observation.
+ent:claim46 pred:about ent:combat.
+ent:claim46 pred:aspect ent:challenge.
+ent:claim46 pred:evidence "you always know you can be more efficient".
+ent:article1 pred:claims ent:claim47.
+ent:claim47 a ent:Observation.
+ent:claim47 pred:about ent:combat.
+ent:claim47 pred:aspect ent:comparison.
+ent:claim47 pred:comparedTo ent:pinball.
+ent:claim47 pred:evidence "that feeling speaks to the prominent nook in my brain that loves pinball and Bayonetta".
+ent:article1 pred:claims ent:claim48.
+ent:claim48 a ent:Praise.
+ent:claim48 pred:about ent:Pragmata.
+ent:claim48 pred:aspect ent:replayability.
+ent:claim48 pred:sentiment ent:positive.
+ent:claim48 pred:evidence "I was going to want to replay this game as soon as I beat it".
+ent:article1 pred:claims ent:claim49.
+ent:claim49 a ent:Observation.
+ent:claim49 pred:about ent:campaign.
+ent:claim49 pred:aspect ent:length.
+ent:claim49 pred:evidence "the campaign is pretty short: I beat it in under 10 hours and I wasn't exactly rushing".
+ent:article1 pred:claims ent:claim50.
+ent:claim50 a ent:Praise.
+ent:claim50 pred:about ent:postgame_challenges.
+ent:claim50 pred:aspect ent:scope.
+ent:claim50 pred:sentiment ent:positive.
+ent:claim50 pred:evidence "there's a delectable suite of postgame challenges".
+ent:article1 pred:claims ent:claim51.
+ent:claim51 a ent:Praise.
+ent:claim51 pred:about ent:Pragmata.
+ent:claim51 pred:aspect ent:skill_ceiling.
+ent:claim51 pred:sentiment ent:positive.
+ent:claim51 pred:evidence "the manageable length and sky-high skill ceiling make it a prime candidate".
+ent:article1 pred:claims ent:claim51a.
+ent:claim51a a ent:Praise.
+ent:claim51a pred:about ent:Pragmata.
+ent:claim51a pred:aspect ent:speedrun_potential.
+ent:claim51a pred:sentiment ent:positive.
+ent:claim51a pred:evidence "I'm dying to see a speedrun of this game".
+ent:article1 pred:claims ent:claim52.
+ent:claim52 a ent:Critique.
+ent:claim52 pred:about ent:final_set_piece.
+ent:claim52 pred:aspect ent:overall_experience.
+ent:claim52 pred:sentiment ent:negative.
+ent:claim52 pred:evidence "Pragmata's final climactic set piece doesn't live up to the fun of all that came before it".
+ent:article1 pred:claims ent:claim53.
+ent:claim53 a ent:Critique.
+ent:claim53 pred:about ent:enemy_variety.
+ent:claim53 pred:aspect ent:scope.
+ent:claim53 pred:sentiment ent:negative.
+ent:claim53 pred:evidence "it could have used a bigger variety of enemy bots".
+ent:article1 pred:claims ent:claim54.
+ent:claim54 a ent:Critique.
+ent:claim54 pred:about ent:boss_fights.
+ent:claim54 pred:aspect ent:scope.
+ent:claim54 pred:sentiment ent:negative.
+ent:claim54 pred:evidence "boss fights, of which there are precious few".
+ent:article1 pred:claims ent:claim55.
+ent:claim55 a ent:MixedEvaluation.
+ent:claim55 pred:about ent:Pragmata.
+ent:claim55 pred:aspect ent:overall_experience.
+ent:claim55 pred:sentiment ent:mixed.
+ent:claim55 pred:evidence "Despite my minor gripes, Pragmata is a gorgeous and polished bite-sized delight".
+ent:article1 pred:claims ent:claim56.
+ent:claim56 a ent:Praise.
+ent:claim56 pred:about ent:Pragmata.
+ent:claim56 pred:aspect ent:overall_concept.
+ent:claim56 pred:sentiment ent:positive.
+ent:claim56 pred:evidence "plays the hits with a flavorful twist".
+ent:article1 pred:claims ent:claim57.
+ent:claim57 a ent:Praise.
+ent:claim57 pred:about ent:postgame.
+ent:claim57 pred:aspect ent:longevity.
+ent:claim57 pred:sentiment ent:positive.
+ent:claim57 pred:evidence "It probably could have been twice as long and I'd have still come back for the postgame".

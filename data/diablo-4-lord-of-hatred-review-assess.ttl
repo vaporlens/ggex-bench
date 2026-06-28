@@ -1,0 +1,312 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Diablo_4_Lord_of_Hatred .
+ent:article1 pred:reviewer ent:Fexelea .
+ent:article1 pred:publicationDate "2026-04-21" .
+ent:article1 pred:publicationTime "12:59 PM EDT" .
+ent:Diablo_4_Lord_of_Hatred a ent:Expansion .
+ent:Diablo_4_Lord_of_Hatred pred:expansionOf ent:Diablo_4 .
+ent:Diablo_4_Lord_of_Hatred pred:developer ent:Blizzard .
+ent:Diablo_4_Lord_of_Hatred pred:series ent:Diablo .
+ent:Diablo_4_Lord_of_Hatred pred:genre ent:ARPG .
+ent:Diablo_4_Lord_of_Hatred pred:expansionNumber "2" .
+ent:Diablo_4_Lord_of_Hatred pred:followsExpansion ent:Vessel_of_Hatred .
+ent:Diablo_4_Lord_of_Hatred pred:hasCampaign ent:Lord_of_Hatred_campaign .
+ent:Diablo_4_Lord_of_Hatred pred:hasSetting ent:Isles_of_Skovos .
+ent:Diablo_4_Lord_of_Hatred pred:hasLocation ent:marble_ruins .
+ent:Diablo_4_Lord_of_Hatred pred:hasLocation ent:sun-drenched_coasts .
+ent:Diablo_4_Lord_of_Hatred pred:hasAntagonist ent:Mephisto .
+ent:Diablo_4_Lord_of_Hatred pred:hasClass ent:Paladin .
+ent:Diablo_4_Lord_of_Hatred pred:hasClass ent:Warlock .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:campaign_skip .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:skill_tree .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:level_cap .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Seals .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Charms .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Horadric_Cube .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:War_Plans .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:boss_lairs .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Lair_Keys .
+ent:Diablo_4_Lord_of_Hatred pred:hasSystem ent:Greater_Lair_Keys .
+ent:Diablo_4_Lord_of_Hatred pred:hasActivity ent:fishing .
+ent:Diablo_4_Lord_of_Hatred pred:hasActivity ent:The_Pit .
+ent:Diablo_4_Lord_of_Hatred pred:hasActivity ent:Infernal_Hordes .
+ent:Diablo_4_Lord_of_Hatred pred:hasEvent ent:Echoing_Hatred .
+ent:Diablo_4_Lord_of_Hatred pred:hasDifficultySystem ent:torment_difficulty_levels .
+ent:Diablo_4_Lord_of_Hatred pred:hasDifficultyLevels "12" .
+ent:Diablo_4_Lord_of_Hatred pred:hasStandardEditionPriceUSD "39.99" .
+ent:Diablo_4_Lord_of_Hatred pred:hasNewPlayerBundlePriceUSD "69.99" .
+ent:Diablo_4_Lord_of_Hatred pred:comparedTo ent:Reaper_of_Souls .
+ent:Diablo_4_Lord_of_Hatred pred:comparedTo ent:Titan_Quest .
+
+ent:Diablo_4_Lord_of_Hatred pred:hasAssessment ent:Diablo_4_Lord_of_Hatred_OverallAssessment,
+        ent:Diablo_4_Lord_of_Hatred_WorldPresentationAssessment,
+        ent:Diablo_4_Lord_of_Hatred_NarrativeCharacterAssessment,
+        ent:Diablo_4_Lord_of_Hatred_CombatAssessment,
+        ent:Diablo_4_Lord_of_Hatred_SystemsOnboardingAssessment,
+        ent:Diablo_4_Lord_of_Hatred_ActivitiesProgressionAssessment,
+        ent:Diablo_4_Lord_of_Hatred_PerformanceAssessment,
+        ent:Diablo_4_Lord_of_Hatred_RecommendationAssessment .
+
+ent:Diablo_4 a ent:Game .
+ent:Diablo_4 pred:genre ent:ARPG .
+ent:Diablo_4 pred:hasExpansion ent:Vessel_of_Hatred .
+ent:Diablo_4 pred:hasExpansion ent:Diablo_4_Lord_of_Hatred .
+ent:Diablo_4 pred:hasBaseCampaign ent:base_campaign .
+ent:Diablo_4 pred:hasRegion ent:Nahantu .
+ent:Diablo_4 pred:hasSystem ent:Mercenary_system .
+ent:Diablo_4 pred:hasClass ent:Spiritborn .
+ent:Diablo_4 pred:hasUpdateHistoryYears "3" .
+ent:Diablo a ent:GameSeries .
+ent:Diablo pred:hasGame ent:Diablo_2 .
+ent:Diablo pred:hasGame ent:Diablo_4 .
+ent:Blizzard a ent:Company .
+ent:Blizzard pred:developerOf ent:Diablo_4 .
+ent:Blizzard pred:developerOf ent:Diablo_4_Lord_of_Hatred .
+ent:Fexelea a ent:Person .
+ent:Fexelea pred:fanOf ent:Diablo .
+ent:Fexelea pred:hasPlayed ent:all_Diablo_games .
+ent:Fexelea pred:playsSeasonally ent:Diablo_4 .
+ent:Vessel_of_Hatred a ent:Expansion .
+ent:Vessel_of_Hatred pred:expansionOf ent:Diablo_4 .
+ent:Vessel_of_Hatred pred:hasTheme ent:jungle .
+ent:Vessel_of_Hatred pred:hasRegion ent:Nahantu .
+ent:Vessel_of_Hatred pred:hasStoryline ent:Kurast_storyline .
+ent:Vessel_of_Hatred pred:introduced ent:Mephisto .
+ent:Vessel_of_Hatred pred:includesClass ent:Spiritborn .
+ent:Vessel_of_Hatred pred:includesSystem ent:Mercenary_system .
+ent:Mephisto a ent:Character .
+ent:Mephisto pred:role ent:Big_Bad .
+ent:Mephisto pred:appearsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Isles_of_Skovos a ent:Region .
+ent:Isles_of_Skovos pred:isAncestralHomeOf ent:humanity .
+ent:Isles_of_Skovos pred:hasVisualTheme ent:ancient_civilization .
+ent:Isles_of_Skovos pred:hasLocation ent:marble_ruins .
+ent:Isles_of_Skovos pred:hasLocation ent:sun-drenched_coasts .
+ent:Isles_of_Skovos pred:comparedTo ent:Titan_Quest .
+ent:Isles_of_Skovos pred:hasQuestStart ent:fishing .
+ent:base_campaign a ent:Campaign .
+ent:base_campaign pred:partOf ent:Diablo_4 .
+ent:base_campaign pred:hasEnvironment ent:wet_mud .
+ent:base_campaign pred:hasEnvironment ent:oppressive_swamps .
+ent:base_campaign pred:hasEnvironment ent:deserts .
+ent:Lord_of_Hatred_campaign a ent:Campaign .
+ent:Lord_of_Hatred_campaign pred:partOf ent:Diablo_4_Lord_of_Hatred .
+ent:Lord_of_Hatred_campaign pred:continuesCharactersFrom ent:previous_campaigns .
+ent:Lord_of_Hatred_campaign pred:hasTheme ent:celestial_conflict .
+ent:Lord_of_Hatred_campaign pred:hasTheme ent:Nepherim .
+ent:Lord_of_Hatred_campaign pred:resolvesThreadsFrom ent:launch .
+ent:Lord_of_Hatred_campaign pred:outperforms ent:Kurast_storyline .
+ent:campaign_skip a ent:Feature .
+ent:campaign_skip pred:allowsSkipping ent:base_campaign .
+ent:campaign_skip pred:allowsSkipping ent:expansion_campaigns .
+ent:campaign_skip pred:canCreate ent:endgame_character .
+ent:Paladin a ent:Class .
+ent:Paladin pred:appearsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Paladin pred:availableThrough ent:preorder .
+ent:Paladin pred:hasBuild ent:Juggernaut .
+ent:Paladin pred:hasQuality ent:powerful .
+ent:Paladin pred:hasQuality ent:tanky .
+ent:Diablo_2 a ent:Game .
+ent:Diablo_2 pred:hasBuild ent:Hammerdin .
+ent:Hammerdin a ent:Build .
+ent:Hammerdin pred:appearsIn ent:Diablo_2 .
+ent:Hammerdin pred:playedIn ent:Hardcore_D2 .
+ent:Hammerdin pred:wasLevel "70" .
+ent:Hardcore_D2 a ent:GameMode .
+ent:Hardcore_D2 pred:modeOf ent:Diablo_2 .
+ent:Juggernaut a ent:Build .
+ent:Juggernaut pred:buildOf ent:Paladin .
+ent:Juggernaut pred:hasFeel ent:RPG_paladin_fantasy .
+ent:Warlock a ent:Class .
+ent:Warlock pred:appearsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Warlock pred:similarTo ent:Necromancer .
+ent:Warlock pred:similarTo ent:Sorcerer .
+ent:Warlock pred:hasSkillLine <https://game-kg.local/entity/Abyss_%2F_Occult_line> .
+ent:Warlock pred:hasSpecialization ent:Abyss .
+ent:Warlock pred:hasSpecialization ent:Occult .
+ent:Warlock pred:hasSpecialization ent:hellfire .
+ent:Warlock pred:hasSpecialization ent:demonology .
+ent:Warlock pred:canBuildAs ent:summoner .
+ent:Warlock pred:canFocusOn ent:fire_damage .
+ent:Warlock pred:canUseAbility ent:Shadowform_teleport .
+ent:Necromancer a ent:Class .
+ent:Sorcerer a ent:Class .
+ent:Abyss a ent:Specialization .
+ent:Occult a ent:Specialization .
+ent:hellfire a ent:Specialization .
+ent:demonology a ent:Specialization .
+ent:summoner a ent:BuildStyle .
+ent:shadow_damage_build a ent:Build .
+ent:fire_damage a ent:DamageType .
+<https://game-kg.local/entity/Abyss_%2F_Occult_line> a ent:SkillLine .
+<https://game-kg.local/entity/Abyss_%2F_Occult_line> pred:hasQuality ent:mobility .
+ent:Shadowform_teleport a ent:Ability .
+ent:Shadowform_teleport pred:abilityType ent:teleport .
+ent:Shadowform_teleport pred:grants ent:stackable_stealth .
+ent:Shadowform_teleport pred:grants ent:unhindered_movement .
+ent:Shadowform_teleport pred:comparedTo ent:lightning_sorceress_movement_speed .
+ent:Shadowform_teleport pred:hasFeel ent:wraith_fantasy .
+ent:skill_tree a ent:System .
+ent:skill_tree pred:updatedIn ent:Diablo_4_Lord_of_Hatred .
+ent:skill_tree pred:hasAdditionalVariantsFor ent:all_classes .
+ent:skill_tree pred:unlockTiedTo ent:level-ups .
+ent:level_cap a ent:SystemChange .
+ent:level_cap pred:raisedTo "70" .
+ent:skill_points a ent:SystemChange .
+ent:skill_points pred:maxPointsPerSkill "15" .
+ent:skill_points pred:previousMaxPointsPerSkill "5" .
+ent:Seals a ent:ProgressionLayer .
+ent:Seals pred:uses ent:Charms .
+ent:Seals pred:supportsSetBuilding ent:true .
+ent:Seals pred:maxCharmsSlotted "6" .
+ent:Charms a ent:Item .
+ent:Charms pred:belongToSetCategory ent:damage .
+ent:Charms pred:belongToSetCategory ent:defense .
+ent:Charms pred:belongToSetCategory ent:utility .
+ent:Charms pred:belongToSetCategory ent:mixed_effects .
+ent:sets a ent:ItemizationConcept .
+ent:sets pred:introducedBy ent:Seals .
+ent:sets pred:doesNotReplace ent:legendaries .
+ent:sets pred:doesNotReplace ent:uniques .
+ent:sets pred:doesNotReplace ent:mythics .
+ent:Horadric_Cube a ent:System .
+ent:Horadric_Cube pred:returnsIn ent:Diablo_4_Lord_of_Hatred .
+ent:Horadric_Cube pred:appearsNear ent:campaign_end .
+ent:Horadric_Cube pred:allows ent:gear_upgrades .
+ent:Horadric_Cube pred:allows ent:item_forging .
+ent:Horadric_Cube pred:supports ent:build-tailored_items .
+ent:Horadric_Cube pred:uses ent:items .
+ent:Horadric_Cube pred:uses ent:materials .
+ent:Horadric_Cube pred:uses ent:recipes .
+ent:Horadric_Cube pred:changesUseOf ent:farmed_items .
+ent:War_Plans a ent:System .
+ent:War_Plans pred:availableAfter ent:epilogue .
+ent:War_Plans pred:controls ent:activity_playlist .
+ent:War_Plans pred:maxActivitiesInPlaylist "5" .
+ent:War_Plans pred:canIncludeActivity ent:The_Pit .
+ent:War_Plans pred:canIncludeActivity ent:Infernal_Hordes .
+ent:War_Plans pred:rewards ent:unique_rewards .
+ent:War_Plans pred:hasFeature ent:map_teleport_feature .
+ent:activity_playlist a ent:Playlist .
+ent:activity_playlist pred:containsActivityCountMax "5" .
+ent:activity_playlist pred:startedBy ent:player .
+ent:map_teleport_feature a ent:Feature .
+ent:map_teleport_feature pred:partOf ent:War_Plans .
+ent:map_teleport_feature pred:teleportsTo ent:selected_activity .
+ent:boss_lairs a ent:System .
+ent:boss_lairs pred:usedFor ent:farming .
+ent:boss_lairs pred:uses ent:Lair_Keys .
+ent:boss_lairs pred:formerlyUsed ent:materials .
+ent:Lair_Keys a ent:Item .
+ent:Lair_Keys pred:usedFor ent:boss_lairs .
+ent:Greater_Lair_Keys a ent:Item .
+ent:Greater_Lair_Keys pred:usedFor ent:harder_bosses .
+ent:Greater_Lair_Keys pred:obtainedFrom ent:boss_lairs .
+ent:Duriel a ent:Boss .
+ent:Duriel pred:requires ent:Greater_Lair_Keys .
+ent:fishing a ent:Activity .
+ent:fishing pred:startsIn ent:Isles_of_Skovos .
+ent:fishing pred:appealsTo ent:collectors .
+ent:fishing pred:possiblyRequires ent:Diablo_4_Lord_of_Hatred .
+ent:Echoing_Hatred a ent:Event .
+ent:Echoing_Hatred pred:hasActivity ent:endless_dungeon .
+ent:torment_difficulty_levels a ent:DifficultySystem .
+ent:torment_difficulty_levels pred:countMax "12" .
+ent:torment_difficulty_levels pred:usedToTest ent:builds .
+ent:performance_issues a ent:TechnicalIssue .
+ent:performance_issues pred:severity ent:mild .
+ent:progression_bugs a ent:TechnicalIssue .
+ent:progression_bugs pred:severity ent:minor .
+ent:relog a ent:Workaround .
+ent:relog pred:resolves ent:most_technical_issues .
+ent:voice_performance a ent:AudioAspect .
+ent:soundtrack a ent:AudioAspect .
+ent:town_ambience a ent:AudioAspect .
+ent:Standard_Edition a ent:Edition .
+ent:Standard_Edition pred:editionOf ent:Diablo_4_Lord_of_Hatred .
+ent:Standard_Edition pred:priceUSD "39.99" .
+ent:Standard_Edition pred:includes ent:Vessel_of_Hatred .
+ent:Standard_Edition pred:targets ent:lapsed_players .
+ent:new_player_bundle a ent:Bundle .
+ent:new_player_bundle pred:includes ent:Diablo_4 .
+ent:new_player_bundle pred:includes ent:Vessel_of_Hatred .
+ent:new_player_bundle pred:includes ent:Diablo_4_Lord_of_Hatred .
+ent:new_player_bundle pred:priceUSD "69.99" .
+ent:new_player_bundle pred:targets ent:completely_new_players .
+ent:Reaper_of_Souls a ent:Expansion .
+ent:Reaper_of_Souls pred:associatedWith ent:Diablo .
+ent:Titan_Quest a ent:ARPG .
+ent:Titan_Quest pred:isFavoriteOf ent:Fexelea .
+ent:Spiritborn a ent:Class .
+ent:Nahantu a ent:Region .
+ent:Mercenary_system a ent:System .
+ent:Kurast_storyline a ent:Storyline .
+ent:lapsed_players a ent:PlayerType .
+ent:completely_new_players a ent:PlayerType .
+ent:loot_refinement_systems a ent:SystemGroup .
+ent:loot_refinement_systems pred:supports ent:player_creativity .
+
+ent:Diablo_4_Lord_of_Hatred_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:impactful_expansion, ent:cohesive_gameplay, ent:complete_experience, ent:well_worth_playing, ent:vibe_industry_leader, ent:loot_refinement_systems_creativity, ent:bringing_together_development_marathon ;
+    pred:negative ent:limited_landmass_addition ;
+    pred:comparedTo ent:Reaper_of_Souls, ent:Titan_Quest, ent:Vessel_of_Hatred ;
+    pred:summary "Lord of Hatred is an impactful expansion that makes Diablo 4 feel cohesive and complete. While it might not be a massive content powerhouse in terms of new landmass, it successfully integrates three years of updates and empowers player creativity through refined systems, making it well worth playing." .
+
+ent:Diablo_4_Lord_of_Hatred_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:positive_first_impression, ent:ancient_civilization_vibe, ent:marble_ruins, ent:sun-drenched_coasts, ent:titan_quest_vibes, ent:refreshing_tonal_contrast, ent:isles_of_skovos_well_realized, ent:new_monster_and_dungeon_designs, ent:beautiful_visuals, ent:flashy_and_fun_class_animations, ent:industry_leader_in_vibe ;
+    pred:comparedTo ent:Titan_Quest, ent:Vessel_of_Hatred ;
+    pred:summary "The Isles of Skovos and the overall presentation are highly praised, offering a beautiful and well-realized ancient civilization vibe with sun-drenched coasts and marble ruins that evoke Titan Quest. The design features refreshing tonal contrast to the base game, excellent new monster and dungeon designs, and flashy, fun animations." .
+
+ent:Diablo_4_Lord_of_Hatred_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:observation ent:follows_previous_campaign_characters, ent:resolves_narrative_threads_since_launch, ent:brings_narrative_to_a_conclusion, ent:celestial_conflict_and_nepherim_theme ;
+    pred:positive ent:good_story_tempo, ent:conclusion_to_narrative_threads, ent:diablo_lore_subtleties, ent:well-delivered_campaign, ent:refocused_celestial_conflict_theme, ent:outperforms_Kurast_storyline ;
+    pred:negative ent:far_fetched_story_parts ;
+    pred:summary "The campaign story has good tempo, brings closure to threads left hanging since launch, and outperforms the Kurast storyline by refocusing on the Nepherim and celestial conflict. While some narrative elements felt a bit far-fetched and went in unexpected directions, the campaign is well-delivered overall and rich in lore subtleties." .
+
+ent:Diablo_4_Lord_of_Hatred_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:Paladin_class, ent:Warlock_class, ent:Juggernaut_build, ent:shadow_damage_build, ent:Shadowform_teleport, ent:summoner_build_style, ent:hellfire_build_style, ent:fire_damage_specialization, ent:demonology_specialization ;
+    pred:positive ent:two_distinct_power_fantasies, ent:powerful_and_tanky_paladin, ent:excellent_paladin_fantasy, ent:incredible_shadow_damage_flow, ent:incredibly_fun_shadowform_teleport, ent:stackable_stealth_and_unhindered_movement, ent:joy_to_play_warlock, ent:flexible_build_options ;
+    pred:comparedTo ent:Diablo_2, ent:lightning_sorceress_movement_speed, ent:Necromancer, ent:Sorcerer ;
+    pred:summary "Combat and character classes are a major high point, offering two distinct, powerful power fantasies. The Paladin is satisfyingly tanky and powerful, delivering a classic RPG paladin feel. The Warlock is an absolute joy to play, featuring an incredibly fluid shadow damage build and the exceptional Shadowform teleport, which provides stackable stealth and unhindered movement." .
+
+ent:Diablo_4_Lord_of_Hatred_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:campaign_skip, ent:skill_tree_update, ent:level_cap_raise, ent:skill_point_buff, ent:Seals_progression, ent:Horadric_Cube ;
+    pred:positive ent:skip_campaign_option, ent:skill_tree_unlock_tied_to_levels, ent:unprecedented_customization_via_cube, ent:meaningful_use_of_farmed_items, ent:good_set_implementation_without_killing_legendaries ;
+    pred:negative ent:not_recommended_skipping_first_time, ent:systems_bloat, ent:lack_of_endgame_direction_for_casuals ;
+    pred:summary "The systems overhaul represents a fundamental restructuring of character progression. Key additions like the Horadric Cube and Seals provide unprecedented build customization and integrate sets without devaluing existing loot. However, the sheer density of mechanics leads to some systems bloat, and new players are strongly discouraged from skipping campaigns as the narrative complexity can leave them feeling lost." .
+
+ent:Diablo_4_Lord_of_Hatred_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:War_Plans, ent:streamlined_boss_lairs, ent:fishing, ent:The_Pit, ent:Infernal_Hordes, ent:Echoing_Hatred ;
+    pred:positive ent:coherence_of_activities, ent:seamless_activity_flow, ent:easy_teleport_usability, ent:simplified_boss_farming, ent:boss_progression_keys, ent:appeals_to_collectors ;
+    pred:negative ent:pointless_fishing, ent:expansion_gated_fishing ;
+    pred:summary "The progression and activity structure is exceptionally cohesive. The new War Plans system seamlessly binds together seasonal activities like The Pit and Infernal Hordes into a single playlist with convenient instant teleports. Boss farming is successfully simplified using Lair Keys, though the newly introduced fishing activity is perceived as largely pointless and restricted to expansion areas." .
+
+ent:Diablo_4_Lord_of_Hatred_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:mixed ;
+    pred:platform ent:PC ;
+    pred:positive ent:beautiful_visuals_on_PC, ent:relog_resolves_most_issues ;
+    pred:negative ent:mild_performance_issues, ent:minor_progression_bugs, ent:annoying_bugs_in_review_build ;
+    pred:summary "The expansion is visually stunning and looks amazing on PC. However, the review build suffered from mild performance issues and minor progression bugs; while these were easily worked around via a simple relog, they were nonetheless annoying." .
+
+ent:Diablo_4_Lord_of_Hatred_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:lapsed_players, ent:completely_new_players, ent:players_who_value_customization, ent:fans_of_Diablo_lore, ent:players_seeking_cohesive_endgame ;
+    pred:notRecommendedFor ent:new_players_skipping_campaigns ;
+    pred:summary "The expansion is highly recommended and offers incredible value. The Standard Edition is an exceptional catch-up option for lapsed players since it includes the Vessel of Hatred expansion for free, and the New Player Bundle is a fantastic deal for newcomers. However, first-time players are advised not to skip the campaign to avoid narrative confusion." .

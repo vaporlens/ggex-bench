@@ -1,0 +1,553 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Romeo_is_a_Dead_Man .
+ent:article1 pred:reviewer ent:Joe_Chivers .
+ent:Romeo_is_a_Dead_Man a ent:HackAndSlashGame .
+ent:Romeo_is_a_Dead_Man a ent:CharacterActionGame .
+ent:Romeo_is_a_Dead_Man pred:releaseDate "11 February 2026" .
+ent:Romeo_is_a_Dead_Man pred:platform ent:PC .
+ent:Romeo_is_a_Dead_Man pred:platform ent:PS5 .
+ent:Romeo_is_a_Dead_Man pred:platform <https://game-kg.local/entity/Xbox_Series_X%2FS> .
+ent:Romeo_is_a_Dead_Man pred:developer ent:In-house .
+ent:Romeo_is_a_Dead_Man pred:publisher ent:Grasshopper_Manufacture .
+ent:Romeo_is_a_Dead_Man pred:createdBy ent:Suda51 .
+ent:Romeo_is_a_Dead_Man pred:hasProtagonist ent:Romeo_Stargazer .
+ent:Romeo_is_a_Dead_Man pred:hasCharacter ent:Juliet .
+ent:Romeo_is_a_Dead_Man pred:hasCharacter <https://game-kg.local/entity/Romeo's_granddad> .
+ent:Romeo_is_a_Dead_Man pred:hasFaction ent:FBI_Space-Time_Police .
+ent:Romeo_is_a_Dead_Man pred:hasLocation ent:The_Last_Night .
+ent:Romeo_is_a_Dead_Man pred:hasLocation <https://game-kg.local/entity/1980s_mall> .
+ent:Romeo_is_a_Dead_Man pred:hasLocation ent:asylum .
+ent:Romeo_is_a_Dead_Man pred:hasLocation ent:subspace .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:rotters .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:scorpion-looking_zombies .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:ballerinas_with_tutus_of_flesh .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:bosses .
+ent:Romeo_is_a_Dead_Man pred:hasCreature ent:monsters .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:combat .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:weapon_upgrades .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:stats_upgrades .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:Blood_Harvest .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:Bloody_Summer .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:space-time_pharmacies .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:subspace_puzzles .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:Sentrey_Forge .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:field-of-view .
+ent:Romeo_is_a_Dead_Man pred:hasResource ent:Sentrey .
+ent:Romeo_is_a_Dead_Man pred:hasResource ent:space_debris .
+ent:Romeo_is_a_Dead_Man pred:hasWeapon ent:Star_Destroyer .
+ent:Romeo_is_a_Dead_Man pred:hasWeapon ent:Diaspora_shotgun .
+ent:Romeo_is_a_Dead_Man pred:hasWeaponCategory ent:melee_weapons .
+ent:Romeo_is_a_Dead_Man pred:hasWeaponCategory ent:ranged_weapons .
+ent:Romeo_is_a_Dead_Man pred:hasWeaponCount "8" .
+ent:Romeo_is_a_Dead_Man pred:hasMeleeWeaponCount "4" .
+ent:Romeo_is_a_Dead_Man pred:hasRangedWeaponCount "4" .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:cooking_katsu_curry .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:upgrading_stats .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:speaking_to_FBI_Space-Time_Police_members .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:slashing_rotters .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:harvesting_blood .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:clearing_subspace_barriers .
+ent:Romeo_is_a_Dead_Man pred:hasPresentationMode ent:top-down_16-bit_RPG .
+ent:Romeo_is_a_Dead_Man pred:hasPerspectiveShift ent:spaceship_downtime .
+ent:Romeo_is_a_Dead_Man pred:hasTheme ent:time_travel .
+ent:Romeo_is_a_Dead_Man pred:hasTheme ent:melancholy .
+ent:Romeo_is_a_Dead_Man pred:hasTheme ent:pop_culture_references .
+ent:Romeo_is_a_Dead_Man pred:hasReference ent:The_Clash .
+ent:Romeo_is_a_Dead_Man pred:hasReference ent:Oscar_Wilde .
+ent:Romeo_is_a_Dead_Man pred:hasReference ent:Morrissey .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:No_More_Heroes .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:Shadows_of_the_Damned .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:Dark_Souls .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:Neon_Genesis_Evangelion .
+ent:Romeo_is_a_Dead_Man pred:comparedTo <https://game-kg.local/entity/John_Carpenter's_Prince_of_Darkness> .
+ent:Suda51 a ent:Person .
+ent:Suda51 pred:creatorOf ent:Romeo_is_a_Dead_Man .
+ent:Suda51 pred:creatorOf ent:No_More_Heroes .
+ent:Suda51 pred:creatorOf ent:Shadows_of_the_Damned .
+ent:Grasshopper_Manufacture a ent:Company .
+ent:Grasshopper_Manufacture pred:publisherOf ent:Romeo_is_a_Dead_Man .
+ent:In-house a ent:Developer .
+ent:In-house pred:developerOf ent:Romeo_is_a_Dead_Man .
+ent:Romeo_Stargazer a ent:Character .
+ent:Romeo_Stargazer pred:role ent:protagonist .
+ent:Romeo_Stargazer pred:occupation ent:young_cop .
+ent:Romeo_Stargazer pred:hasBelief ent:conspiracy_theories .
+ent:Romeo_Stargazer pred:memberOf ent:FBI_Space-Time_Police .
+ent:Romeo_Stargazer pred:loveInterest ent:Juliet .
+ent:Romeo_Stargazer pred:usesWeapon ent:Star_Destroyer .
+ent:Romeo_Stargazer pred:usesWeapon ent:Diaspora_shotgun .
+ent:Romeo_Stargazer pred:canUseAbility ent:Bloody_Summer .
+ent:Romeo_Stargazer pred:canHarvest ent:blood .
+ent:Romeo_Stargazer pred:killedBy ent:monster .
+ent:Romeo_Stargazer pred:resurrectedBy <https://game-kg.local/entity/Romeo's_granddad> .
+ent:Juliet a ent:Character .
+ent:Juliet pred:relationshipTo ent:Romeo_Stargazer .
+ent:Juliet pred:role ent:missing_girlfriend .
+ent:Juliet pred:appearsAs ent:monster .
+ent:Juliet pred:hasQuality ent:eldritch .
+<https://game-kg.local/entity/Romeo's_granddad> a ent:Character .
+<https://game-kg.local/entity/Romeo's_granddad> pred:characterArchetype ent:Doc_Brown-inflected_scientist .
+<https://game-kg.local/entity/Romeo's_granddad> pred:resurrects ent:Romeo_Stargazer .
+<https://game-kg.local/entity/Romeo's_granddad> pred:becomes ent:living_back_patch .
+<https://game-kg.local/entity/Romeo's_granddad> pred:givesPointersTo ent:Romeo_Stargazer .
+<https://game-kg.local/entity/Romeo's_granddad> pred:bantersWith ent:Romeo_Stargazer .
+ent:FBI_Space-Time_Police a ent:Faction .
+ent:FBI_Space-Time_Police pred:hasMember ent:Romeo_Stargazer .
+ent:FBI_Space-Time_Police pred:usesVehicle ent:spaceship .
+ent:FBI_Space-Time_Police pred:mission ent:searching_for_monsters_that_threaten_the_universe .
+ent:The_Last_Night a ent:Spaceship .
+ent:The_Last_Night pred:usedBy ent:FBI_Space-Time_Police .
+ent:The_Last_Night pred:hasSystem ent:Sentrey_Forge .
+ent:The_Last_Night pred:hasActivity ent:cooking_katsu_curry .
+ent:The_Last_Night pred:hasActivity ent:upgrading_stats .
+ent:The_Last_Night pred:hasActivity ent:speaking_to_FBI_Space-Time_Police_members .
+ent:The_Last_Night pred:renderedAs ent:top-down_16-bit_RPG .
+ent:combat a ent:System .
+ent:combat pred:genreStyle ent:hack_and_slash .
+ent:combat pred:genreStyle ent:character_action .
+ent:combat pred:hasQuality ent:snappy .
+ent:combat pred:hasQuality ent:entertaining .
+ent:combat pred:comparedTo ent:No_More_Heroes .
+ent:combat pred:comparedTo ent:Shadows_of_the_Damned .
+ent:Blood_Harvest a ent:System .
+ent:Blood_Harvest pred:harvests ent:blood .
+ent:Blood_Harvest pred:enables ent:Bloody_Summer .
+ent:Bloody_Summer a ent:Ability .
+ent:Bloody_Summer pred:doesDamage ent:tremendous_damage .
+ent:Bloody_Summer pred:heals ent:Romeo_Stargazer .
+ent:space-time_pharmacies a ent:HealingSystem .
+ent:space-time_pharmacies pred:heals ent:Romeo_Stargazer .
+ent:space-time_pharmacies pred:respawns ent:enemies .
+ent:space-time_pharmacies pred:allowsReturnTo ent:The_Last_Night .
+ent:space-time_pharmacies pred:comparedTo ent:Dark_Souls_bonfires .
+ent:Sentrey a ent:Resource .
+ent:Sentrey pred:usedFor ent:weapon_upgrades .
+ent:Sentrey pred:foundIn ent:levels .
+ent:Sentrey_Forge a ent:System .
+ent:Sentrey_Forge pred:locatedIn ent:The_Last_Night .
+ent:Sentrey_Forge pred:usesResource ent:space_debris .
+ent:Sentrey_Forge pred:creates ent:Sentrey .
+ent:subspace_puzzles a ent:PuzzleSystem .
+ent:subspace_puzzles pred:involves ent:orb-based_challenges .
+ent:subspace_puzzles pred:involves ent:smoothing_out_jagged_spheres .
+ent:subspace a ent:Location .
+ent:subspace pred:accessedBy ent:speaking_with_a_suited_man_in_a_J_Edgar_brand_TV .
+ent:Star_Destroyer a ent:Weapon .
+ent:Star_Destroyer pred:weaponType ent:heavy_sword .
+ent:Star_Destroyer pred:comparedTo ent:Soul_Edge .
+ent:Diaspora_shotgun a ent:Weapon .
+ent:Diaspora_shotgun pred:weaponType ent:shotgun .
+ent:Diaspora_shotgun pred:hasQuality ent:weighty .
+ent:rotters a ent:EnemyType .
+ent:rotters pred:sameAs ent:zombies .
+ent:scorpion-looking_zombies a ent:EnemyType .
+ent:scorpion-looking_zombies pred:shoots ent:projectiles .
+ent:ballerinas_with_tutus_of_flesh a ent:EnemyType .
+ent:special_enemies pred:hasFeature ent:weak_spots .
+ent:weak_spots pred:enable ent:quick_takedowns .
+<https://game-kg.local/entity/1980s_mall> a ent:Level .
+<https://game-kg.local/entity/1980s_mall> pred:hasBoss ent:Mall_boss .
+ent:Mall_boss a ent:Boss .
+ent:asylum a ent:Level .
+ent:asylum pred:usesVisualShorthand ent:cockroaches .
+ent:cockroaches pred:represents ent:horror .
+ent:cockroaches pred:represents ent:otherworldliness .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Praise .
+ent:claim1 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim1 pred:aspect ent:overall_quality .
+ent:claim1 pred:sentiment ent:positive .
+ent:claim1 pred:evidence "it's Suda51's bloodiest, sharpest spectacle since No More Heroes" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Praise .
+ent:claim2 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim2 pred:aspect ent:emotional_effect .
+ent:claim2 pred:sentiment ent:positive .
+ent:claim2 pred:evidence "An oddly emotional game" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Praise .
+ent:claim3 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim3 pred:aspect ent:creator_output .
+ent:claim3 pred:sentiment ent:positive .
+ent:claim3 pred:evidence "Romeo is a Dead Man is Suda51's best in years" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Praise .
+ent:claim4 pred:about ent:combat .
+ent:claim4 pred:aspect ent:entertainment .
+ent:claim4 pred:sentiment ent:positive .
+ent:claim4 pred:evidence "marrying entertaining combat with pop culture references and constant creativity" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Praise .
+ent:claim5 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim5 pred:aspect ent:creativity .
+ent:claim5 pred:sentiment ent:positive .
+ent:claim5 pred:evidence "marrying entertaining combat with pop culture references and constant creativity" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Critique .
+ent:claim6 pred:about ent:opening .
+ent:claim6 pred:aspect ent:pacing .
+ent:claim6 pred:sentiment ent:negative .
+ent:claim6 pred:evidence "the game's somewhat flat start" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Praise .
+ent:claim7 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim7 pred:aspect ent:auteur_design .
+ent:claim7 pred:sentiment ent:positive .
+ent:claim7 pred:evidence "you'll find auteur game design at its best" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim8 pred:aspect ent:tone .
+ent:claim8 pred:evidence "idiosyncratic, strange, and thoroughly enjoyable" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Observation .
+ent:claim9 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim9 pred:aspect ent:creator_expression .
+ent:claim9 pred:evidence "the game feels like one of Suda51's most personal works" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Observation .
+ent:claim10 pred:about ent:climactic_hours .
+ent:claim10 pred:aspect ent:mood .
+ent:claim10 pred:comparedTo ent:Neon_Genesis_Evangelion .
+ent:claim10 pred:evidence "Romeo is a Dead Man's climatic hours are permeated by a kind of melancholy that brings to mind Neon Genesis Evangelion" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Observation .
+ent:claim11 pred:about ent:Romeo_Stargazer .
+ent:claim11 pred:aspect ent:introduction .
+ent:claim11 pred:evidence "a young cop with a head full of conspiracy theories, Romeo Stargazer, getting killed by a monster" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:Romeo_Stargazer .
+ent:claim12 pred:aspect ent:resurrection .
+ent:claim12 pred:evidence "injected in the eye by his Doc Brown-inflected scientist granddad, and resurrected" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim13 pred:aspect ent:premise .
+ent:claim13 pred:evidence "you join the FBI Space-Time Police, and jet off on a spaceship in search of monsters that threaten the universe" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:levels .
+ent:claim14 pred:aspect ent:settings .
+ent:claim14 pred:evidence "levels taking you through various time periods" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:levels .
+ent:claim15 pred:aspect ent:time_range .
+ent:claim15 pred:evidence "but never further than the mid-20th century" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Observation .
+ent:claim16 pred:about ent:Juliet .
+ent:claim16 pred:aspect ent:role .
+ent:claim16 pred:evidence "Romeo's missing girlfriend and love interest" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:Juliet .
+ent:claim17 pred:aspect ent:transformation .
+ent:claim17 pred:evidence "far more eldritch than he remembers" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:spaceship_downtime .
+ent:claim18 pred:aspect ent:presentation .
+ent:claim18 pred:evidence "rendered as a top-down 16-bit RPG" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Observation .
+ent:claim19 pred:about ent:The_Last_Night .
+ent:claim19 pred:aspect ent:activities .
+ent:claim19 pred:evidence "you cook katsu curry, upgrade your stats by moving through a maze on an arcade machine, and speak to the other members" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Praise .
+ent:claim20 pred:about ent:perspective_shift .
+ent:claim20 pred:aspect ent:execution .
+ent:claim20 pred:sentiment ent:positive .
+ent:claim20 pred:evidence "capable of pulling off this perspective shift without it seeming like a gimmick" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:FBI_Space-Time_Police_members .
+ent:claim21 pred:aspect ent:personalities .
+ent:claim21 pred:evidence "most of whom have somewhat unhinged personalities" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Observation .
+ent:claim22 pred:about ent:combat .
+ent:claim22 pred:aspect ent:core_loop .
+ent:claim22 pred:evidence "core loop is rooted in fairly standard hack and slash, character action-style gameplay" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Observation .
+ent:claim23 pred:about ent:combat .
+ent:claim23 pred:aspect ent:comparison .
+ent:claim23 pred:comparedTo ent:No_More_Heroes .
+ent:claim23 pred:comparedTo ent:Shadows_of_the_Damned .
+ent:claim23 pred:evidence "feel familiar to anyone who's spent time with No More Heroes of Shadows of the Damned" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:weapons .
+ent:claim24 pred:aspect ent:loadout .
+ent:claim24 pred:evidence "two of eight weapons at his disposal – four melee, four ranged" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Praise .
+ent:claim25 pred:about ent:Star_Destroyer .
+ent:claim25 pred:aspect ent:weapon_quality .
+ent:claim25 pred:sentiment ent:positive .
+ent:claim25 pred:comparedTo ent:Soul_Edge .
+ent:claim25 pred:evidence "the best is the Star Destroyer, a huge, heavy sword reminiscent of the Soul Edge" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Praise .
+ent:claim26 pred:about ent:Diaspora_shotgun .
+ent:claim26 pred:aspect ent:weapon_feel .
+ent:claim26 pred:sentiment ent:positive .
+ent:claim26 pred:evidence "paired with the weighty Diaspora shotgun" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Observation .
+ent:claim27 pred:about <https://game-kg.local/entity/Romeo's_granddad> .
+ent:claim27 pred:aspect ent:gameplay_role .
+ent:claim27 pred:evidence "your grandfather, now a living back patch on your jacket, will give you pointers and banter with Romeo" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Observation .
+ent:claim28 pred:about ent:special_enemies .
+ent:claim28 pred:aspect ent:types .
+ent:claim28 pred:evidence "scorpion-looking zombies that shoot projectiles at you, ballerinas with tutus of flesh" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:special_enemies .
+ent:claim29 pred:aspect ent:weak_spots .
+ent:claim29 pred:evidence "each with weak spots that enable quick takedowns" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:MixedEvaluation .
+ent:claim30 pred:about ent:enemy_variety .
+ent:claim30 pred:aspect ent:diversity .
+ent:claim30 pred:sentiment ent:mixed .
+ent:claim30 pred:evidence "The enemy variety isn't stunning, but it's good enough" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Praise .
+ent:claim31 pred:about ent:enemy_variety .
+ent:claim31 pred:aspect ent:combat_diversity .
+ent:claim31 pred:sentiment ent:positive .
+ent:claim31 pred:evidence "all meshes together well to provide just enough diversity in how you splatter foes" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Critique .
+ent:claim32 pred:about ent:first_few_levels .
+ent:claim32 pred:aspect ent:pacing .
+ent:claim32 pred:sentiment ent:negative .
+ent:claim32 pred:evidence "The first few levels can be a real slog" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Critique .
+ent:claim33 pred:about <https://game-kg.local/entity/1980s_mall> .
+ent:claim33 pred:aspect ent:level_quality .
+ent:claim33 pred:sentiment ent:negative .
+ent:claim33 pred:evidence "The second full level, set in a 1980s mall, is a particularly low point" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Critique .
+ent:claim34 pred:about ent:early_weapons .
+ent:claim34 pred:aspect ent:power .
+ent:claim34 pred:sentiment ent:negative .
+ent:claim34 pred:evidence "Your weapons are so low-level at this point" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Observation .
+ent:claim35 pred:about ent:Sentrey .
+ent:claim35 pred:aspect ent:upgrade_use .
+ent:claim35 pred:evidence "requiring Sentrey, a resource found throughout various levels, to upgrade" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Critique .
+ent:claim36 pred:about ent:early_weapons .
+ent:claim36 pred:aspect ent:combat_feel .
+ent:claim36 pred:sentiment ent:negative .
+ent:claim36 pred:evidence "you feel like you're blowing spitballs at enemies rather than wielding a technologically-advanced shotgun" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Observation .
+ent:claim37 pred:about ent:levels .
+ent:claim37 pred:aspect ent:structure .
+ent:claim37 pred:evidence "Each level ends with a boss fight" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Critique .
+ent:claim38 pred:about ent:Mall_boss .
+ent:claim38 pred:aspect ent:difficulty .
+ent:claim38 pred:sentiment ent:negative .
+ent:claim38 pred:evidence "some will find the Mall's boss too tough to endure, and give up" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Critique .
+ent:claim39 pred:about ent:field-of-view .
+ent:claim39 pred:aspect ent:visibility .
+ent:claim39 pred:sentiment ent:negative .
+ent:claim39 pred:evidence "the game's field-of-view, which is tight and claustrophobic" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Critique .
+ent:claim40 pred:about ent:early_levels .
+ent:claim40 pred:aspect ent:fairness .
+ent:claim40 pred:sentiment ent:negative .
+ent:claim40 pred:evidence "I would get sideswiped and killed by an enemy that I had no way of seeing coming" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Praise .
+ent:claim41 pred:about ent:Romeo_Stargazer .
+ent:claim41 pred:aspect ent:character_design .
+ent:claim41 pred:sentiment ent:positive .
+ent:claim41 pred:evidence "I like Romeo's character design" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:difficulty_curve .
+ent:claim42 pred:aspect ent:progression .
+ent:claim42 pred:evidence "The difficulty curve inverts as your weapons become silly powerful" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Praise .
+ent:claim43 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim43 pred:aspect ent:post-opening_pacing .
+ent:claim43 pred:sentiment ent:positive .
+ent:claim43 pred:evidence "Past the slow start, however, Romeo is a Dead Man really begins to get up to speed" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Praise .
+ent:claim44 pred:about ent:weapons .
+ent:claim44 pred:aspect ent:power_fantasy .
+ent:claim44 pred:sentiment ent:positive .
+ent:claim44 pred:evidence "your weapons become silly powerful, and you are become death, destroyer of rotters" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Observation .
+ent:claim45 pred:about ent:Blood_Harvest .
+ent:claim45 pred:aspect ent:resource_loop .
+ent:claim45 pred:evidence "you harvest their blood before unleashing a special move" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Praise .
+ent:claim46 pred:about ent:Bloody_Summer .
+ent:claim46 pred:aspect ent:utility .
+ent:claim46 pred:sentiment ent:positive .
+ent:claim46 pred:evidence "does tremendous damage and heals you" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Observation .
+ent:claim47 pred:about ent:later_stages .
+ent:claim47 pred:aspect ent:difficulty .
+ent:claim47 pred:evidence "I rarely had to worry about Romeo's hit points in later stages" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Observation .
+ent:claim48 pred:about ent:space-time_pharmacies .
+ent:claim48 pred:aspect ent:healing .
+ent:claim48 pred:evidence "Healing is otherwise provided by space-time pharmacies dotted around the level" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:space-time_pharmacies .
+ent:claim49 pred:aspect ent:comparison .
+ent:claim49 pred:comparedTo ent:Dark_Souls_bonfires .
+ent:claim49 pred:evidence "use one and enemies will respawn, much like Dark Souls' bonfires" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Praise .
+ent:claim50 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim50 pred:aspect ent:overpowered_action .
+ent:claim50 pred:sentiment ent:positive .
+ent:claim50 pred:evidence "Romeo is a Dead Man is best when putting you in charge of overpowered action" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about ent:subspace_barriers .
+ent:claim51 pred:aspect ent:puzzle_framing .
+ent:claim51 pred:evidence "barriers within levels forcing you to enter subspace" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Critique .
+ent:claim52 pred:about ent:subspace_puzzles .
+ent:claim52 pred:aspect ent:clarity .
+ent:claim52 pred:sentiment ent:negative .
+ent:claim52 pred:evidence "if they were ever clear about what you needed to do" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Observation .
+ent:claim53 pred:about ent:subspace_puzzles .
+ent:claim53 pred:aspect ent:mechanic .
+ent:claim53 pred:evidence "orb-based challenges ... revolving around smoothing out the jagged spheres" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Critique .
+ent:claim54 pred:about ent:Sentrey_Forge .
+ent:claim54 pred:aspect ent:clarity .
+ent:claim54 pred:sentiment ent:negative .
+ent:claim54 pred:evidence "is a system that remains impenetrable to me" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:MixedEvaluation .
+ent:claim55 pred:about ent:subspace .
+ent:claim55 pred:aspect ent:pacing_break .
+ent:claim55 pred:sentiment ent:mixed .
+ent:claim55 pred:evidence "Once I understood the orb puzzles, subspace became a nice break in the action" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Critique .
+ent:claim56 pred:about ent:subspace_onboarding .
+ent:claim56 pred:aspect ent:implementation .
+ent:claim56 pred:sentiment ent:negative .
+ent:claim56 pred:comparedTo ent:No_More_Heroes .
+ent:claim56 pred:evidence "something No More Heroes did a better job of implementing" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Praise .
+ent:claim57 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim57 pred:aspect ent:game_of_the_year_consideration .
+ent:claim57 pred:sentiment ent:positive .
+ent:claim57 pred:evidence "Romeo is a Dead Man might be one of my Games of the Year" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Praise .
+ent:claim58 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim58 pred:aspect ent:adventure_quality .
+ent:claim58 pred:sentiment ent:positive .
+ent:claim58 pred:evidence "this fantastic, violent adventure" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Praise .
+ent:claim59 pred:about ent:combat .
+ent:claim59 pred:aspect ent:feel .
+ent:claim59 pred:sentiment ent:positive .
+ent:claim59 pred:evidence "It doesn't take long for the combat to become a snappy delight" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Praise .
+ent:claim60 pred:about ent:action .
+ent:claim60 pred:aspect ent:pacing .
+ent:claim60 pred:sentiment ent:positive .
+ent:claim60 pred:evidence "the action rarely letting up" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Praise .
+ent:claim61 pred:about ent:media_references .
+ent:claim61 pred:aspect ent:integration .
+ent:claim61 pred:sentiment ent:positive .
+ent:claim61 pred:evidence "a slew of media references manage to feel charming and well-judged" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Praise .
+ent:claim62 pred:about ent:media_references .
+ent:claim62 pred:aspect ent:effect_on_identity .
+ent:claim62 pred:sentiment ent:positive .
+ent:claim62 pred:evidence "enhancing rather than drowning out Romeo is a Dead Man's own personality" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Observation .
+ent:claim63 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim63 pred:aspect ent:references .
+ent:claim63 pred:evidence "There's a repeated reference to The Clash, each level begins with an Oscar Wilde quote" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Observation .
+ent:claim64 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim64 pred:aspect ent:references .
+ent:claim64 pred:evidence "Morrissey lyrics ... are referred to on the title screen and in the name of a boss fight" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Praise .
+ent:claim65 pred:about ent:music .
+ent:claim65 pred:aspect ent:quality .
+ent:claim65 pred:sentiment ent:positive .
+ent:claim65 pred:evidence "The music, too, is a consistent bop throughout" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Praise .
+ent:claim66 pred:about ent:music .
+ent:claim66 pred:aspect ent:tone .
+ent:claim66 pred:sentiment ent:positive .
+ent:claim66 pred:evidence "while goofy, it's suitably creepy at times" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:asylum .
+ent:claim67 pred:aspect ent:visual_horror_language .
+ent:claim67 pred:comparedTo <https://game-kg.local/entity/John_Carpenter's_Prince_of_Darkness> .
+ent:claim67 pred:evidence "uses cockroaches as visual shorthand for horror and otherworldliness in a way that reminds me strongly of John Carpenter's Prince of Darkness" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim68 pred:aspect ent:creator_output .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "Romeo is a Dead Man Suda51's best game in years" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:MixedEvaluation .
+ent:claim69 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim69 pred:aspect ent:audience_fit .
+ent:claim69 pred:sentiment ent:mixed .
+ent:claim69 pred:evidence "while certainly not for everyone" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Praise .
+ent:claim70 pred:about ent:Romeo_is_a_Dead_Man .
+ent:claim70 pred:aspect ent:overall_experience .
+ent:claim70 pred:sentiment ent:positive .
+ent:claim70 pred:evidence "it'll be an absolutely spellbinding trip across time and space for many" .

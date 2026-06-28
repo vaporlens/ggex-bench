@@ -1,0 +1,563 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Resident_Evil_Requiem .
+ent:article1 pred:reviewer ent:Wesley_LeBlanc .
+ent:article1 pred:publicationDate "2026-02-25" .
+ent:article1 pred:publicationTime "09:00 AM" .
+ent:Resident_Evil_Requiem a ent:SurvivalHorrorGame .
+ent:Resident_Evil_Requiem a ent:ActionGame .
+ent:Resident_Evil_Requiem pred:partOfSeries ent:Resident_Evil .
+ent:Resident_Evil_Requiem pred:developer ent:Capcom .
+ent:Resident_Evil_Requiem pred:hasProtagonist ent:Grace_Ashcroft .
+ent:Resident_Evil_Requiem pred:hasProtagonist <https://game-kg.local/entity/Leon_S._Kennedy> .
+ent:Resident_Evil_Requiem pred:hasPlayableCharacter ent:Grace_Ashcroft .
+ent:Resident_Evil_Requiem pred:hasPlayableCharacter <https://game-kg.local/entity/Leon_S._Kennedy> .
+ent:Resident_Evil_Requiem pred:hasLocation ent:Rhodes_Hill_Care_Center .
+ent:Resident_Evil_Requiem pred:hasLocation ent:hotel .
+ent:Resident_Evil_Requiem pred:hasLocation ent:sterile-white_labs .
+ent:Resident_Evil_Requiem pred:hasLocation ent:Raccoon_City .
+ent:Resident_Evil_Requiem pred:hasLocation ent:surrounding_mountains .
+ent:Resident_Evil_Requiem pred:hasLocation <https://game-kg.local/entity/Grace's_office> .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:zombies .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:undead .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:rotting_corpses .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:undead_hulking_chef .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:pustulating_walking_blister .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:gigantic_woman .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:mortar-firing_zombies .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:mutated_nemesis .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:returning_foes .
+ent:Resident_Evil_Requiem pred:hasSystem ent:first-person_gameplay .
+ent:Resident_Evil_Requiem pred:hasSystem ent:third-person_gameplay .
+ent:Resident_Evil_Requiem pred:hasSystem ent:crafting_menu .
+ent:Resident_Evil_Requiem pred:hasSystem ent:post-game_rewards .
+ent:Resident_Evil_Requiem pred:hasSystem ent:unlockables .
+ent:Resident_Evil_Requiem pred:hasSystem ent:memory-retaining_virus .
+ent:Resident_Evil_Requiem pred:hasActivity ent:roundhouse-kicking_zombies .
+ent:Resident_Evil_Requiem pred:hasActivity ent:motorcycle_chases .
+ent:Resident_Evil_Requiem pred:hasActivity ent:solving_puzzles .
+ent:Resident_Evil_Requiem pred:hasActivity ent:search-action_gauntlets .
+ent:Resident_Evil_Requiem pred:hasActivity ent:scavenger_hunt_for_detonator_parts .
+ent:Resident_Evil_Requiem pred:hasActivity ent:sneaking_around_zombies .
+ent:Resident_Evil_Requiem pred:hasActivity ent:fighting_hordes .
+ent:Resident_Evil_Requiem pred:hasActivity ent:chainsaw_combat .
+ent:Resident_Evil_Requiem pred:hasActivity ent:resource_mixing .
+ent:Resident_Evil_Requiem pred:hasActivity ent:route_optimization .
+ent:Resident_Evil_Requiem pred:hasActivity ent:maze_mastery .
+ent:Resident_Evil_Requiem pred:hasItem ent:Requiem_pistol .
+ent:Resident_Evil_Requiem pred:hasItem ent:chainsaw .
+ent:Resident_Evil_Requiem pred:hasItem ent:green_herbs .
+ent:Resident_Evil_Requiem pred:hasItem ent:detonator_parts .
+ent:Resident_Evil_Requiem pred:hasItem ent:sparkling_gems .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:hatchet .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:machine_gun .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:scalpel .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:machete-sized_kitchen_knife .
+ent:Resident_Evil_Requiem pred:hasGameplayType ent:claustrophobic_horror .
+ent:Resident_Evil_Requiem pred:hasGameplayType ent:bombastic_action .
+ent:Resident_Evil_Requiem pred:hasTone ent:goofy .
+ent:Resident_Evil_Requiem pred:hasTone ent:schlocky .
+ent:Resident_Evil_Requiem pred:hasTone ent:excessive .
+ent:Resident_Evil_Requiem pred:hasTone ent:sentimental .
+ent:Resident_Evil_Requiem pred:hasTone ent:corny_sincerity .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:crisscrossed_history .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:dormant_secrets .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:Raccoon_City_chronicles .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:unknown_string-puller .
+ent:Resident_Evil_Requiem pred:harmonizes ent:disparate_parts_of_Resident_Evil_past .
+ent:Resident_Evil_Requiem pred:favoriteOf ent:Wesley_LeBlanc .
+ent:Capcom a ent:Company .
+ent:Capcom pred:developerOf ent:Resident_Evil_Requiem .
+ent:Capcom pred:creatorOf ent:Resident_Evil .
+ent:Resident_Evil a ent:GameSeries .
+ent:Resident_Evil pred:hasSeriesTrait ent:corny_sincerity .
+ent:Resident_Evil pred:hasSeriesTrait ent:horror .
+ent:Resident_Evil pred:hasSeriesTrait ent:action .
+ent:Resident_Evil pred:hasSeriesTrait ent:characters .
+ent:Resident_Evil pred:hasSeriesTrait ent:ridiculous_lore .
+ent:Resident_Evil pred:seriesAgeYears "30" .
+ent:Grace_Ashcroft a ent:Character .
+ent:Grace_Ashcroft pred:worksFor ent:FBI .
+ent:Grace_Ashcroft pred:daughterOf ent:mother .
+ent:Grace_Ashcroft pred:tracksCase ent:murder_case .
+ent:Grace_Ashcroft pred:returnsTo ent:Rhodes_Hill_Care_Center .
+ent:Grace_Ashcroft pred:witnessedDeathAt ent:hotel .
+ent:Grace_Ashcroft pred:travelsTo ent:Raccoon_City .
+ent:Grace_Ashcroft pred:fightsEnemyType ent:true_evil .
+ent:Grace_Ashcroft pred:fightsEnemyType ent:rotting_corpses .
+ent:Grace_Ashcroft pred:hasPerspective ent:first-person_gameplay .
+ent:Grace_Ashcroft pred:hasGoal ent:save_a_girl .
+ent:Grace_Ashcroft pred:hasGoal ent:survive .
+ent:Grace_Ashcroft pred:hasGoal ent:unknown_escape .
+ent:Grace_Ashcroft pred:experiences ent:atrocity .
+ent:Grace_Ashcroft pred:experiences ent:agony .
+ent:Grace_Ashcroft pred:experiences ent:heart .
+ent:mother a ent:Character .
+ent:mother pred:murderedFor ent:mysterious_significant_reasons .
+<https://game-kg.local/entity/Leon_S._Kennedy> a ent:Character .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasCondition ent:illness .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasGoal ent:find_a_cure .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasGoal ent:complete_mission .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:encountersThreat ent:returning_foes .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasPerspective ent:third-person_gameplay .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:usesMove ent:roundhouse_kick .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:one-liners .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:ditzy_drive .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:sculpted_jaw .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:perfect_hair .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:associatedWith ent:extravagant_set_pieces .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:associatedWith ent:motorcycle_chases .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:associatedWith ent:monstrous_boss_fights .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:viewsGraceAdventureAs ent:just_another_day_at_work .
+ent:Raccoon_City a ent:GameLocation .
+ent:Raccoon_City pred:affectedBy ent:memory-retaining_virus .
+ent:Raccoon_City pred:affectedBy ent:nuclear_fallout .
+ent:Raccoon_City pred:hasSurroundingArea ent:surrounding_mountains .
+ent:Raccoon_City pred:hasDormantSecrets ent:dormant_secrets .
+ent:Rhodes_Hill_Care_Center a ent:Location .
+ent:Rhodes_Hill_Care_Center pred:sameAs ent:hotel .
+ent:Rhodes_Hill_Care_Center pred:contains ent:hallways .
+ent:hotel a ent:Location .
+ent:hotel pred:sameAs ent:Rhodes_Hill_Care_Center .
+ent:sterile-white_labs a ent:Location .
+<https://game-kg.local/entity/Grace's_office> a ent:Location .
+<https://game-kg.local/entity/Grace's_office> pred:contains ent:office_computer .
+ent:memory-retaining_virus a ent:Virus .
+ent:memory-retaining_virus pred:affects ent:Raccoon_City .
+ent:memory-retaining_virus pred:affects ent:surrounding_mountains .
+ent:memory-retaining_virus pred:causesVictimsToRetain ent:memories .
+ent:memory-retaining_virus pred:creates ent:zombies .
+ent:memory-retaining_virus pred:plaguedDuration "nearly three decades" .
+ent:zombies a ent:EnemyType .
+ent:zombies pred:retain ent:memories .
+ent:zombies pred:canTransformInto ent:reborn_festering_amalgamations .
+ent:zombies pred:canBe ent:zombie_soldiers .
+ent:zombies pred:canBe ent:zombie_doctors .
+ent:zombies pred:canBe ent:zombie_police_chief .
+ent:zombies pred:canBe ent:custodial_zombies .
+ent:undead a ent:EnemyType .
+ent:rotting_corpses a ent:EnemyType .
+ent:undead_hulking_chef a ent:EnemyType .
+ent:undead_hulking_chef pred:usesWeapon ent:machete-sized_kitchen_knife .
+ent:pustulating_walking_blister a ent:EnemyType .
+ent:pustulating_walking_blister pred:explodesInto ent:fountain_of_blood .
+ent:pustulating_walking_blister pred:killedBy ent:hatchet .
+ent:gigantic_woman a ent:EnemyType .
+ent:gigantic_woman pred:hasEyesComparedTo ent:disgusting_boba .
+ent:gigantic_woman pred:behavior ent:relentless_searching .
+ent:mortar-firing_zombies a ent:EnemyType .
+ent:mortar-firing_zombies pred:usesWeapon ent:mortars .
+ent:mutated_nemesis a ent:EnemyType .
+ent:mutated_nemesis pred:manifestationOf <https://game-kg.local/entity/man's_hubris> .
+ent:zombie_soldiers a ent:ZombieSubtype .
+ent:zombie_soldiers pred:usesWeapon ent:machine_gun .
+ent:zombie_soldiers pred:hasGoal ent:complete_mission .
+ent:zombie_doctors a ent:ZombieSubtype .
+ent:zombie_doctors pred:usesWeapon ent:scalpel .
+ent:zombie_police_chief a ent:ZombieSubtype .
+ent:zombie_police_chief pred:hasGoal ent:find_a_donut .
+ent:custodial_zombies a ent:ZombieSubtype .
+ent:custodial_zombies pred:hasGoal ent:turn_off_lights .
+ent:custodial_zombies pred:notInterestedIn ent:killing_player .
+ent:Requiem_pistol a ent:Weapon .
+ent:Requiem_pistol pred:hasQuality ent:laughably_large .
+ent:Requiem_pistol pred:usedToKill ent:mutated_nemesis .
+ent:chainsaw a ent:Weapon .
+ent:chainsaw pred:hauntedReviewerFor "years" .
+ent:hatchet a ent:Weapon .
+ent:machine_gun a ent:Weapon .
+ent:scalpel a ent:Weapon .
+ent:machete-sized_kitchen_knife a ent:Weapon .
+ent:green_herbs a ent:Item .
+ent:green_herbs pred:usedIn ent:crafting_menu .
+ent:three_green_herbs pred:produces ent:full-health_recovery_item .
+ent:detonator_parts a ent:Item .
+ent:sparkling_gems a ent:Item .
+ent:post-game_rewards a ent:System .
+ent:unlockables a ent:System .
+ent:first_playthrough a ent:Playthrough .
+ent:post-game_rewards pred:remainAfter ent:first_playthrough .
+ent:unlockables pred:remainAfter ent:first_playthrough .
+ent:route_optimization a ent:ReplayabilityActivity .
+ent:route_optimization pred:goal ent:cleaner_faster_completion_time .
+ent:maze_mastery a ent:ReplayabilityActivity .
+ent:Grace_and_Leon_back-and-forth a ent:NarrativeStructure .
+ent:returning_encounters a ent:FanServiceElement .
+ent:returning_encounters pred:elevatedBeyond ent:fan_service .
+ent:series_callbacks a ent:FanServiceElement .
+ent:series_callbacks pred:tease ent:Grace_Ashcroft_future_story .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Observation .
+ent:claim1 pred:about ent:Resident_Evil_Requiem .
+ent:claim1 pred:aspect ent:premise .
+ent:claim1 pred:evidence "Resident Evil Requiem is about two people whose lives are forever altered by the worst day of work ever" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Praise .
+ent:claim2 pred:about ent:Resident_Evil_Requiem .
+ent:claim2 pred:aspect ent:sincerity .
+ent:claim2 pred:sentiment ent:positive .
+ent:claim2 pred:evidence "This act is unfeigned, full of the corny sincerity that is a staple of this series" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Observation .
+ent:claim3 pred:about ent:Resident_Evil_Requiem .
+ent:claim3 pred:aspect ent:action_elements .
+ent:claim3 pred:evidence "a game about roundhouse-kicking zombies, physics-defying motorcycle chases" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:Resident_Evil_Requiem .
+ent:claim4 pred:aspect ent:story_continuity .
+ent:claim4 pred:evidence "a story that requires years of crisscrossed history to fully understand what transpires" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Praise .
+ent:claim5 pred:about ent:Resident_Evil_Requiem .
+ent:claim5 pred:aspect ent:overall_quality .
+ent:claim5 pred:sentiment ent:positive .
+ent:claim5 pred:evidence "It is fantastic" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Praise .
+ent:claim6 pred:about ent:Resident_Evil_Requiem .
+ent:claim6 pred:aspect ent:genre_blend .
+ent:claim6 pred:sentiment ent:positive .
+ent:claim6 pred:evidence "a revelatory mix of terrifying survival-horror and action" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Praise .
+ent:claim7 pred:about ent:Resident_Evil_Requiem .
+ent:claim7 pred:aspect ent:tone_balance .
+ent:claim7 pred:sentiment ent:positive .
+ent:claim7 pred:evidence "stops just short of being too over the top to dip back into the sentimental humanity" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:Resident_Evil_Requiem .
+ent:claim8 pred:aspect ent:tone .
+ent:claim8 pred:evidence "It is goofy, schlocky, and excessive" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Praise .
+ent:claim9 pred:about ent:Resident_Evil_Requiem .
+ent:claim9 pred:aspect ent:refinement .
+ent:claim9 pred:sentiment ent:positive .
+ent:claim9 pred:evidence "it is also a masterclass in refinement" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Praise .
+ent:claim10 pred:about ent:Resident_Evil_Requiem .
+ent:claim10 pred:aspect ent:gameplay .
+ent:claim10 pred:sentiment ent:positive .
+ent:claim10 pred:evidence "a tour de force of gameplay that arrives only after 30 years of lessons learned" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Praise .
+ent:claim11 pred:about ent:Resident_Evil_Requiem .
+ent:claim11 pred:aspect ent:series_ranking .
+ent:claim11 pred:sentiment ent:positive .
+ent:claim11 pred:evidence "Requiem is Resident Evil at its finest" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:Grace_Ashcroft .
+ent:claim12 pred:aspect ent:backstory .
+ent:claim12 pred:evidence "Grace Ashcroft is the daughter of a woman murdered for mysterious but significant reasons" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:Grace_Ashcroft .
+ent:claim13 pred:aspect ent:case_assignment .
+ent:claim13 pred:evidence "she is called to yet another murder on a case she's tracking for the FBI" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:Grace_Ashcroft .
+ent:claim14 pred:aspect ent:return_to_trauma_site .
+ent:claim14 pred:evidence "she returns to the hotel where she watched her mom die" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:Grace_Ashcroft .
+ent:claim15 pred:aspect ent:journey .
+ent:claim15 pred:evidence "her journey to the heart of Raccoon City to fight both true evil and rotting corpses" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Observation .
+ent:claim16 pred:about <https://game-kg.local/entity/Leon_S._Kennedy> .
+ent:claim16 pred:aspect ent:condition .
+ent:claim16 pred:evidence "Leon S. Kennedy ... is ill, racing against the clock to find a cure for something he doesn't understand" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about <https://game-kg.local/entity/Grace_Ashcroft_and_Leon_S._Kennedy> .
+ent:claim17 pred:aspect ent:shared_goal .
+ent:claim17 pred:evidence "together, they must save themselves, a girl, and the world" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:Resident_Evil_Requiem .
+ent:claim18 pred:aspect ent:antagonist_mystery .
+ent:claim18 pred:evidence "they don't know who's pulling what strings, not really" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Praise .
+ent:claim19 pred:about ent:Resident_Evil_Requiem .
+ent:claim19 pred:aspect ent:survival-horror_quality .
+ent:claim19 pred:sentiment ent:positive .
+ent:claim19 pred:evidence "the labyrinthian playgrounds for what is the new pinnacle of survival-horror" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Observation .
+ent:claim20 pred:about ent:Resident_Evil_Requiem .
+ent:claim20 pred:aspect ent:locations .
+ent:claim20 pred:evidence "That hotel, the Rhodes Hill Care Center, sterile-white labs, Raccoon City itself" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:Resident_Evil_Requiem .
+ent:claim21 pred:aspect ent:puzzle_design .
+ent:claim21 pred:evidence "Absurd puzzles involving sparkling gems, search-action gauntlets, and a scavenger hunt for detonator parts" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:MixedEvaluation .
+ent:claim22 pred:about ent:Resident_Evil_Requiem .
+ent:claim22 pred:aspect ent:familiar_formula .
+ent:claim22 pred:sentiment ent:mixed .
+ent:claim22 pred:evidence "It is familiar, sometimes to a fault, but it is always exhilarating" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Praise .
+ent:claim23 pred:about ent:Grace_Ashcroft_gameplay .
+ent:claim23 pred:aspect ent:immersion .
+ent:claim23 pred:sentiment ent:positive .
+ent:claim23 pred:evidence "The shakiness of Grace's hands in first-person matches the hushed breaths I try to contain on my couch" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:undead_hulking_chef .
+ent:claim24 pred:aspect ent:weapon .
+ent:claim24 pred:evidence "the undead hulking chef, with his machete-sized kitchen knife" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Praise .
+ent:claim25 pred:about <https://game-kg.local/entity/Leon_S._Kennedy> .
+ent:claim25 pred:aspect ent:one-liners .
+ent:claim25 pred:sentiment ent:positive .
+ent:claim25 pred:evidence "The copious one-liners that Leon can't help saying are the capstones to my laughter" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Observation .
+ent:claim26 pred:about ent:third-person_gameplay .
+ent:claim26 pred:aspect ent:combat_example .
+ent:claim26 pred:evidence "I plunge a hatchet into its skull in third-person" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Praise .
+ent:claim27 pred:about ent:Resident_Evil_Requiem .
+ent:claim27 pred:aspect ent:moment-to-moment_play .
+ent:claim27 pred:sentiment ent:positive .
+ent:claim27 pred:evidence "Whether my walk has slowed to a crawl ... or I'm sprinting forward into the horde ... I am in heaven" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Praise .
+ent:claim28 pred:about ent:Grace_Ashcroft_gameplay .
+ent:claim28 pred:aspect ent:scares_and_tension .
+ent:claim28 pred:sentiment ent:positive .
+ent:claim28 pred:evidence "provides the scares and tension I crave from Resident Evil" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:Grace_Ashcroft .
+ent:claim29 pred:aspect ent:motivation .
+ent:claim29 pred:evidence "desperate to save a girl who could have been her in a different universe" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Observation .
+ent:claim30 pred:about ent:zombies .
+ent:claim30 pred:aspect ent:mutation .
+ent:claim30 pred:evidence "zombies explode into reborn festering amalgamations of blood and thickened muscle" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Observation .
+ent:claim31 pred:about ent:gigantic_woman .
+ent:claim31 pred:aspect ent:enemy_behavior .
+ent:claim31 pred:evidence "a gigantic woman ... relentlessly searches for me" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Praise .
+ent:claim32 pred:about ent:Grace_Ashcroft_story .
+ent:claim32 pred:aspect ent:tone_restraint .
+ent:claim32 pred:sentiment ent:positive .
+ent:claim32 pred:evidence "her time on screen remains a dreadful march of atrocity, agony, and heart" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Observation .
+ent:claim33 pred:about ent:Resident_Evil_series .
+ent:claim33 pred:aspect ent:past_issue .
+ent:claim33 pred:evidence "ramping up Grace's adventures to a comical level of silliness and heroism - an issue I have with the series' past" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Observation .
+ent:claim34 pred:about <https://game-kg.local/entity/Leon_S._Kennedy_gameplay> .
+ent:claim34 pred:aspect ent:set_pieces .
+ent:claim34 pred:evidence "extravagant set pieces with mortar-firing zombies, motorcycle chases, and monstrous boss fights" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Praise .
+ent:claim35 pred:about ent:Capcom .
+ent:claim35 pred:aspect ent:dual-protagonist_structure .
+ent:claim35 pred:sentiment ent:positive .
+ent:claim35 pred:evidence "Capcom masterfully weaves Leon and Grace's stories together" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Praise .
+ent:claim36 pred:about ent:Grace_and_Leon_pacing .
+ent:claim36 pred:aspect ent:balance .
+ent:claim36 pred:sentiment ent:positive .
+ent:claim36 pred:evidence "ensure her horrors never persist for too long and that Leon's ditzy drive never overextends its enjoyment" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Praise .
+ent:claim37 pred:about ent:Resident_Evil_Requiem .
+ent:claim37 pred:aspect ent:desire_for_more .
+ent:claim37 pred:sentiment ent:positive .
+ent:claim37 pred:evidence "I would have welcomed another dozen hours of this back-and-forth with joy" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Praise .
+ent:claim38 pred:about ent:Resident_Evil_Requiem .
+ent:claim38 pred:aspect ent:replayability .
+ent:claim38 pred:sentiment ent:positive .
+ent:claim38 pred:evidence "I am looking forward to optimizing my route through this nightmare to achieve a cleaner, faster completion time" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Observation .
+ent:claim39 pred:about ent:Resident_Evil_Requiem .
+ent:claim39 pred:aspect ent:post-game_content .
+ent:claim39 pred:evidence "myriad post-game rewards and unlockables remain after the first playthrough" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Praise .
+ent:claim40 pred:about ent:Capcom .
+ent:claim40 pred:aspect ent:confidence_in_replayability .
+ent:claim40 pred:sentiment ent:positive .
+ent:claim40 pred:evidence "demonstrates Capcom's confidence: it knows I will be playing it again, and again" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Observation .
+ent:claim41 pred:about ent:memory-retaining_virus .
+ent:claim41 pred:aspect ent:series_change .
+ent:claim41 pred:evidence "those who succumb to it retain their memories" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:Resident_Evil_Requiem_zombies .
+ent:claim42 pred:aspect ent:contrast_with_prior_zombies .
+ent:claim42 pred:evidence "Gone are the shambling, decomposed bodies that just want to taste the next living thing their eyes spot" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Observation .
+ent:claim43 pred:about ent:zombie_soldiers .
+ent:claim43 pred:aspect ent:retained_purpose .
+ent:claim43 pred:evidence "soldiers who died with a machine gun in hand but still have a mission to accomplish" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Observation .
+ent:claim44 pred:about ent:zombie_doctors .
+ent:claim44 pred:aspect ent:retained_skill .
+ent:claim44 pred:evidence "the doctors performing surgery who will use their scalpel prowess on you" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Observation .
+ent:claim45 pred:about ent:zombie_police_chief .
+ent:claim45 pred:aspect ent:retained_habit .
+ent:claim45 pred:evidence "the lone police chief still looking for a donut" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Praise .
+ent:claim46 pred:about ent:memory-retaining_virus .
+ent:claim46 pred:aspect ent:zombie_reinvention .
+ent:claim46 pred:sentiment ent:positive .
+ent:claim46 pred:evidence "This viral change breathes new life into zombies we've killed countless times before" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Praise .
+ent:claim47 pred:about ent:Resident_Evil_Requiem_zombies .
+ent:claim47 pred:aspect ent:pathos .
+ent:claim47 pred:sentiment ent:positive .
+ent:claim47 pred:evidence "there is a semblance of life within, and every bullet fired is the chance for mercy" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Praise .
+ent:claim48 pred:about ent:custodial_zombies .
+ent:claim48 pred:aspect ent:behavior_variety .
+ent:claim48 pred:sentiment ent:positive .
+ent:claim48 pred:evidence "some custodial zombies aren't interested in killing you but rather are desperate to turn off the light you just switched on" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:Resident_Evil_Requiem .
+ent:claim49 pred:aspect ent:pacing .
+ent:claim49 pred:evidence "There is little room to breathe in Requiem" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Observation .
+ent:claim50 pred:about ent:Grace_Ashcroft .
+ent:claim50 pred:aspect ent:survival_pressure .
+ent:claim50 pred:evidence "Grace cannot stop - she is not Leon and her survival depends on her ability to march forward" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about <https://game-kg.local/entity/Leon_S._Kennedy> .
+ent:claim51 pred:aspect ent:determination .
+ent:claim51 pred:evidence "Leon will not stop - he has a mission after all, and nothing will prevent him from completing it" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Observation .
+ent:claim52 pred:about ent:returning_foes .
+ent:claim52 pred:aspect ent:fan_service .
+ent:claim52 pred:evidence "Those returning foes ... might come across as fan service, and to an extent, they are" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Observation .
+ent:claim53 pred:about ent:Raccoon_City .
+ent:claim53 pred:aspect ent:return .
+ent:claim53 pred:evidence "the return of Raccoon City itself decades after its nuclear fallout" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Praise .
+ent:claim54 pred:about ent:fan_service .
+ent:claim54 pred:aspect ent:execution .
+ent:claim54 pred:sentiment ent:positive .
+ent:claim54 pred:evidence "a delicate hand elevates these encounters and characters to be more" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Observation .
+ent:claim55 pred:about ent:returning_encounters .
+ent:claim55 pred:aspect ent:Leon_characterization .
+ent:claim55 pred:evidence "They are reminders of where someone like Leon has been and where he is today" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Observation .
+ent:claim56 pred:about ent:series_callbacks .
+ent:claim56 pred:aspect ent:Grace_foreshadowing .
+ent:claim56 pred:evidence "they are callbacks that tease, through history, where Grace's story can go" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Observation .
+ent:claim57 pred:about ent:Resident_Evil_Requiem .
+ent:claim57 pred:aspect ent:series_identity .
+ent:claim57 pred:evidence "they are prompts to inspect internally what Resident Evil means to you" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Observation .
+ent:claim58 pred:about ent:Resident_Evil .
+ent:claim58 pred:aspect ent:series_components .
+ent:claim58 pred:evidence "Is it the horror? Is it the action? Is it the characters? Is it the ridiculous lore?" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Praise .
+ent:claim59 pred:about ent:Resident_Evil_Requiem .
+ent:claim59 pred:aspect ent:series_synthesis .
+ent:claim59 pred:sentiment ent:positive .
+ent:claim59 pred:evidence "Requiem is in commanding conversation with that mixture throughout its runtime" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Observation .
+ent:claim60 pred:about ent:Resident_Evil_Requiem .
+ent:claim60 pred:aspect ent:gameplay_mixture .
+ent:claim60 pred:evidence "Requiem combine its various gameplay types, from claustrophobic horror to bombastic action and everything in between" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Observation .
+ent:claim61 pred:about ent:crafting_menu .
+ent:claim61 pred:aspect ent:resource_mixing .
+ent:claim61 pred:evidence "I mix various resources in the crafting menu to see what I get" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Observation .
+ent:claim62 pred:about ent:green_herbs .
+ent:claim62 pred:aspect ent:series_familiarity .
+ent:claim62 pred:evidence "mixing three green herbs still gives you an item that fully recovers your health" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Praise .
+ent:claim63 pred:about ent:Resident_Evil_Requiem .
+ent:claim63 pred:aspect ent:new_thrills .
+ent:claim63 pred:sentiment ent:positive .
+ent:claim63 pred:evidence "sometimes the outcome is a new thrill of adrenaline and terror Capcom somehow hadn't yet delivered" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Observation .
+ent:claim64 pred:about ent:Resident_Evil_Requiem .
+ent:claim64 pred:aspect ent:title_meaning .
+ent:claim64 pred:evidence "Requiem is a repose for characters, corpses, and the chronicles of Raccoon City" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Observation .
+ent:claim65 pred:about ent:Requiem_pistol .
+ent:claim65 pred:aspect ent:weapon_naming .
+ent:claim65 pred:evidence "Requiem is also the name of the laughably large pistol I used to kill yet another mutated nemesis" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Observation .
+ent:claim66 pred:about ent:mutated_nemesis .
+ent:claim66 pred:aspect ent:theme .
+ent:claim66 pred:evidence "itself a deformed manifestation of man's hubris" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Praise .
+ent:claim67 pred:about ent:Capcom .
+ent:claim67 pred:aspect ent:series_harmonization .
+ent:claim67 pred:sentiment ent:positive .
+ent:claim67 pred:evidence "Capcom's success and the ways in which Resident Evil is finally harmonizing the disparate parts of its past" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about ent:Resident_Evil_Requiem .
+ent:claim68 pred:aspect ent:refinement .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "create a perfectly refined melody" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Praise .
+ent:claim69 pred:about ent:Resident_Evil_Requiem .
+ent:claim69 pred:aspect ent:series_favorite .
+ent:claim69 pred:sentiment ent:positive .
+ent:claim69 pred:evidence "Requiem is also the name of my favorite Resident Evil" .

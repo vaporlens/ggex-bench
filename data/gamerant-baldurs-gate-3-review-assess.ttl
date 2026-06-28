@@ -1,0 +1,150 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+# Layer 1 - Factual Triples (100% preserved from original gold standard claims)
+ent:article1 a ent:Review ;
+    pred:reviewOf ent:Baldur_s_Gate_3 ;
+    pred:reviewer ent:Shane_R_Moyer ;
+    pred:publicationDate "2023-08-04" .
+
+ent:Shane_R_Moyer a ent:Person ;
+    pred:role ent:Reviewer .
+
+ent:Baldur_s_Gate_3 a ent:RPG ;
+    pred:aka ent:BG3 ;
+    pred:developer ent:Larian_Studios ;
+    pred:basedOn ent:Dungeons_Dragons ;
+    pred:partOfSeries ent:Baldur_s_Gate_series ;
+    pred:setAfter ent:Baldur_s_Gate_2_Shadows_of_Amn ;
+    pred:setAfterYears "100+" ;
+    pred:hadReleaseStage ent:early_access_build ;
+    pred:hasReleaseStage ent:full_release ;
+    pred:hasMode ent:online_co_op, ent:LAN_co_op, ent:local_co_op, ent:solo_play ;
+    pred:hasFeature ent:companions, ent:side_quests, ent:narrator, ent:voice_acting, ent:choice_driven_morality, ent:minimal_tutorials, ent:custom_character_creator, ent:large_game_world ;
+    pred:hasSystem ent:dice_rolls, ent:levels, ent:spell_costs, ent:travel_distance, ent:damage_bonuses, ent:racial_bonuses, ent:passive_checks, ent:turn_based_combat, ent:sub_races, ent:subclasses, ent:stat_sheet, ent:dialogue_scenes, ent:character_leveling_screens, ent:camera_options, ent:loot_highlight_key ;
+    pred:hasLocation ent:Mindflayer_ship ;
+    pred:hasCreature ent:Mindflayer ;
+    pred:hasCharacterOption ent:Tieflings, ent:Drow, ent:Paladin ;
+    pred:baseRaceCount "11" ;
+    pred:classCount "12" ;
+    pred:backgroundCount "11" ;
+    pred:comparedTo ent:real_life_D_D, ent:Dark_Souls .
+
+ent:Larian_Studios a ent:Company ;
+    pred:developerOf ent:Baldur_s_Gate_3 .
+
+ent:Dungeons_Dragons a ent:TabletopRolePlayingGame ;
+    pred:hasSystem ent:abilities, ent:attacks, ent:damage, ent:armor_negation, ent:spell_damage, ent:carry_weight, ent:dice_rolls ;
+    pred:hasConcept ent:rule_of_cool .
+
+ent:Dungeon_Masters a ent:Role ;
+    pred:mayUse ent:rule_of_cool ;
+    pred:mayFudge ent:numbers ;
+    pred:mayTossOut ent:bad_numbers .
+
+ent:Mindflayer a ent:Creature .
+
+ent:Mindflayer_ship a ent:Ship ;
+    pred:controlledBy ent:Mindflayer ;
+    pred:hasProperty ent:flying_vessel, ent:tentacled, ent:squishy ;
+    pred:hasItem ent:organic_pods ;
+    pred:usedFor ent:experimentation .
+
+ent:Tieflings a ent:Race ;
+    pred:isFanFavoriteIn ent:Dungeons_Dragons .
+
+ent:Drow a ent:Race ;
+    pred:isFanFavoriteIn ent:Dungeons_Dragons .
+
+ent:Paladin a ent:Class ;
+    pred:hasSubclass ent:Paladin_subclasses .
+
+ent:Baldur_s_Gate_series a ent:GameSeries ;
+    pred:helpedGenre ent:RPG .
+
+ent:early_access_build a ent:Build ;
+    pred:belongsTo ent:Baldur_s_Gate_3 .
+
+ent:Baldur_s_Gate_2_Shadows_of_Amn a ent:Game .
+
+# Layer 2 - Facet Assessments Link
+ent:Baldur_s_Gate_3 pred:hasAssessment ent:Baldur_s_Gate_3_OverallAssessment,
+    ent:Baldur_s_Gate_3_WorldPresentationAssessment,
+    ent:Baldur_s_Gate_3_NarrativeCharacterAssessment,
+    ent:Baldur_s_Gate_3_CombatAssessment,
+    ent:Baldur_s_Gate_3_SystemsOnboardingAssessment,
+    ent:Baldur_s_Gate_3_ActivitiesProgressionAssessment,
+    ent:Baldur_s_Gate_3_PerformanceAssessment,
+    ent:Baldur_s_Gate_3_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:Baldur_s_Gate_3_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:extraordinary_achievement, ent:rare_and_special_experience, ent:mind-blowing_scale, ent:heart_and_style, ent:astoundingly_fun_gameplay, ent:dedication_to_craft, ent:excellent_tabletop_emulation, ent:superior_full_release_content ;
+    pred:negative ent:minor_technical_crashes, ent:jarring_dialogue_loading, ent:doorway_camera_targeting_issues ;
+    pred:mixedQuality ent:intimidating_yet_highly_rewarding_complexity, ent:overwhelming_choice_overload ;
+    pred:comparedTo ent:real_life_D_D, ent:Dark_Souls, ent:Baldur_s_Gate_2_Shadows_of_Amn ;
+    pred:summary "Baldur's Gate 3 is an extraordinary and special role-playing experience that boasts a mind-blowing scale, rich heart, and stylish execution. While the game presents minor technical and pacing nitpicks—such as occasional crashes when leveling, camera targeting issues in doorways, and jarring dialogue loading screens—it stands as an astoundingly fun masterpiece and a testament to Larian Studios' dedication, delivering an unmatched virtual emulation of Dungeons & Dragons." .
+
+# 2. World and Presentation Assessment
+ent:Baldur_s_Gate_3_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:stellar_voice_acting, ent:convincing_voice_delivery, ent:witty_and_informative_narrator_script, ent:enjoyable_narrator_touch, ent:immersive_narrator_integration, ent:versatile_camera_angles ;
+    pred:negative ent:occasional_lackluster_voice_performances, ent:jarring_dialogue_loading_screens ;
+    pred:summary "The world presentation of Baldur's Gate 3 is stellar, highlighted by convincing, high-conviction voice acting across a massive roster, with only one or two lackluster exceptions. The narration is a particular highlight, providing a witty, informative, and highly immersive Dungeon Master-like touch that blends fluidly into interactions, while versatile camera options offer both action-oriented low swoops and tactical high overhead views, though slightly hindered by loading screens for even minor dialogue." .
+
+# 3. Narrative and Characters Assessment
+ent:Baldur_s_Gate_3_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:emotionally_resonant_character_writing, ent:uniquely_memorable_companion_personalities, ent:large_roster_of_companions, ent:flexible_moral_choice_paths ;
+    pred:negative ent:less_exciting_main_storyline ;
+    pred:observation ent:set_one_hundred_years_after_bg2, ent:awakening_on_mindflayer_ship, ent:organic_pod_experimentation, ent:opening_area_companion_missability ;
+    pred:summary "Baldur's Gate 3 features emotionally resonant character writing and a massive roster of uniquely memorable companions whose personal stories deeply impact players. Set a century after the events of Baldur's Gate 2, the narrative kicks off with a squishy, tentacled Mindflayer ship abducting and experimenting on players. While some detractors may find the main storyline lacks the excitement of previous entries, the game more than compensates with flexible moral alignment choice paths and a high level of consequence, such as the ability to completely miss crucial companions in the opening area." .
+
+# 4. Combat Assessment
+ent:Baldur_s_Gate_3_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:turn_based_combat, ent:camera_options, ent:dice_rolls, ent:spell_costs, ent:travel_distance, ent:damage_bonuses ;
+    pred:positive ent:deliberate_combat_decision-making, ent:appropriate_turn-based_faithfulness, ent:versatile_camera_angles ;
+    pred:negative ent:hit-or-miss_companion_combat_utility, ent:doorway_camera_targeting_issues, ent:potentially_plodding_turn-based_combat ;
+    pred:comparedTo ent:Dark_Souls ;
+    pred:summary "The turn-based combat in Baldur's Gate 3 successfully captures the tactical, deliberate decision-making of tabletop Dungeons & Dragons, rejecting action-romp conversions like Dark Souls in favor of a faithful, methodical approach. Combat is governed by dice rolls, spell costs, and travel distance, which some players may find slow or plodding. It is enhanced by versatile camera angles, though combat is occasionally burdened by doorway camera targeting issues and companions whose combat utility is hit-or-miss." .
+
+# 5. Systems and Onboarding Assessment
+ent:Baldur_s_Gate_3_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:custom_character_creator, ent:dice_rolls, ent:stat_sheet, ent:racial_bonuses, ent:passive_checks, ent:sub_races, ent:subclasses, ent:character_leveling_screens, ent:loot_highlight_key ;
+    pred:positive ent:profound_character_building_depth, ent:flawless_tabletop_execution, ent:extensive_character_customization, ent:streamlined_onboarding_efforts, ent:non-intrusive_tutorials ;
+    pred:negative ent:steep_learning_curve, ent:intimidating_or_boring_math, ent:constant_number_switching, ent:onboarding_requires_trial_and_error, ent:steep_learning_curve_for_dnd_newcomers, ent:essential_loot_highlighting_mechanic ;
+    pred:comparedTo ent:real_life_D_D ;
+    pred:summary "Baldur's Gate 3 features deep character systems including 11 base races, 12 classes, 11 backgrounds, sub-races, subclasses, and a full stat sheet, providing profound character-building depth. However, its systems are highly divisive; while veterans will praise the flawless virtual tabletop integration and Larian's streamlining efforts, newcomers face an extremely steep learning curve with intimidating math, constant number switching, and substantial trial-and-error learning. Tutorials are minimal and non-intrusive, but players must contend with design quirks like the loot-highlighting key being so essential it might as well be taped down." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:Baldur_s_Gate_3_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:side_quests, ent:online_co_op, ent:LAN_co_op, ent:local_co_op, ent:solo_play, ent:choice_driven_morality ;
+    pred:positive ent:exceptional_side_quest_variety_and_magnitude, ent:captivating_distractions_and_world_size, ent:co_op_player_freedom, ent:freeing_burden-sharing_co-op, ent:compelling_solo_experience, ent:co_op_level_catch-up ;
+    pred:negative ent:overwhelming_choice_overload, ent:co_op_tied_to_host_saves, ent:forced_custom_character_on_late_join, ent:restrictive_co-op_character_selection, ent:reading_speed_mismatch_friction ;
+    pred:summary "Activities and progression in Baldur's Gate 3 are immensely rewarding, with an exceptional variety and sheer magnitude of side quests that easily make up for any campaign shortcomings and keep players captivated. The game supports robust solo and co-op play (online, LAN, and local split-screen), which offers freeing burden-sharing and level catch-ups for late joiners, though co-op is held back by minor friction like being tied to the host's save file, forcing custom characters for late-joining players, and reading-speed mismatches. The gargantuan choice density is a major highlight, though it can occasionally induce choice overload for players trying to focus." .
+
+# 7. Technical Performance Assessment
+ent:Baldur_s_Gate_3_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:generally_smooth_flow ;
+    pred:negative ent:leveling_screen_crashes, ent:jarring_dialogue_loading_screens ;
+    pred:summary "The game's technical performance is generally acceptable, maintaining a smooth gameplay flow throughout most of the adventure. However, it is marred by a few notable immersion-shattering issues, specifically crashing bugs when transitioning to character-specific leveling screens and the jarring necessity of loading into dialogue screens even when characters have nothing new to say." .
+
+# 8. Recommendation Assessment
+ent:Baldur_s_Gate_3_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:casual_gamers, ent:tabletop_rpg_fans, ent:crpg_enthusiasts, ent:players_seeking_high_reward_experiences ;
+    pred:notRecommendedFor ent:players_disliking_slow_turn-based_combat, ent:players_intimidated_by_extreme_complexity ;
+    pred:summary "Baldur's Gate 3 comes with an exceptionally strong recommendation for both hardcore RPG enthusiasts and casual gamers alike due to its high reward threshold and unmatched tabletop authenticity. Sticking with the game's intimidating learning curve yields a profound payoff, making it a must-play masterpiece, though it may not be suitable for players who are easily overwhelmed by choice complexity or those who dislike slow, deliberate turn-based combat." .

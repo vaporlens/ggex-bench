@@ -1,0 +1,239 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Romeo_is_a_Dead_Man .
+ent:article1 pred:reviewer ent:Joe_Chivers .
+ent:Romeo_is_a_Dead_Man a ent:HackAndSlashGame .
+ent:Romeo_is_a_Dead_Man a ent:CharacterActionGame .
+ent:Romeo_is_a_Dead_Man pred:releaseDate "11 February 2026" .
+ent:Romeo_is_a_Dead_Man pred:platform ent:PC .
+ent:Romeo_is_a_Dead_Man pred:platform ent:PS5 .
+ent:Romeo_is_a_Dead_Man pred:platform <https://game-kg.local/entity/Xbox_Series_X%2FS> .
+ent:Romeo_is_a_Dead_Man pred:developer ent:In-house .
+ent:Romeo_is_a_Dead_Man pred:publisher ent:Grasshopper_Manufacture .
+ent:Romeo_is_a_Dead_Man pred:createdBy ent:Suda51 .
+ent:Romeo_is_a_Dead_Man pred:hasProtagonist ent:Romeo_Stargazer .
+ent:Romeo_is_a_Dead_Man pred:hasCharacter ent:Juliet .
+ent:Romeo_is_a_Dead_Man pred:hasCharacter <https://game-kg.local/entity/Romeo's_granddad> .
+ent:Romeo_is_a_Dead_Man pred:hasFaction ent:FBI_Space-Time_Police .
+ent:Romeo_is_a_Dead_Man pred:hasLocation ent:The_Last_Night .
+ent:Romeo_is_a_Dead_Man pred:hasLocation <https://game-kg.local/entity/1980s_mall> .
+ent:Romeo_is_a_Dead_Man pred:hasLocation ent:asylum .
+ent:Romeo_is_a_Dead_Man pred:hasLocation ent:subspace .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:rotters .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:scorpion-looking_zombies .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:ballerinas_with_tutus_of_flesh .
+ent:Romeo_is_a_Dead_Man pred:hasEnemyType ent:bosses .
+ent:Romeo_is_a_Dead_Man pred:hasCreature ent:monsters .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:combat .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:weapon_upgrades .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:stats_upgrades .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:Blood_Harvest .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:Bloody_Summer .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:space-time_pharmacies .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:subspace_puzzles .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:Sentrey_Forge .
+ent:Romeo_is_a_Dead_Man pred:hasSystem ent:field-of-view .
+ent:Romeo_is_a_Dead_Man pred:hasResource ent:Sentrey .
+ent:Romeo_is_a_Dead_Man pred:hasResource ent:space_debris .
+ent:Romeo_is_a_Dead_Man pred:hasWeapon ent:Star_Destroyer .
+ent:Romeo_is_a_Dead_Man pred:hasWeapon ent:Diaspora_shotgun .
+ent:Romeo_is_a_Dead_Man pred:hasWeaponCategory ent:melee_weapons .
+ent:Romeo_is_a_Dead_Man pred:hasWeaponCategory ent:ranged_weapons .
+ent:Romeo_is_a_Dead_Man pred:hasWeaponCount "8" .
+ent:Romeo_is_a_Dead_Man pred:hasMeleeWeaponCount "4" .
+ent:Romeo_is_a_Dead_Man pred:hasRangedWeaponCount "4" .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:cooking_katsu_curry .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:upgrading_stats .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:speaking_to_FBI_Space-Time_Police_members .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:slashing_rotters .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:harvesting_blood .
+ent:Romeo_is_a_Dead_Man pred:hasActivity ent:clearing_subspace_barriers .
+ent:Romeo_is_a_Dead_Man pred:hasPresentationMode ent:top-down_16-bit_RPG .
+ent:Romeo_is_a_Dead_Man pred:hasPerspectiveShift ent:spaceship_downtime .
+ent:Romeo_is_a_Dead_Man pred:hasTheme ent:time_travel .
+ent:Romeo_is_a_Dead_Man pred:hasTheme ent:melancholy .
+ent:Romeo_is_a_Dead_Man pred:hasTheme ent:pop_culture_references .
+ent:Romeo_is_a_Dead_Man pred:hasReference ent:The_Clash .
+ent:Romeo_is_a_Dead_Man pred:hasReference ent:Oscar_Wilde .
+ent:Romeo_is_a_Dead_Man pred:hasReference ent:Morrissey .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:No_More_Heroes .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:Shadows_of_the_Damned .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:Dark_Souls .
+ent:Romeo_is_a_Dead_Man pred:comparedTo ent:Neon_Genesis_Evangelion .
+ent:Romeo_is_a_Dead_Man pred:comparedTo <https://game-kg.local/entity/John_Carpenter's_Prince_of_Darkness> .
+ent:Suda51 a ent:Person .
+ent:Suda51 pred:creatorOf ent:Romeo_is_a_Dead_Man .
+ent:Suda51 pred:creatorOf ent:No_More_Heroes .
+ent:Suda51 pred:creatorOf ent:Shadows_of_the_Damned .
+ent:Grasshopper_Manufacture a ent:Company .
+ent:Grasshopper_Manufacture pred:publisherOf ent:Romeo_is_a_Dead_Man .
+ent:In-house a ent:Developer .
+ent:In-house pred:developerOf ent:Romeo_is_a_Dead_Man .
+ent:Romeo_Stargazer a ent:Character .
+ent:Romeo_Stargazer pred:role ent:protagonist .
+ent:Romeo_Stargazer pred:occupation ent:young_cop .
+ent:Romeo_Stargazer pred:hasBelief ent:conspiracy_theories .
+ent:Romeo_Stargazer pred:memberOf ent:FBI_Space-Time_Police .
+ent:Romeo_Stargazer pred:loveInterest ent:Juliet .
+ent:Romeo_Stargazer pred:usesWeapon ent:Star_Destroyer .
+ent:Romeo_Stargazer pred:usesWeapon ent:Diaspora_shotgun .
+ent:Romeo_Stargazer pred:canUseAbility ent:Bloody_Summer .
+ent:Romeo_Stargazer pred:canHarvest ent:blood .
+ent:Romeo_Stargazer pred:killedBy ent:monster .
+ent:Romeo_Stargazer pred:resurrectedBy <https://game-kg.local/entity/Romeo's_granddad> .
+ent:Juliet a ent:Character .
+ent:Juliet pred:relationshipTo ent:Romeo_Stargazer .
+ent:Juliet pred:role ent:missing_girlfriend .
+ent:Juliet pred:appearsAs ent:monster .
+ent:Juliet pred:hasQuality ent:eldritch .
+<https://game-kg.local/entity/Romeo's_granddad> a ent:Character .
+<https://game-kg.local/entity/Romeo's_granddad> pred:characterArchetype ent:Doc_Brown-inflected_scientist .
+<https://game-kg.local/entity/Romeo's_granddad> pred:resurrects ent:Romeo_Stargazer .
+<https://game-kg.local/entity/Romeo's_granddad> pred:becomes ent:living_back_patch .
+<https://game-kg.local/entity/Romeo's_granddad> pred:givesPointersTo ent:Romeo_Stargazer .
+<https://game-kg.local/entity/Romeo's_granddad> pred:bantersWith ent:Romeo_Stargazer .
+ent:FBI_Space-Time_Police a ent:Faction .
+ent:FBI_Space-Time_Police pred:hasMember ent:Romeo_Stargazer .
+ent:FBI_Space-Time_Police pred:usesVehicle ent:spaceship .
+ent:FBI_Space-Time_Police pred:mission ent:searching_for_monsters_that_threaten_the_universe .
+ent:The_Last_Night a ent:Spaceship .
+ent:The_Last_Night pred:usedBy ent:FBI_Space-Time_Police .
+ent:The_Last_Night pred:hasSystem ent:Sentrey_Forge .
+ent:The_Last_Night pred:hasActivity ent:cooking_katsu_curry .
+ent:The_Last_Night pred:hasActivity ent:upgrading_stats .
+ent:The_Last_Night pred:hasActivity ent:speaking_to_FBI_Space-Time_Police_members .
+ent:The_Last_Night pred:renderedAs ent:top-down_16-bit_RPG .
+ent:combat a ent:System .
+ent:combat pred:genreStyle ent:hack_and_slash .
+ent:combat pred:genreStyle ent:character_action .
+ent:combat pred:hasQuality ent:snappy .
+ent:combat pred:hasQuality ent:entertaining .
+ent:combat pred:comparedTo ent:No_More_Heroes .
+ent:combat pred:comparedTo ent:Shadows_of_the_Damned .
+ent:Blood_Harvest a ent:System .
+ent:Blood_Harvest pred:harvests ent:blood .
+ent:Blood_Harvest pred:enables ent:Bloody_Summer .
+ent:Bloody_Summer a ent:Ability .
+ent:Bloody_Summer pred:doesDamage ent:tremendous_damage .
+ent:Bloody_Summer pred:heals ent:Romeo_Stargazer .
+ent:space-time_pharmacies a ent:HealingSystem .
+ent:space-time_pharmacies pred:heals ent:Romeo_Stargazer .
+ent:space-time_pharmacies pred:respawns ent:enemies .
+ent:space-time_pharmacies pred:allowsReturnTo ent:The_Last_Night .
+ent:space-time_pharmacies pred:comparedTo ent:Dark_Souls_bonfires .
+ent:Sentrey a ent:Resource .
+ent:Sentrey pred:usedFor ent:weapon_upgrades .
+ent:Sentrey pred:foundIn ent:levels .
+ent:Sentrey_Forge a ent:System .
+ent:Sentrey_Forge pred:locatedIn ent:The_Last_Night .
+ent:Sentrey_Forge pred:usesResource ent:space_debris .
+ent:Sentrey_Forge pred:creates ent:Sentrey .
+ent:subspace_puzzles a ent:PuzzleSystem .
+ent:subspace_puzzles pred:involves ent:orb-based_challenges .
+ent:subspace_puzzles pred:involves ent:smoothing_out_jagged_spheres .
+ent:subspace a ent:Location .
+ent:subspace pred:accessedBy ent:speaking_with_a_suited_man_in_a_J_Edgar_brand_TV .
+ent:Star_Destroyer a ent:Weapon .
+ent:Star_Destroyer pred:weaponType ent:heavy_sword .
+ent:Star_Destroyer pred:comparedTo ent:Soul_Edge .
+ent:Diaspora_shotgun a ent:Weapon .
+ent:Diaspora_shotgun pred:weaponType ent:shotgun .
+ent:Diaspora_shotgun pred:hasQuality ent:weighty .
+ent:rotters a ent:EnemyType .
+ent:rotters pred:sameAs ent:zombies .
+ent:scorpion-looking_zombies a ent:EnemyType .
+ent:scorpion-looking_zombies pred:shoots ent:projectiles .
+ent:ballerinas_with_tutus_of_flesh a ent:EnemyType .
+ent:special_enemies pred:hasFeature ent:weak_spots .
+ent:weak_spots pred:enable ent:quick_takedowns .
+<https://game-kg.local/entity/1980s_mall> a ent:Level .
+<https://game-kg.local/entity/1980s_mall> pred:hasBoss ent:Mall_boss .
+ent:Mall_boss a ent:Boss .
+ent:asylum a ent:Level .
+ent:asylum pred:usesVisualShorthand ent:cockroaches .
+ent:cockroaches pred:represents ent:horror .
+ent:cockroaches pred:represents ent:otherworldliness .
+
+# Facet Assessments Link
+ent:Romeo_is_a_Dead_Man pred:hasAssessment ent:Romeo_is_a_Dead_Man_OverallAssessment,
+    ent:Romeo_is_a_Dead_Man_WorldPresentationAssessment,
+    ent:Romeo_is_a_Dead_Man_NarrativeCharacterAssessment,
+    ent:Romeo_is_a_Dead_Man_CombatAssessment,
+    ent:Romeo_is_a_Dead_Man_SystemsOnboardingAssessment,
+    ent:Romeo_is_a_Dead_Man_ActivitiesProgressionAssessment,
+    ent:Romeo_is_a_Dead_Man_PerformanceAssessment,
+    ent:Romeo_is_a_Dead_Man_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:Romeo_is_a_Dead_Man_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:bloodiest_sharpest_spectacle, ent:oddly_emotional_game, ent:best_game_in_years, ent:constant_creativity, ent:auteur_game_design_at_its_best, ent:most_personal_works, ent:fantastic_violent_adventure, ent:game_of_the_year_contender, ent:spellbinding_trip_across_time_and_space ;
+    pred:negative ent:somewhat_flat_start ;
+    pred:mixedQuality ent:not_for_everyone ;
+    pred:comparedTo ent:No_More_Heroes ;
+    pred:summary "Romeo is a Dead Man is one of Suda51's most personal, creative, and bloodiest works in years, serving as a fantastic and oddly emotional adventure that stands as a potential Game of the Year. While it suffers from a somewhat flat start and is not for everyone, it ultimately provides a spellbinding, auteur-driven spectacle." .
+
+# 2. World and Presentation Assessment
+ent:Romeo_is_a_Dead_Man_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:successful_perspective_shift, ent:charming_media_references, ent:personality_enhancing_references, ent:consistent_bop_music, ent:goofy_creepy_music_tone ;
+    pred:observation ent:space-time_police_premise, ent:time_travel_settings, ent:limited_time_range, ent:16-bit_rpg_presentation, ent:the_clash_and_oscar_wilde_references, ent:morrissey_lyrics_references, ent:cockroach_visual_shorthand ;
+    pred:comparedTo <https://game-kg.local/entity/John_Carpenter's_Prince_of_Darkness> ;
+    pred:summary "The world and presentation are outstandingly creative and charming. The game successfully executes a perspective shift to a top-down 16-bit RPG during spaceship downtime without it feeling like a gimmick. It features an excellent soundtrack that is both a consistent bop and suitably creepy, alongside well-judged, personality-enhancing pop culture references (such as The Clash, Oscar Wilde, and Morrissey). The level aesthetics utilize effective visual shorthand, such as cockroaches representing otherworldliness in the asylum level, evoking Prince of Darkness." .
+
+# 3. Narrative and Characters Assessment
+ent:Romeo_is_a_Dead_Man_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:appealing_character_design ;
+    pred:observation ent:melancholic_climactic_hours, ent:romeo_introduction, ent:romeo_resurrection, ent:juliet_missing_girlfriend, ent:juliet_eldritch_transformation, ent:unhinged_crew_personalities, ent:grandfather_jacket_patch_banter ;
+    pred:comparedTo ent:Neon_Genesis_Evangelion ;
+    pred:summary "The narrative is an oddly emotional and personal journey featuring high-concept, bizarre character setups. The protagonist Romeo Stargazer is a conspiracy-theory-obsessed young cop who is resurrected by his Doc Brown-like grandfather, who then acts as a living back patch offering humorous banter. The plot involves the search for Romeo's missing girlfriend Juliet, who has transformed into an eldritch entity. The crew has delightfully unhinged personalities, and the game's climactic hours achieve a resonant tone of melancholy reminiscent of Neon Genesis Evangelion." .
+
+# 4. Combat Assessment
+ent:Romeo_is_a_Dead_Man_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:hack_and_slash_core_loop, ent:eight_weapon_loadout, ent:distinct_special_enemies, ent:weak_spots_quick_takedowns, ent:blood_harvesting_loop ;
+    pred:positive ent:entertaining_combat, ent:star_destroyer_heavy_sword, ent:weighty_diaspora_shotgun, ent:foes_splattering_diversity, ent:satisfying_late_game_power_fantasy, ent:bloody_summer_special_move, ent:snappy_delight_combat, ent:non-stop_action_pacing ;
+    pred:negative ent:weak_early_game_weapons, ent:spitball_feeling_early_weapons, ent:claustrophobic_field_of_view, ent:unforeseen_sideswipe_deaths, ent:unstunning_enemy_variety ;
+    pred:comparedTo ent:No_More_Heroes, ent:Shadows_of_the_Damned, ent:Soul_Edge ;
+    pred:summary "Combat is a snappy delight and an entertaining hack-and-slash experience, offering an incredible late-game power fantasy through the silly powerful weapons, blood-harvesting loop, and the healing/damage-dealing special move Bloody Summer. The Star Destroyer (comparable to Soul Edge) and weighty Diaspora shotgun are highlights. However, combat is held back in the early game by extremely weak weapons that feel like blowing spitballs, unstunning enemy variety, and a tight, claustrophobic field-of-view that leads to frustrating, unforeseen sideswipe deaths." .
+
+# 5. Systems and Onboarding Assessment
+ent:Romeo_is_a_Dead_Man_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:sentrey_resource_upgrading, ent:space-time_pharmacies_healing, ent:orb_based_challenges ;
+    pred:positive ent:space-time_pharmacies_healing, ent:subspace_pacing_break_after_understanding ;
+    pred:negative ent:unclear_subspace_puzzle_objectives, ent:impenetrable_sentrey_forge_system, ent:poor_subspace_onboarding_implementation ;
+    pred:comparedTo ent:Dark_Souls, ent:No_More_Heroes ;
+    pred:summary "The game's various systems are a mixed bag, largely due to poor onboarding. While the space-time pharmacies provide a solid, familiar healing system (functioning like Dark Souls' bonfires with enemy respawns and allowing returns to the hub), other systems lack clarity. The Sentrey Forge system for weapon upgrades remains completely impenetrable, and the orb-smoothing subspace puzzles suffer from unclear objectives at first. Although these puzzles eventually offer a nice break in the action once understood, their initial implementation represents a missed opportunity in comparison to the smoother onboarding of No More Heroes." .
+
+# 6. Activities, Progression, and Quest Design Assessment
+ent:Romeo_is_a_Dead_Man_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:spaceship_downtime_activities, ent:boss_fight_level_ends, ent:inverting_difficulty_curve, ent:subspace_barriers_progression ;
+    pred:positive ent:excellent_post_opening_pacing ;
+    pred:negative ent:slog_early_levels, ent:mall_level_low_point, ent:overly_tough_mall_boss ;
+    pred:summary "Progression and activities are characterized by a stark contrast between a rough start and a highly engaging post-opening. Spaceship downtime on The Last Night is a major highlight, offering fun activities like cooking katsu curry, upgrading stats via an arcade machine maze, and speaking to the unhinged crew. However, the first few levels are a real slog, with the 1980s mall level being a particularly low point due to an overly tough boss that may cause some players to quit. Once past this slow start, the pacing improves dramatically as the difficulty curve inverts, and the gameplay gets up to speed." .
+
+# 7. Technical Performance Assessment
+ent:Romeo_is_a_Dead_Man_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:platform ent:PC, ent:PS5, <https://game-kg.local/entity/Xbox_Series_X%2FS> ;
+    pred:summary "The review does not mention any technical performance issues or bugs, indicating a smooth and stable experience on PC, PlayStation 5, and Xbox Series X/S." .
+
+# 8. Recommendation Assessment
+ent:Romeo_is_a_Dead_Man_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:Suda51_fans, ent:action_adventure_fans, ent:players_seeking_auteur_design ;
+    pred:notRecommendedFor ent:general_audience, ent:players_who_give_up_easily ;
+    pred:summary "Highly recommended for Suda51 fans, character action game enthusiasts, and players who appreciate unique, auteur-driven game design. While the game's steep early difficulty curve and slow pacing mean it is certainly not for everyone, those who persevere past the initial slog will find an absolutely spellbinding, oddly emotional, and creative adventure across time and space." .

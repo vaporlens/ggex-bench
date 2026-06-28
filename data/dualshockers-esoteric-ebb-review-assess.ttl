@@ -1,0 +1,368 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Esoteric_Ebb .
+ent:article1 pred:reviewer ent:Shane_Limbaugh .
+ent:article1 pred:publicationDate "2026-03-02" .
+ent:article1 pred:publicationTime "9:00 AM EST" .
+ent:article1 pred:title "Esoteric Ebb Review: A Weirdly Wonderful Journey" .
+ent:article1 pred:hasSection ent:A_Weirdly_Beautiful_Game .
+ent:article1 pred:hasImageCaption ent:Esoteric_Ebb_Review_Level_2_Cleric .
+
+ent:Esoteric_Ebb a ent:CRPG .
+ent:Esoteric_Ebb pred:releaseStatus ent:new .
+ent:Esoteric_Ebb pred:developer ent:Christopher_Bodegard .
+ent:Esoteric_Ebb pred:publisher ent:Raw_Fury .
+ent:Esoteric_Ebb pred:basedOn ent:Dungeons_and_Dragons .
+ent:Esoteric_Ebb pred:inspiredBy ent:TTRPG .
+ent:Esoteric_Ebb pred:hasProtagonist ent:Cleric .
+ent:Esoteric_Ebb pred:hasPlayableCharacter ent:Cleric .
+ent:Esoteric_Ebb pred:playerControls ent:Cleric .
+ent:Esoteric_Ebb pred:allowsControlOver ent:where_player_goes .
+ent:Esoteric_Ebb pred:allowsControlOver ent:what_player_does .
+ent:Esoteric_Ebb pred:hasCompanion ent:Snell .
+ent:Esoteric_Ebb pred:hasCharacter ent:Visken .
+ent:Esoteric_Ebb pred:hasCharacter ent:Lady_Sageleaf .
+ent:Esoteric_Ebb pred:hasLocation ent:Tolstad .
+ent:Esoteric_Ebb pred:hasLocation ent:Tea_Shop .
+ent:Esoteric_Ebb pred:hasLocation ent:dungeon_below_the_city .
+ent:Esoteric_Ebb pred:hasLocation ent:seedy_underbelly_of_the_town .
+ent:Esoteric_Ebb pred:hasObject ent:Pillar_of_Jor .
+ent:Esoteric_Ebb pred:hasCreature ent:giant_seagull .
+ent:Esoteric_Ebb pred:hasFaction ent:political_factions .
+ent:Esoteric_Ebb pred:hasEvent ent:election .
+ent:Esoteric_Ebb pred:hasQuest ent:main_story_quest .
+ent:Esoteric_Ebb pred:hasQuest ent:Tea_Shop_mystery .
+ent:Esoteric_Ebb pred:hasQuest ent:political_mystery .
+ent:Esoteric_Ebb pred:hasSystem ent:text-based_interactions .
+ent:Esoteric_Ebb pred:hasSystem ent:long_conversations .
+ent:Esoteric_Ebb pred:hasSystem ent:ability_voices .
+ent:Esoteric_Ebb pred:hasNarrativeDevice ent:voices_in_your_head .
+ent:Esoteric_Ebb pred:hasSystem ent:skill_checks .
+ent:Esoteric_Ebb pred:hasSystem ent:difficulty_class .
+ent:Esoteric_Ebb pred:hasSystem ent:ability_point_distribution .
+ent:Esoteric_Ebb pred:hasSystem ent:leveling .
+ent:Esoteric_Ebb pred:hasSystem ent:time_system .
+ent:Esoteric_Ebb pred:hasSystem ent:choice_consequences .
+ent:Esoteric_Ebb pred:hasSystem ent:stat-improving_equipment .
+ent:Esoteric_Ebb pred:hasSystem ent:combat .
+ent:Esoteric_Ebb pred:hasSystem ent:initiative_rolls .
+ent:Esoteric_Ebb pred:hasSystem ent:dice_rolls .
+ent:Esoteric_Ebb pred:hasSystem ent:difficulty_class_reduction .
+ent:Esoteric_Ebb pred:hasSystem ent:spellcasting .
+ent:Esoteric_Ebb pred:hasSystem ent:political_ideology_system .
+ent:Esoteric_Ebb pred:hasChoice ent:apolitical_choice .
+ent:Esoteric_Ebb pred:hasChoice ent:ignore_politics .
+ent:Esoteric_Ebb pred:hasChoice ent:helping_characters .
+ent:Esoteric_Ebb pred:hasChoice ent:talking_order .
+ent:Esoteric_Ebb pred:hasChoice ent:question_order .
+ent:Esoteric_Ebb pred:hasMechanic ent:dialogue_choices .
+ent:Esoteric_Ebb pred:hasMechanic ent:travel_choices .
+ent:Esoteric_Ebb pred:hasMechanic ent:conversation_choices .
+ent:Esoteric_Ebb pred:hasMechanic ent:successful_rolls .
+ent:Esoteric_Ebb pred:hasMechanic ent:failed_rolls .
+ent:Esoteric_Ebb pred:hasMechanic ent:item_equipment .
+ent:Esoteric_Ebb pred:hasMechanic ent:stat_bonuses .
+ent:Esoteric_Ebb pred:hasMechanic ent:special_item_effects .
+ent:Esoteric_Ebb pred:hasMechanic ent:door_punching .
+ent:Esoteric_Ebb pred:hasMechanic ent:asking_questions .
+ent:Esoteric_Ebb pred:hasMechanic ent:surprise_rounds .
+ent:Esoteric_Ebb pred:hasSpell ent:Cure_Wounds .
+ent:Esoteric_Ebb pred:hasItem ent:helmet .
+ent:Esoteric_Ebb pred:hasItem ent:basic_items .
+ent:Esoteric_Ebb pred:hasAbility ent:Strength .
+ent:Esoteric_Ebb pred:hasAbility ent:Dexterity .
+ent:Esoteric_Ebb pred:hasAbility ent:Constitution .
+ent:Esoteric_Ebb pred:hasAbility ent:Intelligence .
+ent:Esoteric_Ebb pred:hasAbility ent:Wisdom .
+ent:Esoteric_Ebb pred:hasAbility ent:Charisma .
+ent:Esoteric_Ebb pred:hasArtStyle <https://game-kg.local/entity/2D_conversation_sprites> .
+ent:Esoteric_Ebb pred:hasArtStyle <https://game-kg.local/entity/3D_models> .
+ent:Esoteric_Ebb pred:hasArtStyle ent:old_school_computer_game_style .
+ent:Esoteric_Ebb pred:hasArtStyle ent:blocky_visuals .
+ent:Esoteric_Ebb pred:hasEnvironmentFeature ent:tinges_of_color .
+ent:Esoteric_Ebb pred:hasEnvironmentFeature ent:eye-catching_objects .
+ent:Esoteric_Ebb pred:hasEnvironmentFeature ent:creepy_underground_places .
+ent:Esoteric_Ebb pred:hasSettingTone ent:political_nightmarescape .
+ent:Esoteric_Ebb pred:hasSettingTone ent:not_high_fantasy .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:deep_lore .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:branching_story .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:humorous_politics .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:political_criticism .
+ent:Esoteric_Ebb pred:hasTimeLimitDays "5" .
+ent:Esoteric_Ebb pred:estimatedDurationUnderHours "10" .
+ent:Esoteric_Ebb pred:replayRouteCountLowerBound "10" .
+ent:Esoteric_Ebb pred:comparedTo <https://game-kg.local/entity/Baldur's_Gate_3> .
+ent:Esoteric_Ebb pred:comparedTo ent:Dungeons_and_Dragons .
+ent:Esoteric_Ebb pred:comparedTo ent:TTRPG .
+
+ent:Christopher_Bodegard a ent:Developer .
+ent:Christopher_Bodegard pred:alsoWrittenAs "Christopher Bodegård" .
+ent:Christopher_Bodegard pred:developerOf ent:Esoteric_Ebb .
+
+ent:Raw_Fury a ent:Publisher .
+ent:Raw_Fury pred:publisherOf ent:Esoteric_Ebb .
+ent:Raw_Fury pred:publisherOf ent:Routine .
+ent:Raw_Fury pred:publisherOf ent:Blue_Prince .
+
+ent:Routine a ent:Game .
+ent:Blue_Prince a ent:Game .
+
+<https://game-kg.local/entity/Baldur's_Gate_3> a ent:CRPG .
+ent:Dungeons_and_Dragons a ent:TabletopRolePlayingGame .
+ent:regular_DnD a ent:TabletopRolePlayingGame .
+ent:TTRPG a ent:TabletopRolePlayingGame .
+ent:DM a ent:TabletopRolePlayingGameRole .
+
+ent:Cleric a ent:CharacterClass .
+ent:Cleric pred:startsAtLevel "1" .
+ent:Cleric pred:startsWithout ent:gear .
+ent:Cleric pred:startsWithout ent:spells .
+ent:Cleric pred:startsWith ent:basic_items .
+ent:Cleric pred:startsWith ent:helmet .
+ent:Cleric pred:startsWith ent:Cure_Wounds .
+ent:Cleric pred:canChangeSubtypeBy ent:ability_point_distribution .
+ent:Cleric pred:canBeBuiltFor ent:strength .
+ent:Cleric pred:canBeBuiltFor ent:intelligence .
+ent:Cleric pred:canPunchDown ent:doors .
+ent:Cleric pred:hasGoal ent:discover_what_happened_to_the_Cleric .
+ent:Cleric pred:hasGoal ent:solve_Tea_Shop_explosion .
+ent:Cleric pred:hasBosses <https://game-kg.local/entity/Cleric's_bosses> .
+
+<https://game-kg.local/entity/Cleric's_bosses> a ent:AuthorityGroup .
+<https://game-kg.local/entity/Cleric's_bosses> pred:wantSolved ent:Tea_Shop_mystery .
+<https://game-kg.local/entity/Cleric's_bosses> pred:wantSweptUnderRug ent:Tea_Shop_mystery .
+<https://game-kg.local/entity/Cleric's_bosses> pred:motivation ent:keep_things_running_smoothly .
+
+ent:Cure_Wounds a ent:Spell .
+
+ent:Snell a ent:Character .
+ent:Snell pred:species ent:goblin .
+ent:Snell pred:role ent:companion .
+ent:Snell pred:characterTrait ent:competent .
+ent:Snell pred:characterTrait ent:confident .
+
+ent:Visken a ent:Character .
+ent:Visken pred:characterTrait ent:off-putting .
+
+ent:Lady_Sageleaf a ent:Character .
+ent:Lady_Sageleaf pred:resembles ent:goblin .
+ent:Lady_Sageleaf pred:characterTrait ent:weird .
+
+ent:Tolstad a ent:Town .
+ent:Tolstad pred:hasLocation ent:Tea_Shop .
+ent:Tolstad pred:hasLocation ent:dungeon_below_the_city .
+ent:Tolstad pred:hasArea ent:seedy_underbelly_of_the_town .
+ent:Tolstad pred:hasEvent ent:election .
+
+ent:Tea_Shop a ent:Location .
+ent:Tea_Shop pred:locatedIn ent:Tolstad .
+ent:Tea_Shop pred:event ent:explosion .
+
+ent:Tea_Shop_mystery a ent:Mystery .
+ent:Tea_Shop_mystery pred:about ent:Tea_Shop_explosion .
+ent:Tea_Shop_mystery pred:involves ent:political_factions .
+
+ent:election a ent:Event .
+ent:election pred:locatedIn ent:Tolstad .
+ent:election pred:timeLimitDays "5" .
+ent:election pred:influences ent:story .
+ent:election pred:notMainQuest ent:true .
+
+ent:political_factions a ent:FactionGroup .
+ent:political_factions pred:hateEachOtherFor ent:inane_reasons .
+ent:political_factions pred:involvedIn ent:Tea_Shop_mystery .
+ent:political_factions pred:represent ent:political_ideology .
+
+ent:ability_voices a ent:System .
+ent:ability_voices pred:representedBy ent:Strength .
+ent:ability_voices pred:representedBy ent:Dexterity .
+ent:ability_voices pred:representedBy ent:Constitution .
+ent:ability_voices pred:representedBy ent:Intelligence .
+ent:ability_voices pred:representedBy ent:Wisdom .
+ent:ability_voices pred:representedBy ent:Charisma .
+ent:ability_voices pred:provide ent:extra_information .
+ent:ability_voices pred:commentOn ent:player_actions .
+ent:ability_voices pred:commentOn ent:conversation_partners .
+ent:ability_voices pred:require ent:skill_checks .
+ent:ability_voices pred:narratorReliability ent:untrustworthy .
+
+ent:voices_in_your_head a ent:NarrativeDevice .
+ent:voices_in_your_head pred:sameAs ent:ability_voices .
+
+ent:Strength a ent:StatAbility .
+ent:Dexterity a ent:StatAbility .
+ent:Constitution a ent:StatAbility .
+ent:Intelligence a ent:StatAbility .
+ent:Wisdom a ent:StatAbility .
+ent:Charisma a ent:StatAbility .
+
+ent:StatAbility pred:represents ent:political_ideology .
+ent:political_ideology pred:filteredThrough ent:world_of_Esoteric_Ebb .
+ent:political_ideology pred:madeEasierToSwallowBy ent:world_of_Esoteric_Ebb .
+
+ent:tomato_cheat_sheet a ent:Reference .
+ent:tomato_cheat_sheet pred:knownBy ent:people_of_Esoteric_Ebb_world .
+
+ent:people_of_Esoteric_Ebb_world a ent:WorldInhabitants .
+ent:people_of_Esoteric_Ebb_world pred:know ent:tomato_cheat_sheet .
+
+ent:time_system a ent:System .
+ent:time_system pred:advancesDuring ent:all_player_actions .
+ent:time_system pred:advancesDuring ent:standing_around .
+ent:time_system pred:creates ent:tension .
+
+ent:first_day a ent:TimePeriod .
+ent:first_day pred:followedBy ent:Tea_Shop_mystery_escalation .
+
+ent:combat a ent:System .
+ent:combat pred:uses ent:initiative_rolls .
+ent:combat pred:uses ent:dice_rolls .
+ent:combat pred:uses ent:difficulty_class .
+ent:combat pred:uses ent:skill_checks .
+ent:combat pred:uses ent:spellcasting .
+ent:combat pred:hasTurnAction ent:asking_questions .
+ent:combat pred:hasTurnAction ent:casting_spells .
+ent:combat pred:lacks ent:positioning .
+ent:combat pred:lacks ent:setups .
+ent:combat pred:lacks ent:battlefield_manipulation .
+ent:combat pred:lacks ent:tactile_control .
+ent:combat pred:takesControlFrom ent:players .
+ent:combat pred:hasGoal ent:survival .
+ent:combat pred:comparedTo ent:TTRPG_combat .
+ent:combat pred:comparedTo ent:conversation_with_DM .
+ent:combat pred:affectedBy ent:dice_gods .
+
+ent:dice_gods a ent:RandomnessMetaphor .
+
+ent:hidden_enemy a ent:Enemy .
+ent:hidden_enemy pred:canAmbush ent:Cleric .
+ent:hidden_enemy pred:canGet ent:surprise_round .
+ent:hidden_enemy pred:canGrab ent:Cleric .
+ent:hidden_enemy pred:deals ent:significant_damage .
+
+ent:surprise_round a ent:CombatEvent .
+
+ent:difficulty_class_reduction a ent:Mechanic .
+ent:difficulty_class_reduction pred:performedBy ent:asking_questions .
+ent:difficulty_class_reduction pred:canOccurOn ent:next_round .
+
+ent:failed_rolls pred:canLeadTo ent:difficulty_class_reduction .
+
+ent:stat-improving_equipment a ent:System .
+ent:stat-improving_equipment pred:grants ent:bonus_points .
+ent:stat-improving_equipment pred:grants ent:special_effects .
+ent:stat-improving_equipment pred:canImprove ent:build .
+ent:stat-improving_equipment pred:canWeaken ent:build .
+
+<https://game-kg.local/entity/2D_conversation_sprites> a ent:ArtAsset .
+<https://game-kg.local/entity/2D_conversation_sprites> pred:usedFor ent:conversations .
+<https://game-kg.local/entity/2D_conversation_sprites> pred:provideMoreDetailThan <https://game-kg.local/entity/3D_models> .
+
+<https://game-kg.local/entity/3D_models> a ent:ArtAsset .
+<https://game-kg.local/entity/3D_models> pred:presentDuring ent:conversations .
+
+ent:actual_models pred:sameAs <https://game-kg.local/entity/3D_models> .
+
+ent:Pillar_of_Jor a ent:Object .
+ent:Pillar_of_Jor pred:state ent:broken .
+
+ent:giant_seagull a ent:Creature .
+
+ent:tinges_of_color a ent:EnvironmentFeature .
+ent:eye-catching_objects a ent:EnvironmentFeature .
+ent:creepy_underground_places a ent:EnvironmentFeature .
+
+ent:conversation_with_DM a ent:Comparison .
+ent:conversation_with_DM pred:involves ent:DM .
+
+ent:A_Weirdly_Beautiful_Game a ent:ArticleSection .
+ent:A_Weirdly_Beautiful_Game pred:about ent:art_style .
+
+ent:Esoteric_Ebb_Review_Level_2_Cleric a ent:ImageCaption .
+ent:Esoteric_Ebb_Review_Level_2_Cleric pred:depicts ent:level_2_Cleric .
+
+ent:level_2_Cleric a ent:ImageSubject .
+ent:level_2_Cleric pred:characterClass ent:Cleric .
+ent:level_2_Cleric pred:level "2" .
+
+ent:loot_goblin a ent:PlayerBehavior .
+ent:path_of_least_resistance a ent:CompletionPath .
+
+ent:apolitical_choice a ent:Choice .
+ent:apolitical_choice pred:honoredBy ent:Esoteric_Ebb .
+
+ent:ending a ent:StoryOutcome .
+ent:world_of_Esoteric_Ebb a ent:GameWorld .
+
+ent:Esoteric_Ebb pred:hasAssessment ent:Esoteric_Ebb_OverallAssessment,
+        ent:Esoteric_Ebb_WorldPresentationAssessment,
+        ent:Esoteric_Ebb_NarrativeCharacterAssessment,
+        ent:Esoteric_Ebb_CombatAssessment,
+        ent:Esoteric_Ebb_SystemsOnboardingAssessment,
+        ent:Esoteric_Ebb_ActivitiesProgressionAssessment,
+        ent:Esoteric_Ebb_PerformanceAssessment,
+        ent:Esoteric_Ebb_RecommendationAssessment.
+
+ent:Esoteric_Ebb_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:weirdly_wonderful_journey, ent:very_solid_experience, ent:incredibly_interesting_design, ent:shakes_up_the_scene, ent:fresh_ideas, ent:immense_player_freedom ;
+    pred:negative ent:imperfect_polish, ent:not_free_of_problems ;
+    pred:mixedQuality ent:odd_but_solid ;
+    pred:comparedTo <https://game-kg.local/entity/Baldur's_Gate_3>, ent:Dungeons_and_Dragons, ent:TTRPG ;
+    pred:summary "Esoteric Ebb is perceived as a weirdly wonderful and very solid CRPG experience that shakes up the scene with fresh ideas. Despite not being perfect or entirely free of problems, it offers an incredibly interesting journey filled with deep lore and immense player freedom reminiscent of Baldur's Gate 3." .
+
+ent:Esoteric_Ebb_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:visual_style_fits_well, ent:stunning_environments, ent:colorful_not_simply_bright, ent:sharp_and_defined_visuals, ent:detailed_2D_conversation_sprites, ent:expressive_character_portraits, ent:eye-catching_landmarks, ent:compelling_exploration_appeal ;
+    pred:negative ent:little_rough_art ;
+    pred:feature ent:blocky_retro_visuals, ent:3D_models, ent:2D_conversation_sprites ;
+    pred:summary "The visual presentation of Esoteric Ebb fits the game incredibly well. Although a little rough, it is sharp, defined, and colorful in a unique way. The environments are stunning and filled with eye-catching landmarks, while the detailed 2D conversation sprites beautifully portray both character appearance and personality." .
+
+ent:Esoteric_Ebb_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:pretty_good_story, ent:deep_lore, ent:abundant_narrative_options, ent:believable_characters, ent:superb_writing_quality, ent:humorous_political_writing, ent:sharp_political_satire, ent:genuine_political_criticism, ent:honored_apolitical_playstyle ;
+    pred:observation ent:political_nightmarescape_setting, ent:low_fantasy_tone, ent:faction_agendas_and_petty_conflicts, ent:election-driven_plot, ent:untrustworthy_inner_voices, ent:seedy_underbelly_secrets, ent:blown_up_tea_shop_mystery ;
+    pred:summary "The narrative is highly praised for its superb writing, deep lore, and believability of characters who possess their own distinct wants and needs. The game takes a humorous and satirical approach to its political nightmarescape setting, delivering genuine political criticism while also honoring the player's choice to remain apolitical." .
+
+ent:Esoteric_Ebb_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:initiative_rolls, ent:dice_rolls, ent:spellcasting_actions, ent:difficulty_class_reduction_via_questions, ent:surprise_rounds ;
+    pred:positive ent:tense_and_fun_combat_moments, ent:perfect_TTRPG_facsimile, ent:authentic_player-DM_dynamic ;
+    pred:negative ent:cheesy_checks, ent:lack_of_tactile_control, ent:no_positioning_or_setups, ent:unforgiving_punishment, ent:frustrating_dice_dependence ;
+    pred:comparedTo ent:TTRPG_combat ;
+    pred:summary "Combat in Esoteric Ebb is a highly unique and mixed experience that acts as a perfect facsimile of actual TTRPG combat, capturing the authentic push and pull between player and DM. However, it can be incredibly frustrating and punishing due to cheesy skill checks, lack of tactile control or tactical positioning, and heavy dependence on the dice gods." .
+
+ent:Esoteric_Ebb_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:text_based_interactions, ent:long_conversations_with_voices, ent:ability_voices, ent:skill_checks, ent:locked_cleric_class, ent:plentiful_ability_point_choices, ent:stat-improving_equipment_system ;
+    pred:positive ent:forgiving_progression_paths, ent:flexible_build_customization_via_gear, ent:extra_information_delivery ;
+    pred:summary "The game features a rich set of text-based interaction systems where the six abilities act as inner voices providing extra information. While the player is locked into the Cleric class, the progression is highly forgiving, offering plentiful build customization through both ability point distribution and a highly flexible stat-improving equipment system." .
+
+ent:Esoteric_Ebb_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:five_day_time_limit, ent:optional_main_quest, ent:dungeon_exploration, ent:goblin_companion_Snell ;
+    pred:positive ent:immense_exploration_freedom, ent:tension-inducing_time_system, ent:exceptional_player_agency, ent:high_replayability, ent:massive_route_variety, ent:compelling_subsequent_runs, ent:rewarding_non-linear_progression ;
+    pred:comparedTo <https://game-kg.local/entity/Baldur's_Gate_3> ;
+    pred:summary "Activities and quest progression are defined by an immense amount of player freedom and exceptional agency, allowing players to ignore the main quest or explore dungeons with companion Snell. A five-day time limit adds productive narrative tension, and the massive route variety offers outstanding replayability with over ten different ways to experience the journey." .
+
+ent:Esoteric_Ebb_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:mixed ;
+    pred:negative ent:general_unpolished_problems ;
+    pred:summary "No specific performance issues, bugs, or platform-related bugs are detailed in the review, though the game is noted generally as not being perfect or entirely free of problems, suggesting a slight lack of overall polish." .
+
+ent:Esoteric_Ebb_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:mixed ;
+    pred:recommendedFor ent:CRPG_enthusiasts, ent:TTRPG_fans, ent:players_seeking_narrative_freedom, ent:fans_of_political_satire ;
+    pred:notRecommendedFor ent:players_seeking_tactile_combat, ent:players_averse_to_text-heavy_games, ent:players_who_dislike_dice-roll_dependence ;
+    pred:comparedTo <https://game-kg.local/entity/Baldur's_Gate_3>, ent:Dungeons_and_Dragons ;
+    pred:summary "Esoteric Ebb is highly recommended for CRPG and TTRPG enthusiasts who crave deep lore, massive narrative freedom, and clever political satire. However, it is not recommended for players looking for tactile, controllable combat or those who are easily frustrated by chaotic, highly punishing, and dice-roll-dependent encounters." .

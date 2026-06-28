@@ -1,0 +1,272 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:REPLACED .
+ent:article1 pred:reviewer ent:Rachel_Samples .
+ent:article1 pred:reviewerRole ent:Editor_in_Chief .
+ent:article1 pred:publicationDate "2026-04-14" .
+ent:article1 pred:publicationTime "09:00" .
+ent:article1 pred:title "REPLACED review - A beautiful dystopia that doesn't always play nice" .
+ent:REPLACED a ent:Game .
+ent:REPLACED a ent:CyberpunkGame .
+ent:REPLACED a ent:ActionAdventureGame .
+ent:REPLACED a ent:Platformer .
+ent:REPLACED pred:developer ent:Sad_Cat_Studios .
+ent:REPLACED pred:hasProtagonist ent:REACH .
+ent:REPLACED pred:hasPlayableCharacter ent:REACH .
+ent:REPLACED pred:hasCharacter ent:Doctor_Warren_Marsh .
+ent:REPLACED pred:hasCharacterGroup ent:supporting_characters .
+ent:REPLACED pred:setInWorld ent:alternate_1980s_America .
+ent:REPLACED pred:setAfter ent:nuclear_catastrophe .
+ent:REPLACED pred:takesPlaceMostlyInOrAround ent:Phoenix_City .
+ent:REPLACED pred:hasLocation ent:Phoenix_City .
+ent:REPLACED pred:hasLocation ent:rooftops .
+ent:REPLACED pred:hasLocation ent:patrolled_streets .
+ent:REPLACED pred:hasLocation ent:wintry_forest .
+ent:REPLACED pred:hasLocation ent:dimly_lit_tunnel .
+ent:REPLACED pred:hasLocation ent:open_chasm .
+ent:REPLACED pred:hasFaction ent:Phoenix_Corporation .
+ent:REPLACED pred:hasEnemyType ent:killer_drones .
+ent:REPLACED pred:hasEnemyType ent:enemy_lookout .
+ent:REPLACED pred:hasEnemyType ent:hulking_brute .
+ent:REPLACED pred:hasEnemyType ent:fast-moving_foe .
+ent:REPLACED pred:hasSystem ent:platforming .
+ent:REPLACED pred:hasSystem ent:combat .
+ent:REPLACED pred:hasSystem ent:collectibles_system .
+ent:REPLACED pred:hasSystem ent:dialogue_options .
+ent:REPLACED pred:hasActivity ent:rooftop_traversal .
+ent:REPLACED pred:hasActivity ent:stealth .
+ent:REPLACED pred:hasActivity ent:platforming .
+ent:REPLACED pred:hasActivity ent:combat .
+ent:REPLACED pred:hasActivity ent:side_quests .
+ent:REPLACED pred:hasActivity ent:mini_games .
+ent:REPLACED pred:hasObject ent:cleaning_robots .
+ent:REPLACED pred:hasObject ent:collapsing_rooftops .
+ent:REPLACED pred:hasObject ent:collapsing_ceilings .
+ent:REPLACED pred:hasObject ent:decaying_mosaic_tiles .
+ent:REPLACED pred:hasObject ent:wooden_barrier .
+ent:REPLACED pred:hasObject ent:platform_indicators .
+ent:REPLACED pred:hasVisualStyle <https://game-kg.local/entity/2.5D_graphics> .
+ent:REPLACED pred:hasVisualElement ent:pixelated_models .
+ent:REPLACED pred:hasVisualElement ent:realistic_environmental_elements .
+ent:REPLACED pred:hasMusicStyle ent:synth-driven_soundtrack .
+ent:REPLACED pred:hasAudioElement ent:sound_effects .
+ent:REPLACED pred:hasGenreTone ent:dark_cyberpunk_thriller .
+ent:REPLACED pred:hasTheme ent:surveillance .
+ent:REPLACED pred:hasTheme ent:survival .
+ent:REPLACED pred:hasTheme ent:identity .
+ent:REPLACED pred:hasTheme ent:artificial_intelligence .
+ent:REPLACED pred:hasTheme ent:human-machine_boundary .
+ent:REPLACED pred:hasContent ent:cheeky_humor .
+ent:REPLACED pred:playtestedOn ent:Steam_Deck .
+ent:REPLACED pred:playtestedOn ent:gaming_laptop .
+ent:REPLACED pred:comparedTo ent:Octopath_Traveler_0 .
+ent:REPLACED pred:comparedTo ent:detective_story .
+ent:REPLACED pred:recommendedFor ent:dystopian_thriller_fans .
+ent:Sad_Cat_Studios a ent:GameDeveloper .
+ent:Sad_Cat_Studios pred:developerOf ent:REPLACED .
+ent:Sad_Cat_Studios pred:targetedGenre ent:dark_cyberpunk_thriller .
+ent:Rachel_Samples a ent:Person .
+ent:Rachel_Samples pred:hasRole ent:Editor_in_Chief .
+ent:Editor_in_Chief a ent:JobTitle .
+ent:REACH a ent:Character .
+ent:REACH a ent:ArtificialIntelligence .
+ent:REACH pred:mergedWith ent:Doctor_Warren_Marsh .
+ent:REACH pred:hasMaker ent:Doctor_Warren_Marsh .
+ent:REACH pred:hasTrait ent:sheltered .
+ent:REACH pred:hasTrait ent:naive .
+ent:REACH pred:hasTrait ent:highly_analytical .
+ent:REACH pred:usesWeapon ent:police_sidearm .
+ent:REACH pred:usesWeapon ent:baton .
+ent:REACH pred:canUseAbility ent:counters .
+ent:REACH pred:canUseAbility ent:dodges .
+ent:REACH pred:canUseAbility ent:shots .
+ent:REACH pred:hasCharacterArc ent:REACH_transformation .
+ent:REACH pred:discovers ent:AI_identity .
+ent:REACH pred:discovers ent:creation_reason .
+ent:Doctor_Warren_Marsh a ent:Character .
+ent:Doctor_Warren_Marsh pred:creatorOf ent:REACH .
+ent:Phoenix_Corporation a ent:Company .
+ent:Phoenix_Corporation pred:hasStronghold ent:Phoenix_City .
+ent:Phoenix_Corporation pred:hasInfluenceOn ent:alternate_1980s_America .
+ent:Phoenix_Corporation pred:usesPeopleAs ent:organ-growing_machines .
+ent:Phoenix_Corporation pred:uses ent:innocent_people .
+ent:Phoenix_Corporation pred:benefitsGroup ent:upper_class .
+ent:Phoenix_Corporation pred:keepsHappy ent:upper_class .
+ent:Phoenix_Corporation pred:keepsHealthy ent:upper_class .
+ent:Phoenix_City a ent:City .
+ent:Phoenix_City a ent:SurveillanceState .
+ent:Phoenix_City pred:controlledBy ent:Phoenix_Corporation .
+ent:Phoenix_City pred:hasStreetType ent:patrolled_streets .
+ent:alternate_1980s_America a ent:Setting .
+ent:alternate_1980s_America pred:influencedBy ent:Phoenix_Corporation .
+ent:nuclear_catastrophe a ent:Event .
+ent:nuclear_catastrophe pred:precedesEventsOf ent:REPLACED .
+<https://game-kg.local/entity/2.5D_graphics> a ent:VisualStyle .
+<https://game-kg.local/entity/2.5D_graphics> pred:beats ent:Octopath_Traveler_0 .
+ent:Octopath_Traveler_0 a ent:Game .
+ent:pixelated_models pred:contrastWith ent:realistic_environmental_elements .
+ent:character_animations pred:hasQuality ent:fluid .
+ent:Steam_Deck a ent:HardwarePlatform .
+ent:Steam_Deck pred:ranGame ent:flawlessly .
+ent:Steam_Deck pred:hasIssueForReviewer ent:small_screen .
+ent:gaming_laptop a ent:HardwarePlatform .
+ent:gaming_laptop pred:usedAfter ent:Steam_Deck .
+ent:platforming a ent:System .
+ent:platforming pred:tests ent:platforming_skills .
+ent:platforming pred:hasObstacle ent:hard-to-see_ledges .
+ent:platforming pred:hasObstacle ent:tiny_platform_indicators .
+ent:platforming pred:hasObstacle ent:dark_rooms_reducing_readability .
+ent:platforming pred:canRequire ent:trial_and_error .
+ent:dimly_lit_tunnel pred:contains ent:open_chasm .
+ent:dimly_lit_tunnel pred:contains ent:wooden_barrier .
+ent:enemy_lookout a ent:EnemyType .
+ent:enemy_lookout pred:scans ent:player_location .
+ent:enemy_lookout pred:usesWeapon ent:red_spotlight .
+ent:enemy_lookout pred:usesWeapon ent:gun .
+ent:enemy_lookout pred:hasAccuracy ent:freakish_accuracy .
+ent:red_spotlight a ent:Object .
+ent:wooden_barrier a ent:Object .
+ent:wooden_barrier pred:usedFor ent:cover .
+ent:platform_indicators a ent:NavigationAid .
+ent:platform_indicators pred:hasSize ent:tiny .
+ent:combat a ent:System .
+ent:combat pred:hasFeel ent:choreographed_brawl .
+ent:combat pred:requires ent:fast_reactions .
+ent:combat pred:requires ent:rapid_input_recognition .
+ent:combat pred:requires ent:strategy_in_heat_of_fight .
+ent:combat pred:hasMechanic ent:button_prompts .
+ent:combat pred:hasMechanic ent:enemy_indicators .
+ent:combat pred:hasMechanic ent:counters .
+ent:combat pred:hasMechanic ent:dodges .
+ent:combat pred:hasMechanic ent:shots .
+ent:combat pred:hasMechanic ent:enemy_armor_removal .
+ent:combat pred:hasIssue ent:inactive_enemies_in_background .
+ent:combat pred:hasIssue ent:enemy_participation_ambiguity .
+ent:combat pred:canCause ent:failed_fights .
+ent:combat pred:canCause ent:frustrating_respawns .
+ent:button_prompts pred:indicate ent:required_combat_input .
+ent:enemy_indicators pred:appearAbove ent:enemy_heads .
+ent:enemies pred:givePlayer ent:little_reaction_time .
+ent:police_sidearm a ent:Weapon .
+ent:police_sidearm pred:startsAs ent:baton .
+ent:police_sidearm pred:gainsAbilitiesDuring ent:story_progression .
+ent:baton a ent:Weapon .
+ent:hulking_brute a ent:EnemyType .
+ent:hulking_brute pred:hasArmor ent:protective_plates .
+ent:hulking_brute pred:requiresStrategy ent:remove_armor_before_dealing_damage .
+ent:protective_plates a ent:Armor .
+ent:fast-moving_foe a ent:EnemyType .
+ent:fast-moving_foe pred:hasTrait ent:slim .
+ent:fast-moving_foe pred:hasTrait ent:fast-moving .
+ent:fast-moving_foe pred:movesBy ent:slinking_around_battlefield .
+ent:fast-moving_foe pred:dodges ent:player_attacks .
+ent:fast-moving_foe pred:requiresStrategy ent:counter_before_damaging .
+ent:excess_foes pred:waitIn ent:background .
+ent:excess_foes pred:waitFor ent:turn .
+ent:collectibles_system a ent:System .
+ent:collectibles_system pred:supports ent:world-building .
+ent:dialogue_options a ent:System .
+ent:dialogue_options pred:supports ent:world-building .
+ent:world-building pred:conveyedThrough ent:collectibles_system .
+ent:world-building pred:conveyedThrough ent:minor_dialogue_options .
+ent:narrative pred:hasFeature ent:twists_and_turns .
+ent:narrative pred:hasTheme ent:artificial_intelligence .
+ent:narrative pred:hasTheme ent:human-machine_boundary .
+ent:sound_effects pred:hasIntensity ent:intense .
+ent:sound_effects pred:supportsGenre ent:dark_cyberpunk_thriller .
+ent:synth-driven_soundtrack pred:supportsGenre ent:dark_cyberpunk_thriller .
+ent:REACH_transformation a ent:CharacterArc .
+ent:REACH_transformation pred:hasQuality ent:strong_throughline .
+ent:REACH_transformation pred:hasQuality ent:unsettling .
+ent:REACH_transformation pred:hasQuality ent:deeply_human .
+ent:supporting_characters a ent:CharacterGroup .
+ent:supporting_characters pred:hasTrait ent:morally_complex .
+ent:REACH_interactions pred:occurWith ent:supporting_characters .
+ent:REACH_interactions pred:blurBoundaryBetween ent:man .
+ent:REACH_interactions pred:blurBoundaryBetween ent:machine .
+ent:dystopian_thriller_fans a ent:Audience .
+ent:side_quests a ent:ContentType .
+ent:mini_games a ent:ContentType .
+ent:cheeky_humor a ent:ToneElement .
+
+# Facet Assessments Link
+ent:REPLACED pred:hasAssessment ent:REPLACED_OverallAssessment,
+    ent:REPLACED_WorldPresentationAssessment,
+    ent:REPLACED_NarrativeCharacterAssessment,
+    ent:REPLACED_CombatAssessment,
+    ent:REPLACED_SystemsOnboardingAssessment,
+    ent:REPLACED_ActivitiesProgressionAssessment,
+    ent:REPLACED_PerformanceAssessment,
+    ent:REPLACED_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:REPLACED_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:visual_standout, ent:narrative_standout, ent:engaging_experience, ent:highly_recommendable ;
+    pred:negative ent:glaring_issues, ent:platforming_visual_readability_issues, ent:combat_enemy_readability_issues ;
+    pred:mixedQuality ent:beautiful_dystopia_not_always_playing_nice ;
+    pred:comparedTo ent:Octopath_Traveler_0, ent:detective_story ;
+    pred:summary "REPLACED is a visual and narrative standout cyberpunk 2.5D action-adventure platformer that, despite glaring issues in visual clarity during platforming and enemy participation readability in combat, is highly engaging and hard not to recommend. It features a grimy but beautiful alternate 1980s surveillance state world, thrilling action, and an intriguing thought-experiment of a narrative that will sink its teeth into the player." .
+
+# 2. World and Presentation Assessment
+ent:REPLACED_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:gorgeous_world, ent:glorious_2.5D_graphics, ent:awe-inspiring_visuals, ent:fluid_character_animations, ent:striking_visual_contrast, ent:intense_sound_effects, ent:synth-driven_soundtrack ;
+    pred:comparedTo ent:Octopath_Traveler_0 ;
+    pred:summary "The world and presentation of REPLACED are a triumph, delivering some of the finest 2.5D graphics ever seen, which easily surpass peers like Octopath Traveler 0. The world is a gorgeous yet grimy dystopia filled with awe-inspiring details, such as light reflecting off decaying tiles and glittery snow. These visuals are enhanced by fluid character animations, a striking contrast between pixelated models and realistic environments, intense sound effects, and a phenomenal synth-driven soundtrack that perfectly reinforces the dark cyberpunk thriller tone." .
+
+# 3. Narrative and Characters Assessment
+ent:REPLACED_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:narrative_standout, ent:twists_and_turns, ent:enthralling_world-building, ent:strong_character_arc, ent:deeply_human_evolution, ent:morally_complex_supporting_characters, ent:thought-provoking_themes, ent:intriguing_thought-experiment ;
+    pred:observation ent:REACH_sheltered_naive_analytical_AI, ent:REACH_merged_with_Warren_Marsh, ent:nuclear_catastrophe_setting, ent:Phoenix_Corporation_powerful, ent:Phoenix_Corporation_exploitation, ent:Phoenix_City_surveillance_state, ent:REACH_discovers_AI_origins, ent:cultural_relevance_of_AI ;
+    pred:comparedTo ent:detective_story ;
+    pred:summary "REPLACED tells a narrative standout story set in an alternate 1980s surveillance-soaked dystopia where the powerful Phoenix Corporation exploits innocent people for organ-growing. The narrative has bite, full of twists and turns, functioning at times like a detective story as REACH, a highly analytical but naive AI accidentally merged with Doctor Warren Marsh, uncovers the truth of its creation. REACH's transformation is a stellar, deeply human and unsettling character arc that, along with morally complex supporting characters, blurs the line between man and machine. Highly relevant to modern AI discussions, the narrative's world-building is enthralling and conveyed naturally through collectibles and dialogue." .
+
+# 4. Combat Assessment
+ent:REPLACED_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:police_sidearm, ent:baton, ent:counters, ent:dodges, ent:shots, ent:button_prompts, ent:enemy_indicators, ent:enemy_armor_removal ;
+    pred:positive ent:action-packed_combat, ent:strategic_depth, ent:varied_enemy_types, ent:puzzle-like_encounters ;
+    pred:negative ent:polite_background_enemies, ent:enemy_readability_issues, ent:frustrating_respawns ;
+    pred:summary "Combat in REPLACED is action-packed, fun, and plays out like a choreographed brawl that demands fast reactions. It offers great strategic depth and variety, thanks to distinct enemy types—like hulking brutes requiring armor peeling, and fast foes requiring counters—which turn encounters into split-second puzzles. However, combat is held back by readability issues: only a few enemies attack at once while others wait politely in the background, making it difficult to discern active combatants, which occasionally leads to wild swings, failed fights, and frustrating respawns." .
+
+# 5. Systems and Onboarding Assessment
+ent:REPLACED_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:button_prompts, ent:enemy_indicators, ent:police_sidearm_progression ;
+    pred:positive ent:smooth_weapon_progression, ent:clear_combat_indicators ;
+    pred:summary "The game features solid onboarding and systems, guided by clear visual button prompts and enemy indicators that pop up above their heads to prompt quick reactions. The progression system for REACH's weapon, the police sidearm, is also well-designed, starting as a simple baton and gradually unlocking new abilities as the story unfolds to keep the player steadily integrated." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:REPLACED_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:platforming, ent:side_quests, ent:mini_games, ent:collectibles_system, ent:dialogue_options ;
+    pred:positive ent:thrilling_stealth_traversal, ent:enthralling_collectibles_and_dialogue, ent:engaging_side_quests_and_minigames ;
+    pred:negative ent:poor_platforming_visibility, ent:hard-to-see_ledges, ent:tiny_platform_indicators, ent:pathfinding_guesswork_deaths, ent:frustrating_trial_and_error ;
+    pred:observation ent:occasional_readability_issues ;
+    pred:summary "Activities and progression present a mixed experience. On the positive side, the game features thrilling stealth platforming sequences—such as dodging killer drones, sliding down roofs, and hiding behind cleaning robots—alongside engaging side quests, mini-games, and a rich collectibles system that deepens the world-building. However, platforming suffers from major visual readability issues: extremely tiny platform indicators, dark rooms, and hard-to-see ledges make it nearly impossible to identify the path instinctively, leading to frequent guesswork, deaths, and frustrating trial-and-error, although these visibility issues occur only occasionally." .
+
+# 7. Technical Performance Assessment
+ent:REPLACED_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:mixed ;
+    pred:platform ent:Steam_Deck, ent:gaming_laptop ;
+    pred:positive ent:flawless_handheld_performance ;
+    pred:negative ent:small_screen_readability_issues ;
+    pred:summary "Technical performance is strong but limited by hardware form factor. On the Steam Deck, the game runs flawlessly from a technical performance standpoint. However, due to the Steam Deck's small screen size, the tiny ledges and platforms become highly illegible, forcing a switch to a gaming laptop for proper visual navigation and readability." .
+
+# 8. Recommendation Assessment
+ent:REPLACED_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:dystopian_thriller_fans ;
+    pred:summary "REPLACED is highly recommended for fans of dystopian thrillers and players who appreciate breathtaking 2.5D graphics, atmospheric synth soundtracks, and dark cyberpunk themes. Despite platforming visual clarity frustrations and minor combat readability issues, its stellar narrative bite, fluid animations, and rich world-building make it an outstanding experience." .

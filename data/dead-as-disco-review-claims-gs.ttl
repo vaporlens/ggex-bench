@@ -1,0 +1,995 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Dead_as_Disco .
+ent:article1 pred:reviewer ent:Wasbir_Sadat .
+ent:article1 pred:publicationDate "2026-05-08" .
+ent:Dead_as_Disco a ent:RhythmActionGame .
+ent:Dead_as_Disco a ent:BeatEmUpGame .
+ent:Dead_as_Disco a ent:ActionGame .
+ent:Dead_as_Disco a ent:IndependentGame .
+ent:Dead_as_Disco pred:developer ent:Brain_Jar_Games .
+ent:Dead_as_Disco pred:developmentStatus ent:EarlyAccess .
+ent:Dead_as_Disco pred:hasProtagonist ent:Charlie_Disco .
+ent:Dead_as_Disco pred:hasPlayableCharacter ent:Charlie_Disco .
+ent:Dead_as_Disco pred:hasFaction ent:Idols .
+ent:Dead_as_Disco pred:hasLocation ent:Encore .
+ent:Dead_as_Disco pred:hasLocation ent:Encore_hub .
+ent:Dead_as_Disco pred:hasLocation ent:lounge .
+ent:Dead_as_Disco pred:hasLocation ent:bright_metro_stop .
+ent:Dead_as_Disco pred:hasLocation ent:fast-moving_trains .
+ent:Dead_as_Disco pred:hasLocation ent:cosmic_arenas .
+ent:Dead_as_Disco pred:hasSetting ent:afterlife .
+ent:Dead_as_Disco pred:hasTheme ent:music_business .
+ent:Dead_as_Disco pred:hasTheme ent:fame .
+ent:Dead_as_Disco pred:hasTheme ent:vanity .
+ent:Dead_as_Disco pred:hasTheme ent:celebrity_culture .
+ent:Dead_as_Disco pred:hasActivity ent:dancing .
+ent:Dead_as_Disco pred:hasActivity ent:punching .
+ent:Dead_as_Disco pred:hasActivity ent:kicking .
+ent:Dead_as_Disco pred:hasActivity ent:fighting_enemies .
+ent:Dead_as_Disco pred:hasActivity ent:getting_the_band_back_together .
+ent:Dead_as_Disco pred:hasActivity ent:buying_upgrades .
+ent:Dead_as_Disco pred:hasActivity ent:buying_skins .
+ent:Dead_as_Disco pred:hasActivity ent:fixing_up_the_lounge .
+ent:Dead_as_Disco pred:hasActivity ent:score_challenges .
+ent:Dead_as_Disco pred:hasActivity ent:survival-style_fights .
+ent:Dead_as_Disco pred:hasActivity ent:replaying_levels .
+ent:Dead_as_Disco pred:hasSystem ent:rhythm-based_combat .
+ent:Dead_as_Disco pred:hasSystem ent:on-beat_scoring .
+ent:Dead_as_Disco pred:hasSystem ent:Fever_meter .
+ent:Dead_as_Disco pred:hasSystem ent:Fever_Rush .
+ent:Dead_as_Disco pred:hasSystem ent:custom_music_system .
+ent:Dead_as_Disco pred:hasSystem ent:Encore_hub .
+ent:Dead_as_Disco pred:hasSystem ent:fans_currency .
+ent:Dead_as_Disco pred:hasSystem ent:skill_tree .
+ent:Dead_as_Disco pred:hasSystem ent:progression_system .
+ent:Dead_as_Disco pred:hasSystem ent:Infinite_Disco_mode .
+ent:Dead_as_Disco pred:hasSystem ent:rating_system .
+ent:Dead_as_Disco pred:hasEnemyType ent:hordes_of_enemies .
+ent:Dead_as_Disco pred:hasBossType ent:Idols .
+ent:Dead_as_Disco pred:hasArtStyle ent:comic_book-inspired_neon .
+ent:Dead_as_Disco pred:hasMusicGenre ent:pop .
+ent:Dead_as_Disco pred:hasMusicGenre ent:synthwave .
+ent:Dead_as_Disco pred:hasMusicGenre ent:hip-hop .
+ent:Dead_as_Disco pred:hasMusicGenre ent:metal .
+ent:Dead_as_Disco pred:hasTone ent:loud .
+ent:Dead_as_Disco pred:hasTone ent:flashy .
+ent:Dead_as_Disco pred:hasTone ent:silly .
+ent:Dead_as_Disco pred:hasTone ent:wacky .
+ent:Dead_as_Disco pred:hasTone ent:over-the-top .
+ent:Dead_as_Disco pred:hasTone ent:absurd .
+ent:Dead_as_Disco pred:hasWorldProperty ent:dreamlike .
+ent:Dead_as_Disco pred:hasWorldProperty ent:reality_shifting .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:disjointed_story .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:disjointed_world-building .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:confused_plot .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:unfinished_plot .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:sluggish_story_pace .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:boss_fight_drag .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:balance_issues .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:combo_resets .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:loss_of_player_control .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:off-screen_visual_signals .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:dominant_moves .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:repetitive_play .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:spectacular_combat .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:addictive_flow_state .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:player_expression .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:replayability .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:custom_playlists .
+ent:Dead_as_Disco pred:platformMentioned ent:Steam_Deck .
+ent:Dead_as_Disco pred:comparedTo ent:Sifu .
+ent:Dead_as_Disco pred:comparedTo ent:Hi-Fi_Rush .
+ent:Dead_as_Disco pred:comparedTo <https://game-kg.local/entity/Scott_Pilgrim_vs._the_World> .
+ent:Dead_as_Disco pred:comparedTo ent:Arkham_series .
+ent:Dead_as_Disco pred:plannedFeature ent:multiplayer .
+ent:Dead_as_Disco pred:plannedFeature ent:customization_features .
+ent:Brain_Jar_Games a ent:Company .
+ent:Brain_Jar_Games pred:developerOf ent:Dead_as_Disco .
+ent:Dead_as_Disco pred:isFirstGameOf ent:Brain_Jar_Games .
+ent:Wasbir_Sadat a ent:Person .
+ent:Wasbir_Sadat pred:role ent:Reviewer .
+ent:Charlie_Disco a ent:Character .
+ent:Charlie_Disco pred:characterRole ent:famous_drummer .
+ent:Charlie_Disco pred:characterRole ent:music_star .
+ent:Charlie_Disco pred:hasTrait ent:charismatic .
+ent:Charlie_Disco pred:hasTrait ent:likable .
+ent:Charlie_Disco pred:hasTrait ent:swaggering .
+ent:Charlie_Disco pred:hasAbility ent:light_attacks .
+ent:Charlie_Disco pred:hasAbility ent:alternate_strikes .
+ent:Charlie_Disco pred:hasAbility ent:dodges .
+ent:Charlie_Disco pred:hasAbility ent:counterattacks .
+ent:Charlie_Disco pred:hasAbility ent:takedowns .
+ent:Charlie_Disco pred:hasAbility ent:special_moves .
+ent:Charlie_Disco pred:hasAbility ent:finishers .
+ent:Charlie_Disco pred:canUnlock ent:combat_upgrades .
+ent:Charlie_Disco pred:canUnlock ent:new_moves .
+ent:Charlie_Disco pred:usesResource ent:Fever_meter .
+ent:Charlie_Disco pred:returnedAfterYears "10" .
+ent:Charlie_Disco pred:associatedWith ent:Idols .
+ent:Charlie_Disco pred:hasAnimation ent:snapping_fingers .
+ent:Charlie_Disco pred:hasAnimation ent:tapping_foot .
+ent:Charlie_Disco pred:hasMovement ent:extravagant_dance_skills .
+ent:Charlie_Disco pred:hasMovement ent:poses .
+ent:Charlie_Disco pred:hasMovement ent:swagger .
+ent:Charlie_Disco pred:hasMovement ent:silky_glides .
+ent:Charlie_Disco pred:hasUnknownMotivation "true" .
+ent:Charlie_Disco pred:mayHaveBeenShot "true" .
+ent:Idols a ent:Faction .
+ent:Idols pred:formerTeammatesOf ent:Charlie_Disco .
+ent:Idols pred:role ent:hostile_performers .
+ent:Idols pred:hasArenaTheme ent:music-themed_arenas .
+ent:Idols pred:hasAttackPattern ent:attack_routines .
+ent:Idols pred:hasStageFeature ent:stage_stunts .
+ent:Idols pred:hasDesignStyle ent:odd_forms .
+ent:Idols pred:hasDesignStyle ent:dramatic_forms .
+ent:Idols pred:hasPersonalityEffect ent:unique_levels .
+ent:Idols pred:hasPersonalityEffect ent:memorable_levels .
+ent:Encore a ent:Club .
+ent:Encore pred:resembles ent:purgatory .
+ent:Encore pred:hasHubArea ent:Encore_hub .
+ent:Encore_hub a ent:HubArea .
+ent:Encore_hub pred:usesCurrency ent:fans .
+ent:Encore_hub pred:contains ent:lounge .
+ent:Encore_hub pred:visitedBetween ent:rounds .
+ent:fans a ent:Currency .
+ent:fans a ent:Experience .
+ent:fans pred:earnedBy ent:playing .
+ent:fans pred:earnedBy ent:completing_chores .
+ent:fans pred:earnedBy ent:high-score_goals .
+ent:fans pred:earnedBy ent:levels .
+ent:fans pred:spentOn ent:upgrades .
+ent:fans pred:spentOn ent:skins .
+ent:fans pred:spentOn ent:lounge_repairs .
+ent:fans pred:spentOn ent:cosmetics .
+ent:rhythm-based_combat a ent:CombatSystem .
+ent:rhythm-based_combat pred:timedWith ent:music .
+ent:rhythm-based_combat pred:allowsOffBeatAttacks "true" .
+ent:rhythm-based_combat pred:rewards ent:on-beat_strikes .
+ent:rhythm-based_combat pred:includesAction ent:punch .
+ent:rhythm-based_combat pred:includesAction ent:kick .
+ent:rhythm-based_combat pred:includesAction ent:dodge .
+ent:rhythm-based_combat pred:includesAction ent:parry .
+ent:rhythm-based_combat pred:includesAction ent:finisher .
+ent:rhythm-based_combat pred:inspiredBy ent:Sifu .
+ent:rhythm-based_combat pred:inspiredBy ent:Arkham_series .
+ent:rhythm-based_combat pred:supportsPlayerType ent:new_players .
+ent:rhythm-based_combat pred:supportsPlayerType ent:experienced_players .
+ent:rhythm-based_combat pred:supportsGoal ent:high_scores .
+ent:rhythm-based_combat pred:supportsGoal ent:rhythm_chain_optimization .
+ent:on-beat_strikes a ent:CombatAction .
+ent:on-beat_strikes pred:hasEffect ent:more_powerful .
+ent:on-beat_strikes pred:hasEffect ent:more_visually_impressive .
+ent:on-beat_strikes pred:hasEffect ent:higher_score_chance .
+ent:Fever_meter a ent:Resource .
+ent:Fever_meter pred:builtBy ent:attacking .
+ent:Fever_meter pred:builtBy ent:staying_angry .
+ent:Fever_meter pred:enables ent:Fever_Rush .
+ent:Fever_Rush a ent:CombatMode .
+ent:Fever_Rush pred:temporarilyImproves ent:player_actions .
+ent:Fever_Rush pred:changesBattleSpeed ent:faster .
+ent:Fever_Rush pred:changesBattleDifficulty ent:easier .
+ent:Fever_Rush pred:changesPresentation ent:more_disorganized .
+ent:Fever_Rush pred:createsFeeling ent:one_with_the_music .
+ent:custom_music_system a ent:System .
+ent:custom_music_system pred:allows ent:adding_own_songs .
+ent:custom_music_system pred:allows ent:manual_BPM_changes .
+ent:custom_music_system pred:enables ent:custom_battle_experiences .
+ent:custom_music_system pred:uses ent:own_playlists .
+ent:custom_music_system pred:supportsGenre ent:heavy_metal .
+ent:custom_music_system pred:supportsGenre ent:synthwave .
+ent:custom_music_system pred:supportsGenre ent:hip-hop .
+ent:custom_music_system pred:supportsGenre ent:pop .
+ent:Infinite_Disco_mode a ent:GameMode .
+ent:Infinite_Disco_mode pred:hasChallenge ent:score_challenges .
+ent:Infinite_Disco_mode pred:hasChallenge ent:survival-style_fights .
+ent:Infinite_Disco_mode pred:supports ent:own_playlists .
+ent:Infinite_Disco_mode pred:uses ent:rating_system .
+ent:Infinite_Disco_mode pred:rewards ent:fans .
+ent:Infinite_Disco_mode pred:supports ent:upgrades .
+ent:Infinite_Disco_mode pred:supports ent:cosmetics .
+ent:skill_tree a ent:ProgressionSystem .
+ent:skill_tree pred:hasQuality ent:basic .
+ent:skill_tree pred:hasQuality ent:functional .
+ent:skill_tree pred:unlocks ent:combat_upgrades .
+ent:skill_tree pred:unlocks ent:punching_upgrades .
+ent:skill_tree pred:unlocks ent:playstyle_upgrades .
+ent:skill_tree pred:unlocks ent:new_moves .
+ent:progression_system a ent:ProgressionSystem .
+ent:progression_system pred:comparedTo ent:full_RPGs .
+ent:progression_system pred:supports ent:progressing_through_stages .
+ent:progression_system pred:supports ent:trying_out_different_tactics .
+ent:progression_system pred:grindLevel ent:not_too_grindy .
+ent:progression_system pred:happensThrough ent:repeated_play .
+ent:windmill_attack a ent:CombatMove .
+ent:windmill_attack pred:builds ent:score_increases .
+ent:windmill_attack pred:builds ent:Fever_Rush_meter .
+ent:windmill_attack pred:balanceStatus ent:overpowered .
+ent:Profit a ent:Boss .
+ent:Profit pred:hasIssue ent:off-screen_visual_signals .
+ent:Profit pred:hasIssue ent:too_many_enemy_hits .
+ent:boss_fights pred:canDragBecauseOf ent:enormous_health_pools .
+ent:boss_fights pred:possibleDesignReason ent:full_song_playback .
+ent:boss_fights pred:requiresLearning ent:counter_windows .
+ent:boss_fights pred:requiresLearning ent:patterns .
+ent:boss_encounters pred:canWaitFor ent:musical_cues .
+ent:cinematic_transitions pred:canBreakUp ent:bouts .
+ent:finishers pred:canBreakUp ent:bouts .
+ent:combo_streaks pred:canBeReset "true" .
+ent:long_movements pred:canPreventControlOf ent:Charlie_Disco .
+ent:mastery pred:moreImportantThan ent:stat_boosts .
+ent:upgrades pred:doNotTotallyChange ent:combat .
+ent:art_style pred:hasElement ent:neon_hues .
+ent:art_style pred:hasElement ent:over-the-top_motions .
+ent:art_style pred:hasElement ent:odd_locales .
+ent:art_style pred:inspiredBy ent:comic_books .
+ent:level_design pred:changesAs ent:songs_progress .
+ent:stage_changes pred:hasSpeed ent:fast .
+ent:stage_changes pred:isFeatureOf ent:Dead_as_Disco .
+ent:subway_stations pred:become ent:fast-moving_trains .
+ent:colors pred:explodeOn ent:screen .
+ent:lighting pred:changesWith ent:music .
+ent:music a ent:CoreElement .
+ent:music pred:crucialFor ent:rhythm-action_games .
+ent:game_music pred:tailoredTo ent:combat .
+ent:game_music pred:tailoredTo ent:stage_design .
+ent:sound pred:hasQuality ent:great .
+ent:audio_feedback pred:hasQuality ent:significant .
+ent:Charlie_Disco_hits pred:soundLike ent:percussion_instruments .
+ent:percussion_instrument_sound pred:supportsImpression ent:battle_and_music_go_together .
+ent:Steam_Deck a ent:HandheldGamingDevice .
+ent:Sifu a ent:Game .
+ent:Hi-Fi_Rush a ent:Game .
+<https://game-kg.local/entity/Scott_Pilgrim_vs._the_World> a ent:MediaWork .
+ent:Arkham_series a ent:GameSeries .
+ent:full_RPGs a ent:GameCategory .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Observation .
+ent:claim1 pred:about ent:Dead_as_Disco .
+ent:claim1 pred:aspect ent:tagline .
+ent:claim1 pred:evidence "Dancing through the afterlife" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about <https://game-kg.local/entity/rhythm_games_and_beat-'em-ups> .
+ent:claim2 pred:aspect ent:genre_history .
+ent:claim2 pred:evidence "There have been times when rhythm games and beat-'em-ups have come together" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Observation .
+ent:claim3 pred:about <https://game-kg.local/entity/games_combining_rhythm_games_and_beat-'em-ups> .
+ent:claim3 pred:aspect ent:rarity .
+ent:claim3 pred:evidence "few games have managed to create something truly stylish, fun to play, and full of personality" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:Brain_Jar_Games .
+ent:claim4 pred:aspect ent:debut_game .
+ent:claim4 pred:evidence "Brain Jar Games' first game, Dead as Disco" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Observation .
+ent:claim5 pred:about ent:Dead_as_Disco .
+ent:claim5 pred:aspect ent:music_integration .
+ent:claim5 pred:evidence "music is the heartbeat of every fight, every animation, and every level change" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Praise .
+ent:claim6 pred:about ent:Dead_as_Disco .
+ent:claim6 pred:aspect ent:presentation .
+ent:claim6 pred:sentiment ent:positive .
+ent:claim6 pred:evidence "a bright, neon-filled action game" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Observation .
+ent:claim7 pred:about ent:Dead_as_Disco .
+ent:claim7 pred:aspect ent:comparison .
+ent:claim7 pred:comparedTo ent:Sifu .
+ent:claim7 pred:comparedTo ent:Hi-Fi_Rush .
+ent:claim7 pred:comparedTo <https://game-kg.local/entity/Scott_Pilgrim_vs._the_World> .
+ent:claim7 pred:evidence "looks like Sifu ran into Hi-Fi Rush head-on and tried to channel the over-the-top energy of Scott Pilgrim vs. the World" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:Dead_as_Disco .
+ent:claim8 pred:aspect ent:accessibility_and_depth .
+ent:claim8 pred:evidence "Dead as Disco tries to be both easy to play and deep" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Observation .
+ent:claim9 pred:about ent:Charlie_Disco .
+ent:claim9 pred:aspect ent:role .
+ent:claim9 pred:evidence "Players take on the role of Charlie Disco, a famous drummer and music star" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Observation .
+ent:claim10 pred:about ent:Charlie_Disco .
+ent:claim10 pred:aspect ent:return .
+ent:claim10 pred:evidence "seems to have returned from the dead after 10 years" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Observation .
+ent:claim11 pred:about ent:Encore .
+ent:claim11 pred:aspect ent:setting .
+ent:claim11 pred:evidence "a strange club that looks like purgatory" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:Idols .
+ent:claim12 pred:aspect ent:role .
+ent:claim12 pred:evidence "his old teammates, who are now called the Idols, are hostile performers in weird music-themed arenas" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:Charlie_Disco .
+ent:claim13 pred:aspect ent:goal .
+ent:claim13 pred:evidence "get the band back together for one last show" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:Charlie_Disco_goal .
+ent:claim14 pred:aspect ent:method .
+ent:claim14 pred:evidence "dancing, punching, and kicking his way through hordes of enemies" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Praise .
+ent:claim15 pred:about ent:Dead_as_Disco .
+ent:claim15 pred:aspect ent:confidence .
+ent:claim15 pred:sentiment ent:positive .
+ent:claim15 pred:evidence "What makes Dead as Disco stand out right away is their confidence" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Praise .
+ent:claim16 pred:about ent:Dead_as_Disco .
+ent:claim16 pred:aspect ent:style .
+ent:claim16 pred:sentiment ent:positive .
+ent:claim16 pred:evidence "The game is stylish from the moment the main menu loads" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:main_menu .
+ent:claim17 pred:aspect ent:music_synchronization .
+ent:claim17 pred:evidence "As the music plays, Charlie snaps his fingers and taps his foot in time with it" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:neon_lights .
+ent:claim18 pred:aspect ent:screen_effect .
+ent:claim18 pred:evidence "Neon lights pulse across the screen" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Observation .
+ent:claim19 pred:about ent:Dead_as_Disco .
+ent:claim19 pred:aspect ent:tone .
+ent:claim19 pred:evidence "It's loud, flashy, silly, and doesn't say sorry for any of those things" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Critique .
+ent:claim20 pred:about ent:story .
+ent:claim20 pred:aspect ent:completeness .
+ent:claim20 pred:sentiment ent:negative .
+ent:claim20 pred:evidence "Dead as Disco feels more like the first act of a bigger show than a full story right now" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Critique .
+ent:claim21 pred:about ent:story_and_world-building .
+ent:claim21 pred:aspect ent:coherence .
+ent:claim21 pred:sentiment ent:negative .
+ent:claim21 pred:evidence "The story and world-building are disjointed" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Praise .
+ent:claim22 pred:about ent:mystery .
+ent:claim22 pred:aspect ent:player_interest .
+ent:claim22 pred:sentiment ent:positive .
+ent:claim22 pred:evidence "there's enough mystery to keep gamers fascinated" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Observation .
+ent:claim23 pred:about ent:Dead_as_Disco .
+ent:claim23 pred:aspect ent:unanswered_questions .
+ent:claim23 pred:evidence "Who shot Charlie? Why is he having trouble with his old friends? What does Encore mean?" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:Dead_as_Disco_world .
+ent:claim24 pred:aspect ent:dreamlike_quality .
+ent:claim24 pred:evidence "Unanswered questions make the world seem like a dream, reality continuously shifting" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Praise .
+ent:claim25 pred:about ent:stages .
+ent:claim25 pred:aspect ent:storytelling .
+ent:claim25 pred:sentiment ent:positive .
+ent:claim25 pred:evidence "Worlds are fantastic ways for games to tell stories" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Observation .
+ent:claim26 pred:about ent:stages .
+ent:claim26 pred:aspect ent:style .
+ent:claim26 pred:evidence "Each stage is like a strange music video run by fame, vanity, and celebrity culture" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Observation .
+ent:claim27 pred:about ent:Dead_as_Disco .
+ent:claim27 pred:aspect ent:level_variety .
+ent:claim27 pred:evidence "players are fighting enemies in a bright metro stop; the next, on fast-moving trains or in strange cosmic arenas" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Praise .
+ent:claim28 pred:about ent:Idols .
+ent:claim28 pred:aspect ent:level_identity .
+ent:claim28 pred:sentiment ent:positive .
+ent:claim28 pred:evidence "The Idols' personalities make each level unique and memorable" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:MixedEvaluation .
+ent:claim29 pred:about ent:setting_and_plot .
+ent:claim29 pred:aspect ent:narrative .
+ent:claim29 pred:sentiment ent:mixed .
+ent:claim29 pred:evidence "The setting is interesting, yet the plot is at times confused and unfinished" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Critique .
+ent:claim30 pred:about ent:dialogue_and_graphics .
+ent:claim30 pred:aspect ent:context .
+ent:claim30 pred:sentiment ent:negative .
+ent:claim30 pred:evidence "Dialogue and graphics can give you the feeling that you missed the first season of a TV show" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Critique .
+ent:claim31 pred:about ent:characters .
+ent:claim31 pred:aspect ent:relationship_clarity .
+ent:claim31 pred:sentiment ent:negative .
+ent:claim31 pred:evidence "Characters communicate as if players should already know their pasts and relationships, undermining the drama" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Praise .
+ent:claim32 pred:about ent:style_and_mood .
+ent:claim32 pred:aspect ent:compensation_for_flaws .
+ent:claim32 pred:sentiment ent:positive .
+ent:claim32 pred:evidence "its style and mood make up for them" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Critique .
+ent:claim33 pred:about ent:tale .
+ent:claim33 pred:aspect ent:development .
+ent:claim33 pred:sentiment ent:negative .
+ent:claim33 pred:evidence "The tale needs further development" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Praise .
+ent:claim34 pred:about ent:tone .
+ent:claim34 pred:aspect ent:quality .
+ent:claim34 pred:sentiment ent:positive .
+ent:claim34 pred:evidence "Despite current issues, the tone is great" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Praise .
+ent:claim35 pred:about ent:writing .
+ent:claim35 pred:aspect ent:silliness .
+ent:claim35 pred:sentiment ent:positive .
+ent:claim35 pred:evidence "Writing may be insane without losing reason" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Praise .
+ent:claim36 pred:about ent:Charlie_Disco .
+ent:claim36 pred:aspect ent:characterization .
+ent:claim36 pred:sentiment ent:positive .
+ent:claim36 pred:evidence "Charlie is a charismatic main character whose movements, poses, and swagger make him likable right away" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Observation .
+ent:claim37 pred:about ent:Dead_as_Disco .
+ent:claim37 pred:aspect ent:genre .
+ent:claim37 pred:evidence "Dead as Disco is a rhythm-based beat 'em up game" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Observation .
+ent:claim38 pred:about ent:rhythm-based_combat .
+ent:claim38 pred:aspect ent:music_timing .
+ent:claim38 pred:evidence "almost everything you do is timed with the music" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Observation .
+ent:claim39 pred:about ent:combat .
+ent:claim39 pred:aspect ent:design_focus .
+ent:claim39 pred:evidence "Combat is all about keeping up with the beat and keeping your pace while destroying enemies in a stylish way" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Praise .
+ent:claim40 pred:about ent:combat_timing_design .
+ent:claim40 pred:aspect ent:accessibility .
+ent:claim40 pred:sentiment ent:positive .
+ent:claim40 pred:evidence "players can hit whenever they want, no matter what the timing is" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Observation .
+ent:claim41 pred:about ent:on-beat_strikes .
+ent:claim41 pred:aspect ent:reward .
+ent:claim41 pred:evidence "landing strikes exactly on beat makes them more powerful, more impressive to look at, and more likely to score" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Praise .
+ent:claim42 pred:about ent:combat_design .
+ent:claim42 pred:aspect ent:ease_of_entry .
+ent:claim42 pred:sentiment ent:positive .
+ent:claim42 pred:evidence "This design choice makes the game surprisingly easy to get into" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Observation .
+ent:claim43 pred:about ent:Dead_as_Disco .
+ent:claim43 pred:aspect ent:skill_range .
+ent:claim43 pred:evidence "New players can enjoy the spectacular combat ... while experienced players can aim to earn high scores" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Praise .
+ent:claim44 pred:about ent:fighting .
+ent:claim44 pred:aspect ent:dance-like_feel .
+ent:claim44 pred:sentiment ent:positive .
+ent:claim44 pred:evidence "Fighting feels like planned dance routines" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Observation .
+ent:claim45 pred:about ent:fighting_method .
+ent:claim45 pred:aspect ent:influences .
+ent:claim45 pred:comparedTo ent:Sifu .
+ent:claim45 pred:comparedTo ent:Arkham_series .
+ent:claim45 pred:evidence "The fighting method itself is based on ideas from Sifu and the Arkham series" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Observation .
+ent:claim46 pred:about ent:Charlie_Disco .
+ent:claim46 pred:aspect ent:combat_kit .
+ent:claim46 pred:evidence "Charlie can use light attacks, alternate strikes that are based on his Fever meter, dodges, counterattacks, takedowns, and special moves" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Observation .
+ent:claim47 pred:about ent:enemy_attacks .
+ent:claim47 pred:aspect ent:prompts .
+ent:claim47 pred:evidence "When enemies are about to attack, they send out prompts that require quick responses" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Praise .
+ent:claim48 pred:about ent:on-beat_counters_and_dodges .
+ent:claim48 pred:aspect ent:feedback .
+ent:claim48 pred:sentiment ent:positive .
+ent:claim48 pred:evidence "the game reinforces those times with powerful sound and visual effects" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Praise .
+ent:claim49 pred:about ent:Fever_Rush .
+ent:claim49 pred:aspect ent:uniqueness .
+ent:claim49 pred:sentiment ent:positive .
+ent:claim49 pred:evidence "Fever Rush is one of the most unique ideas" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Observation .
+ent:claim50 pred:about ent:Fever_Rush .
+ent:claim50 pred:aspect ent:activation .
+ent:claim50 pred:evidence "By attacking and staying angry, players build a meter that can temporarily improve all their actions" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about ent:Fever_Rush .
+ent:claim51 pred:aspect ent:battle_changes .
+ent:claim51 pred:evidence "During Fever Rush, battles move faster, are easier, and look even more disorganized" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Praise .
+ent:claim52 pred:about ent:Fever_Rush .
+ent:claim52 pred:aspect ent:flow_state .
+ent:claim52 pred:sentiment ent:positive .
+ent:claim52 pred:evidence "the player feels like they are one with the music" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Praise .
+ent:claim53 pred:about ent:custom_music_system .
+ent:claim53 pred:aspect ent:quality .
+ent:claim53 pred:sentiment ent:positive .
+ent:claim53 pred:evidence "The custom music system is another great tool" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Observation .
+ent:claim54 pred:about ent:custom_music_system .
+ent:claim54 pred:aspect ent:functionality .
+ent:claim54 pred:evidence "Players can add their own songs to the game and change the beats per minute by hand" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Praise .
+ent:claim55 pred:about ent:custom_music_system .
+ent:claim55 pred:aspect ent:player-authored_battles .
+ent:claim55 pred:sentiment ent:positive .
+ent:claim55 pred:evidence "This lets them pretty much make their own battle experiences by using their own playlists" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Praise .
+ent:claim56 pred:about ent:custom_music_system .
+ent:claim56 pred:aspect ent:genre_support .
+ent:claim56 pred:sentiment ent:positive .
+ent:claim56 pred:evidence "the game can be played while listening to heavy metal, synthwave, hip-hop, or pop" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Praise .
+ent:claim57 pred:about ent:Dead_as_Disco .
+ent:claim57 pred:aspect ent:replayability .
+ent:claim57 pred:sentiment ent:positive .
+ent:claim57 pred:evidence "This alone makes Dead as Disco a very fun game to play again and again" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Praise .
+ent:claim58 pred:about ent:Dead_as_Disco .
+ent:claim58 pred:aspect ent:market_differentiation .
+ent:claim58 pred:sentiment ent:positive .
+ent:claim58 pred:evidence "setting it apart from most other rhythm-action games on the market" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Observation .
+ent:claim59 pred:about ent:Encore_hub .
+ent:claim59 pred:aspect ent:between-round_structure .
+ent:claim59 pred:evidence "players go back to the Encore hub area between rounds" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Observation .
+ent:claim60 pred:about ent:fans .
+ent:claim60 pred:aspect ent:currency .
+ent:claim60 pred:evidence "the fans you earn while playing are like money that you can use to buy upgrades, skins, and fix up the lounge" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Praise .
+ent:claim61 pred:about ent:Encore_hub .
+ent:claim61 pred:aspect ent:pacing .
+ent:claim61 pred:sentiment ent:positive .
+ent:claim61 pred:evidence "The area is a nice break between stages that are too chaotic" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Praise .
+ent:claim62 pred:about ent:Encore_hub .
+ent:claim62 pred:aspect ent:theme_integration .
+ent:claim62 pred:sentiment ent:positive .
+ent:claim62 pred:evidence "it also fits in with the game's theme of the music business" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Praise .
+ent:claim63 pred:about ent:combat .
+ent:claim63 pred:aspect ent:overall_quality .
+ent:claim63 pred:sentiment ent:positive .
+ent:claim63 pred:evidence "The fight is Dead as Disco's finest feature" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Praise .
+ent:claim64 pred:about ent:rhythm-driven_approach .
+ent:claim64 pred:aspect ent:flow .
+ent:claim64 pred:sentiment ent:positive .
+ent:claim64 pred:evidence "creating an addictive flow state that you will find yourself in once you get the hang of it" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Praise .
+ent:claim65 pred:about ent:boss_fights .
+ent:claim65 pred:aspect ent:quality_when_functional .
+ent:claim65 pred:sentiment ent:positive .
+ent:claim65 pred:evidence "Boss fights are awesome when everything works" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Observation .
+ent:claim66 pred:about ent:Idol_boss_fights .
+ent:claim66 pred:aspect ent:mechanics .
+ent:claim66 pred:evidence "Each Idol has its own attack routines and stage stunts" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:Idol_boss_fights .
+ent:claim67 pred:aspect ent:player_requirement .
+ent:claim67 pred:evidence "players must be versatile and keep up with the music" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about ent:boss_fights .
+ent:claim68 pred:aspect ent:learning_patterns .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "Learning their counter windows and patterns makes bouts fascinating duels" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Critique .
+ent:claim69 pred:about ent:fighting_system .
+ent:claim69 pred:aspect ent:flaws .
+ent:claim69 pred:sentiment ent:negative .
+ent:claim69 pred:evidence "Still, the fighting system isn't flawless" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Critique .
+ent:claim70 pred:about ent:combat_balancing .
+ent:claim70 pred:aspect ent:potential .
+ent:claim70 pred:sentiment ent:negative .
+ent:claim70 pred:evidence "Some balancing flaws keep it from reaching its full potential" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Critique .
+ent:claim71 pred:about ent:boss_fights .
+ent:claim71 pred:aspect ent:duration .
+ent:claim71 pred:sentiment ent:negative .
+ent:claim71 pred:reason ent:enormous_health_pools .
+ent:claim71 pred:evidence "Some bosses drag out fights because they have enormous pools of life" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Observation .
+ent:claim72 pred:about ent:boss_health_pools .
+ent:claim72 pred:aspect ent:possible_design_reason .
+ent:claim72 pred:evidence "The developers probably did this so the music plays all the way through" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Critique .
+ent:claim73 pred:about ent:boss_encounters .
+ent:claim73 pred:aspect ent:pacing .
+ent:claim73 pred:sentiment ent:negative .
+ent:claim73 pred:evidence "Some encounters are paced in a weird way" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Critique .
+ent:claim74 pred:about ent:bosses .
+ent:claim74 pred:aspect ent:attack_waiting .
+ent:claim74 pred:sentiment ent:negative .
+ent:claim74 pred:evidence "some bosses may wait between attacks to listen for musical cues" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Critique .
+ent:claim75 pred:about ent:combat_flow .
+ent:claim75 pred:aspect ent:interruptions .
+ent:claim75 pred:sentiment ent:negative .
+ent:claim75 pred:evidence "Sometimes these parts delay or stop the flow" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Critique .
+ent:claim76 pred:about ent:Profit_combat .
+ent:claim76 pred:aspect ent:visual_readability .
+ent:claim76 pred:sentiment ent:negative .
+ent:claim76 pred:evidence "The combat with Profit can result in too many enemy hits because visual signals occur off-screen" .
+ent:article1 pred:claims ent:claim77 .
+ent:claim77 a ent:Critique .
+ent:claim77 pred:about ent:combos .
+ent:claim77 pred:aspect ent:feel .
+ent:claim77 pred:sentiment ent:negative .
+ent:claim77 pred:evidence "Combos are a pain in the ass" .
+ent:article1 pred:claims ent:claim78 .
+ent:claim78 a ent:Critique .
+ent:claim78 pred:about ent:cinematic_transitions_and_finishers .
+ent:claim78 pred:aspect ent:combo_continuity .
+ent:claim78 pred:sentiment ent:negative .
+ent:claim78 pred:evidence "Cinematic transitions or finishes can break up bouts, and combo streaks can be reset" .
+ent:article1 pred:claims ent:claim79 .
+ent:claim79 a ent:Critique .
+ent:claim79 pred:about ent:long_movements .
+ent:claim79 pred:aspect ent:player_control .
+ent:claim79 pred:sentiment ent:negative .
+ent:claim79 pred:evidence "players can lose combos or take damage while unable to control Charlie" .
+ent:article1 pred:claims ent:claim80 .
+ent:claim80 a ent:Critique .
+ent:claim80 pred:about ent:move_balance .
+ent:claim80 pred:aspect ent:dominant_strategies .
+ent:claim80 pred:sentiment ent:negative .
+ent:claim80 pred:evidence "some moves currently control the loop of the game" .
+ent:article1 pred:claims ent:claim81 .
+ent:claim81 a ent:Critique .
+ent:claim81 pred:about ent:windmill_attack .
+ent:claim81 pred:aspect ent:balance .
+ent:claim81 pred:sentiment ent:negative .
+ent:claim81 pred:evidence "the windmill attack builds up score increases and the Fever Rush meter so quickly" .
+ent:article1 pred:claims ent:claim82 .
+ent:claim82 a ent:Critique .
+ent:claim82 pred:about ent:dominant_moves .
+ent:claim82 pred:aspect ent:repetition .
+ent:claim82 pred:sentiment ent:negative .
+ent:claim82 pred:evidence "This permits the repetition of games rather than the invention of new ones" .
+ent:article1 pred:claims ent:claim83 .
+ent:claim83 a ent:Praise .
+ent:claim83 pred:about ent:Dead_as_Disco .
+ent:claim83 pred:aspect ent:foundation .
+ent:claim83 pred:sentiment ent:positive .
+ent:claim83 pred:evidence "The base is solid" .
+ent:article1 pred:claims ent:claim84 .
+ent:claim84 a ent:Observation .
+ent:claim84 pred:about ent:weak_parts .
+ent:claim84 pred:aspect ent:future_updates .
+ent:claim84 pred:evidence "any weak parts can be easily fixed in future updates" .
+ent:article1 pred:claims ent:claim85 .
+ent:claim85 a ent:Observation .
+ent:claim85 pred:about ent:fans .
+ent:claim85 pred:aspect ent:progression_role .
+ent:claim85 pred:evidence "Fans = money and experience" .
+ent:article1 pred:claims ent:claim86 .
+ent:claim86 a ent:Observation .
+ent:claim86 pred:about ent:fans .
+ent:claim86 pred:aspect ent:earning_methods .
+ent:claim86 pred:evidence "As players complete chores, high-score goals, and levels, they collect fans for the Encore hub" .
+ent:article1 pred:claims ent:claim87 .
+ent:claim87 a ent:MixedEvaluation .
+ent:claim87 pred:about ent:skill_tree .
+ent:claim87 pred:aspect ent:complexity .
+ent:claim87 pred:sentiment ent:mixed .
+ent:claim87 pred:evidence "The skill tree is basic but functional" .
+ent:article1 pred:claims ent:claim88 .
+ent:claim88 a ent:Observation .
+ent:claim88 pred:about ent:Charlie_Disco .
+ent:claim88 pred:aspect ent:upgrade_path .
+ent:claim88 pred:evidence "Charlie can unlock upgrades that improve his fighting, punching, and playstyle, eventually unlocking new moves" .
+ent:article1 pred:claims ent:claim89 .
+ent:claim89 a ent:MixedEvaluation .
+ent:claim89 pred:about ent:progression_system .
+ent:claim89 pred:aspect ent:depth .
+ent:claim89 pred:sentiment ent:mixed .
+ent:claim89 pred:evidence "The progression mechanism is limited compared to full RPGs, but it's enough to keep you progressing through stages and trying out different tactics" .
+ent:article1 pred:claims ent:claim90 .
+ent:claim90 a ent:Praise .
+ent:claim90 pred:about ent:Infinite_Disco_mode .
+ent:claim90 pred:aspect ent:challenge .
+ent:claim90 pred:sentiment ent:positive .
+ent:claim90 pred:evidence "The Infinite Disco mode adds extra pleasure to the game through challenges and the competitive nature of the rating system" .
+ent:article1 pred:claims ent:claim91 .
+ent:claim91 a ent:Observation .
+ent:claim91 pred:about ent:Infinite_Disco_mode .
+ent:claim91 pred:aspect ent:activities .
+ent:claim91 pred:evidence "Players can tackle score challenges, survival-style fights, and their own playlists" .
+ent:article1 pred:claims ent:claim92 .
+ent:claim92 a ent:Praise .
+ent:claim92 pred:about ent:level_replayability .
+ent:claim92 pred:aspect ent:improvement_incentive .
+ent:claim92 pred:sentiment ent:positive .
+ent:claim92 pred:evidence "Since levels can be played again on harder settings, there is always a reason to get better" .
+ent:article1 pred:claims ent:claim93 .
+ent:claim93 a ent:Praise .
+ent:claim93 pred:about ent:progression .
+ent:claim93 pred:aspect ent:grind .
+ent:claim93 pred:sentiment ent:positive .
+ent:claim93 pred:evidence "growth never feels too much like grinding" .
+ent:article1 pred:claims ent:claim94 .
+ent:claim94 a ent:Praise .
+ent:claim94 pred:about ent:main_loop .
+ent:claim94 pred:aspect ent:fun .
+ent:claim94 pred:sentiment ent:positive .
+ent:claim94 pred:evidence "the main loop of the game is already fun" .
+ent:article1 pred:claims ent:claim95 .
+ent:claim95 a ent:Observation .
+ent:claim95 pred:about ent:upgrades .
+ent:claim95 pred:aspect ent:combat_impact .
+ent:claim95 pred:evidence "The upgrades improve combat without totally changing it" .
+ent:article1 pred:claims ent:claim96 .
+ent:claim96 a ent:Praise .
+ent:claim96 pred:about ent:mastery .
+ent:claim96 pred:aspect ent:importance .
+ent:claim96 pred:sentiment ent:positive .
+ent:claim96 pred:evidence "mastery is still more important than stat boosts" .
+ent:article1 pred:claims ent:claim97 .
+ent:claim97 a ent:Praise .
+ent:claim97 pred:about ent:Dead_as_Disco .
+ent:claim97 pred:aspect ent:visuals .
+ent:claim97 pred:sentiment ent:positive .
+ent:claim97 pred:evidence "Dead as Disco is beautiful to look at" .
+ent:article1 pred:claims ent:claim98 .
+ent:claim98 a ent:Observation .
+ent:claim98 pred:about ent:art_style .
+ent:claim98 pred:aspect ent:elements .
+ent:claim98 pred:evidence "Comic book-inspired neon hues, over-the-top motions, and odd locales define the game's art style" .
+ent:article1 pred:claims ent:claim99 .
+ent:claim99 a ent:Praise .
+ent:claim99 pred:about ent:level_design .
+ent:claim99 pred:aspect ent:music_synchronization .
+ent:claim99 pred:sentiment ent:positive .
+ent:claim99 pred:evidence "Each level feels like it was created to complement the music as the songs progress" .
+ent:article1 pred:claims ent:claim100 .
+ent:claim100 a ent:Praise .
+ent:claim100 pred:about ent:stage_change_speed .
+ent:claim100 pred:aspect ent:quality .
+ent:claim100 pred:sentiment ent:positive .
+ent:claim100 pred:evidence "Stage change speed is one of the game's greatest features" .
+ent:article1 pred:claims ent:claim101 .
+ent:claim101 a ent:Praise .
+ent:claim101 pred:about ent:fights .
+ent:claim101 pred:aspect ent:music-video_feel .
+ent:claim101 pred:sentiment ent:positive .
+ent:claim101 pred:evidence "Fights feel like real-life music videos because the environment changes" .
+ent:article1 pred:claims ent:claim102 .
+ent:claim102 a ent:Observation .
+ent:claim102 pred:about ent:environment .
+ent:claim102 pred:aspect ent:transformation .
+ent:claim102 pred:evidence "Subway stations become fast-moving trains, colors explode on the screen, and lighting changes as the music plays" .
+ent:article1 pred:claims ent:claim103 .
+ent:claim103 a ent:Praise .
+ent:claim103 pred:about ent:character_designs .
+ent:claim103 pred:aspect ent:quality .
+ent:claim103 pred:sentiment ent:positive .
+ent:claim103 pred:evidence "Character designs are amazing" .
+ent:article1 pred:claims ent:claim104 .
+ent:claim104 a ent:Praise .
+ent:claim104 pred:about ent:Charlie_Disco .
+ent:claim104 pred:aspect ent:visual_personality .
+ent:claim104 pred:sentiment ent:positive .
+ent:claim104 pred:evidence "With his extravagant dance skills, cheeky attitudes, and silky glides, Charlie Disco has plenty of personality" .
+ent:article1 pred:claims ent:claim105 .
+ent:claim105 a ent:Praise .
+ent:claim105 pred:about ent:Idols .
+ent:claim105 pred:aspect ent:design .
+ent:claim105 pred:sentiment ent:positive .
+ent:claim105 pred:evidence "The Idols' odd, dramatic forms match the game's over-the-top tone" .
+ent:article1 pred:claims ent:claim106 .
+ent:claim106 a ent:Praise .
+ent:claim106 pred:about ent:Dead_as_Disco .
+ent:claim106 pred:aspect ent:Steam_Deck_performance .
+ent:claim106 pred:sentiment ent:positive .
+ent:claim106 pred:evidence "the game performs well on small devices like the Steam Deck" .
+ent:article1 pred:claims ent:claim107 .
+ent:claim107 a ent:Observation .
+ent:claim107 pred:about ent:technical_issues .
+ent:claim107 pred:aspect ent:presentation_impact .
+ent:claim107 pred:evidence "Crashing and screen tearing don't detract from the presentation" .
+ent:article1 pred:claims ent:claim108 .
+ent:claim108 a ent:Praise .
+ent:claim108 pred:about ent:music .
+ent:claim108 pred:aspect ent:quality .
+ent:claim108 pred:sentiment ent:positive .
+ent:claim108 pred:evidence "Music is crucial in rhythm-action games, and Dead as Disco delivers" .
+ent:article1 pred:claims ent:claim109 .
+ent:claim109 a ent:Observation .
+ent:claim109 pred:about ent:game_music .
+ent:claim109 pred:aspect ent:genres .
+ent:claim109 pred:evidence "Game music is a dynamic combination of pop, synthwave, hip-hop, and metal" .
+ent:article1 pred:claims ent:claim110 .
+ent:claim110 a ent:Praise .
+ent:claim110 pred:about ent:music .
+ent:claim110 pred:aspect ent:fit_with_combat_and_stages .
+ent:claim110 pred:sentiment ent:positive .
+ent:claim110 pred:evidence "Each tune seems tailored to the combat and stage design" .
+ent:article1 pred:claims ent:claim111 .
+ent:claim111 a ent:Praise .
+ent:claim111 pred:about ent:sound .
+ent:claim111 pred:aspect ent:quality .
+ent:claim111 pred:sentiment ent:positive .
+ent:claim111 pred:evidence "The sound is also great" .
+ent:article1 pred:claims ent:claim112 .
+ent:claim112 a ent:Praise .
+ent:claim112 pred:about ent:audio_feedback .
+ent:claim112 pred:aspect ent:strikes .
+ent:claim112 pred:sentiment ent:positive .
+ent:claim112 pred:evidence "When strikes hit, significant audio feedback is given" .
+ent:article1 pred:claims ent:claim113 .
+ent:claim113 a ent:Observation .
+ent:claim113 pred:about ent:Charlie_Disco_hits .
+ent:claim113 pred:aspect ent:music_integration .
+ent:claim113 pred:evidence "Charlie's hits sound like percussion instruments added to the song" .
+ent:article1 pred:claims ent:claim114 .
+ent:claim114 a ent:Praise .
+ent:claim114 pred:about ent:voice_acting .
+ent:claim114 pred:aspect ent:quality .
+ent:claim114 pred:sentiment ent:positive .
+ent:claim114 pred:evidence "Praise the voice acting, too" .
+ent:article1 pred:claims ent:claim115 .
+ent:claim115 a ent:Observation .
+ent:claim115 pred:about ent:characters .
+ent:claim115 pred:aspect ent:voice_acting .
+ent:claim115 pred:evidence "most characters' full voices" .
+ent:article1 pred:claims ent:claim116 .
+ent:claim116 a ent:Praise .
+ent:claim116 pred:about ent:voice_performances .
+ent:claim116 pred:aspect ent:tone_match .
+ent:claim116 pred:sentiment ent:positive .
+ent:claim116 pred:evidence "The players know what kind of over-the-top enthusiasm the game wants" .
+ent:article1 pred:claims ent:claim117 .
+ent:claim117 a ent:Praise .
+ent:claim117 pred:about ent:Dead_as_Disco .
+ent:claim117 pred:aspect ent:genre_standing .
+ent:claim117 pred:sentiment ent:positive .
+ent:claim117 pred:evidence "Dead as Disco is one of the best independent rhythm-action games recently" .
+ent:article1 pred:claims ent:claim118 .
+ent:claim118 a ent:Praise .
+ent:claim118 pred:about ent:Dead_as_Disco .
+ent:claim118 pred:aspect ent:foundation .
+ent:claim118 pred:sentiment ent:positive .
+ent:claim118 pred:evidence "Despite being unfinished, the game features a solid foundation" .
+ent:article1 pred:claims ent:claim119 .
+ent:claim119 a ent:Praise .
+ent:claim119 pred:about ent:action .
+ent:claim119 pred:aspect ent:excitement .
+ent:claim119 pred:sentiment ent:positive .
+ent:claim119 pred:evidence "thrilling action" .
+ent:article1 pred:claims ent:claim120 .
+ent:claim120 a ent:Praise .
+ent:claim120 pred:about ent:visuals .
+ent:claim120 pred:aspect ent:quality .
+ent:claim120 pred:sentiment ent:positive .
+ent:claim120 pred:evidence "breathtaking visuals" .
+ent:article1 pred:claims ent:claim121 .
+ent:claim121 a ent:Praise .
+ent:claim121 pred:about ent:gameplay_cycle .
+ent:claim121 pred:aspect ent:music-driven_loop .
+ent:claim121 pred:sentiment ent:positive .
+ent:claim121 pred:evidence "an addictive music-driven gameplay cycle" .
+ent:article1 pred:claims ent:claim122 .
+ent:claim122 a ent:Praise .
+ent:claim122 pred:about ent:Dead_as_Disco .
+ent:claim122 pred:aspect ent:personality .
+ent:claim122 pred:sentiment ent:positive .
+ent:claim122 pred:evidence "It has a unique personality that sets it apart from other rhythm games" .
+ent:article1 pred:claims ent:claim123 .
+ent:claim123 a ent:Praise .
+ent:claim123 pred:about ent:Dead_as_Disco .
+ent:claim123 pred:aspect ent:player_expression .
+ent:claim123 pred:sentiment ent:positive .
+ent:claim123 pred:evidence "player expression through custom music" .
+ent:article1 pred:claims ent:claim124 .
+ent:claim124 a ent:Critique .
+ent:claim124 pred:about ent:Dead_as_Disco .
+ent:claim124 pred:aspect ent:overall_polish .
+ent:claim124 pred:sentiment ent:negative .
+ent:claim124 pred:evidence "It is not a perfect experience" .
+ent:article1 pred:claims ent:claim125 .
+ent:claim125 a ent:Critique .
+ent:claim125 pred:about ent:story .
+ent:claim125 pred:aspect ent:pacing .
+ent:claim125 pred:sentiment ent:negative .
+ent:claim125 pred:evidence "The story can move at a sluggish pace" .
+ent:article1 pred:claims ent:claim126 .
+ent:claim126 a ent:Critique .
+ent:claim126 pred:about ent:boss_fights .
+ent:claim126 pred:aspect ent:pacing .
+ent:claim126 pred:sentiment ent:negative .
+ent:claim126 pred:evidence "boss fights can drag on" .
+ent:article1 pred:claims ent:claim127 .
+ent:claim127 a ent:Critique .
+ent:claim127 pred:about ent:balance_issues .
+ent:claim127 pred:aspect ent:smoothness .
+ent:claim127 pred:sentiment ent:negative .
+ent:claim127 pred:evidence "there are some balance issues that make gameplay less smooth than it should be" .
+ent:article1 pred:claims ent:claim128 .
+ent:claim128 a ent:Praise .
+ent:claim128 pred:about ent:Dead_as_Disco .
+ent:claim128 pred:aspect ent:energy_and_creativity .
+ent:claim128 pred:sentiment ent:positive .
+ent:claim128 pred:evidence "how much energy and creativity are on show" .
+ent:article1 pred:claims ent:claim129 .
+ent:claim129 a ent:Praise .
+ent:claim129 pred:about ent:Dead_as_Disco .
+ent:claim129 pred:aspect ent:design_philosophy .
+ent:claim129 pred:sentiment ent:positive .
+ent:claim129 pred:evidence "making players feel good is just as important as playing perfectly" .
+ent:article1 pred:claims ent:claim130 .
+ent:claim130 a ent:Praise .
+ent:claim130 pred:about ent:flow_state .
+ent:claim130 pred:aspect ent:player_feeling .
+ent:claim130 pred:sentiment ent:positive .
+ent:claim130 pred:evidence "every successful combo, perfectly timed dodge, and powerful finisher adds to a state that feels great from beginning to end" .
+ent:article1 pred:claims ent:claim131 .
+ent:claim131 a ent:Observation .
+ent:claim131 pred:about ent:Dead_as_Disco .
+ent:claim131 pred:aspect ent:potential .
+ent:claim131 pred:evidence "Dead as Disco has a lot of potential to be one of the best independent action games of its age" .
+ent:article1 pred:claims ent:claim132 .
+ent:claim132 a ent:Observation .
+ent:claim132 pred:about ent:Brain_Jar_Games .
+ent:claim132 pred:aspect ent:needed_future_work .
+ent:claim132 pred:evidence "if Brain Jar Games can keep working to make it more balanced, expand the story, and add multiplayer and customization features planned for the full release" .

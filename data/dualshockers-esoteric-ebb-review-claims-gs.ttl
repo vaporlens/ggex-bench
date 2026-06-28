@@ -1,0 +1,863 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Esoteric_Ebb .
+ent:article1 pred:reviewer ent:Shane_Limbaugh .
+ent:article1 pred:publicationDate "2026-03-02" .
+ent:article1 pred:publicationTime "9:00 AM EST" .
+ent:article1 pred:title "Esoteric Ebb Review: A Weirdly Wonderful Journey" .
+ent:article1 pred:hasSection ent:A_Weirdly_Beautiful_Game .
+ent:article1 pred:hasImageCaption ent:Esoteric_Ebb_Review_Level_2_Cleric .
+ent:Esoteric_Ebb a ent:CRPG .
+ent:Esoteric_Ebb pred:releaseStatus ent:new .
+ent:Esoteric_Ebb pred:developer ent:Christopher_Bodegard .
+ent:Esoteric_Ebb pred:publisher ent:Raw_Fury .
+ent:Esoteric_Ebb pred:basedOn ent:Dungeons_and_Dragons .
+ent:Esoteric_Ebb pred:inspiredBy ent:TTRPG .
+ent:Esoteric_Ebb pred:hasProtagonist ent:Cleric .
+ent:Esoteric_Ebb pred:hasPlayableCharacter ent:Cleric .
+ent:Esoteric_Ebb pred:playerControls ent:Cleric .
+ent:Esoteric_Ebb pred:allowsControlOver ent:where_player_goes .
+ent:Esoteric_Ebb pred:allowsControlOver ent:what_player_does .
+ent:Esoteric_Ebb pred:hasCompanion ent:Snell .
+ent:Esoteric_Ebb pred:hasCharacter ent:Visken .
+ent:Esoteric_Ebb pred:hasCharacter ent:Lady_Sageleaf .
+ent:Esoteric_Ebb pred:hasLocation ent:Tolstad .
+ent:Esoteric_Ebb pred:hasLocation ent:Tea_Shop .
+ent:Esoteric_Ebb pred:hasLocation ent:dungeon_below_the_city .
+ent:Esoteric_Ebb pred:hasLocation ent:seedy_underbelly_of_the_town .
+ent:Esoteric_Ebb pred:hasObject ent:Pillar_of_Jor .
+ent:Esoteric_Ebb pred:hasCreature ent:giant_seagull .
+ent:Esoteric_Ebb pred:hasFaction ent:political_factions .
+ent:Esoteric_Ebb pred:hasEvent ent:election .
+ent:Esoteric_Ebb pred:hasQuest ent:main_story_quest .
+ent:Esoteric_Ebb pred:hasQuest ent:Tea_Shop_mystery .
+ent:Esoteric_Ebb pred:hasQuest ent:political_mystery .
+ent:Esoteric_Ebb pred:hasSystem ent:text-based_interactions .
+ent:Esoteric_Ebb pred:hasSystem ent:long_conversations .
+ent:Esoteric_Ebb pred:hasSystem ent:ability_voices .
+ent:Esoteric_Ebb pred:hasNarrativeDevice ent:voices_in_your_head .
+ent:Esoteric_Ebb pred:hasSystem ent:skill_checks .
+ent:Esoteric_Ebb pred:hasSystem ent:difficulty_class .
+ent:Esoteric_Ebb pred:hasSystem ent:ability_point_distribution .
+ent:Esoteric_Ebb pred:hasSystem ent:leveling .
+ent:Esoteric_Ebb pred:hasSystem ent:time_system .
+ent:Esoteric_Ebb pred:hasSystem ent:choice_consequences .
+ent:Esoteric_Ebb pred:hasSystem ent:stat-improving_equipment .
+ent:Esoteric_Ebb pred:hasSystem ent:combat .
+ent:Esoteric_Ebb pred:hasSystem ent:initiative_rolls .
+ent:Esoteric_Ebb pred:hasSystem ent:dice_rolls .
+ent:Esoteric_Ebb pred:hasSystem ent:difficulty_class_reduction .
+ent:Esoteric_Ebb pred:hasSystem ent:spellcasting .
+ent:Esoteric_Ebb pred:hasSystem ent:political_ideology_system .
+ent:Esoteric_Ebb pred:hasChoice ent:apolitical_choice .
+ent:Esoteric_Ebb pred:hasChoice ent:ignore_politics .
+ent:Esoteric_Ebb pred:hasChoice ent:helping_characters .
+ent:Esoteric_Ebb pred:hasChoice ent:talking_order .
+ent:Esoteric_Ebb pred:hasChoice ent:question_order .
+ent:Esoteric_Ebb pred:hasMechanic ent:dialogue_choices .
+ent:Esoteric_Ebb pred:hasMechanic ent:travel_choices .
+ent:Esoteric_Ebb pred:hasMechanic ent:conversation_choices .
+ent:Esoteric_Ebb pred:hasMechanic ent:successful_rolls .
+ent:Esoteric_Ebb pred:hasMechanic ent:failed_rolls .
+ent:Esoteric_Ebb pred:hasMechanic ent:item_equipment .
+ent:Esoteric_Ebb pred:hasMechanic ent:stat_bonuses .
+ent:Esoteric_Ebb pred:hasMechanic ent:special_item_effects .
+ent:Esoteric_Ebb pred:hasMechanic ent:door_punching .
+ent:Esoteric_Ebb pred:hasMechanic ent:asking_questions .
+ent:Esoteric_Ebb pred:hasMechanic ent:surprise_rounds .
+ent:Esoteric_Ebb pred:hasSpell ent:Cure_Wounds .
+ent:Esoteric_Ebb pred:hasItem ent:helmet .
+ent:Esoteric_Ebb pred:hasItem ent:basic_items .
+ent:Esoteric_Ebb pred:hasAbility ent:Strength .
+ent:Esoteric_Ebb pred:hasAbility ent:Dexterity .
+ent:Esoteric_Ebb pred:hasAbility ent:Constitution .
+ent:Esoteric_Ebb pred:hasAbility ent:Intelligence .
+ent:Esoteric_Ebb pred:hasAbility ent:Wisdom .
+ent:Esoteric_Ebb pred:hasAbility ent:Charisma .
+ent:Esoteric_Ebb pred:hasArtStyle <https://game-kg.local/entity/2D_conversation_sprites> .
+ent:Esoteric_Ebb pred:hasArtStyle <https://game-kg.local/entity/3D_models> .
+ent:Esoteric_Ebb pred:hasArtStyle ent:old_school_computer_game_style .
+ent:Esoteric_Ebb pred:hasArtStyle ent:blocky_visuals .
+ent:Esoteric_Ebb pred:hasEnvironmentFeature ent:tinges_of_color .
+ent:Esoteric_Ebb pred:hasEnvironmentFeature ent:eye-catching_objects .
+ent:Esoteric_Ebb pred:hasEnvironmentFeature ent:creepy_underground_places .
+ent:Esoteric_Ebb pred:hasSettingTone ent:political_nightmarescape .
+ent:Esoteric_Ebb pred:hasSettingTone ent:not_high_fantasy .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:deep_lore .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:branching_story .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:humorous_politics .
+ent:Esoteric_Ebb pred:hasNarrativeStyle ent:political_criticism .
+ent:Esoteric_Ebb pred:hasTimeLimitDays "5" .
+ent:Esoteric_Ebb pred:estimatedDurationUnderHours "10" .
+ent:Esoteric_Ebb pred:replayRouteCountLowerBound "10" .
+ent:Esoteric_Ebb pred:comparedTo <https://game-kg.local/entity/Baldur's_Gate_3> .
+ent:Esoteric_Ebb pred:comparedTo ent:Dungeons_and_Dragons .
+ent:Esoteric_Ebb pred:comparedTo ent:TTRPG .
+ent:Christopher_Bodegard a ent:Developer .
+ent:Christopher_Bodegard pred:alsoWrittenAs "Christopher Bodegård" .
+ent:Christopher_Bodegard pred:developerOf ent:Esoteric_Ebb .
+ent:Raw_Fury a ent:Publisher .
+ent:Raw_Fury pred:publisherOf ent:Esoteric_Ebb .
+ent:Raw_Fury pred:publisherOf ent:Routine .
+ent:Raw_Fury pred:publisherOf ent:Blue_Prince .
+ent:Routine a ent:Game .
+ent:Blue_Prince a ent:Game .
+<https://game-kg.local/entity/Baldur's_Gate_3> a ent:CRPG .
+ent:Dungeons_and_Dragons a ent:TabletopRolePlayingGame .
+ent:regular_DnD a ent:TabletopRolePlayingGame .
+ent:TTRPG a ent:TabletopRolePlayingGame .
+ent:DM a ent:TabletopRolePlayingGameRole .
+ent:Cleric a ent:CharacterClass .
+ent:Cleric pred:startsAtLevel "1" .
+ent:Cleric pred:startsWithout ent:gear .
+ent:Cleric pred:startsWithout ent:spells .
+ent:Cleric pred:startsWith ent:basic_items .
+ent:Cleric pred:startsWith ent:helmet .
+ent:Cleric pred:startsWith ent:Cure_Wounds .
+ent:Cleric pred:canChangeSubtypeBy ent:ability_point_distribution .
+ent:Cleric pred:canBeBuiltFor ent:strength .
+ent:Cleric pred:canBeBuiltFor ent:intelligence .
+ent:Cleric pred:canPunchDown ent:doors .
+ent:Cleric pred:hasGoal ent:discover_what_happened_to_the_Cleric .
+ent:Cleric pred:hasGoal ent:solve_Tea_Shop_explosion .
+ent:Cleric pred:hasBosses <https://game-kg.local/entity/Cleric's_bosses> .
+<https://game-kg.local/entity/Cleric's_bosses> a ent:AuthorityGroup .
+<https://game-kg.local/entity/Cleric's_bosses> pred:wantSolved ent:Tea_Shop_mystery .
+<https://game-kg.local/entity/Cleric's_bosses> pred:wantSweptUnderRug ent:Tea_Shop_mystery .
+<https://game-kg.local/entity/Cleric's_bosses> pred:motivation ent:keep_things_running_smoothly .
+ent:Cure_Wounds a ent:Spell .
+ent:Snell a ent:Character .
+ent:Snell pred:species ent:goblin .
+ent:Snell pred:role ent:companion .
+ent:Snell pred:characterTrait ent:competent .
+ent:Snell pred:characterTrait ent:confident .
+ent:Visken a ent:Character .
+ent:Visken pred:characterTrait ent:off-putting .
+ent:Lady_Sageleaf a ent:Character .
+ent:Lady_Sageleaf pred:resembles ent:goblin .
+ent:Lady_Sageleaf pred:characterTrait ent:weird .
+ent:Tolstad a ent:Town .
+ent:Tolstad pred:hasLocation ent:Tea_Shop .
+ent:Tolstad pred:hasLocation ent:dungeon_below_the_city .
+ent:Tolstad pred:hasArea ent:seedy_underbelly_of_the_town .
+ent:Tolstad pred:hasEvent ent:election .
+ent:Tea_Shop a ent:Location .
+ent:Tea_Shop pred:locatedIn ent:Tolstad .
+ent:Tea_Shop pred:event ent:explosion .
+ent:Tea_Shop_mystery a ent:Mystery .
+ent:Tea_Shop_mystery pred:about ent:Tea_Shop_explosion .
+ent:Tea_Shop_mystery pred:involves ent:political_factions .
+ent:election a ent:Event .
+ent:election pred:locatedIn ent:Tolstad .
+ent:election pred:timeLimitDays "5" .
+ent:election pred:influences ent:story .
+ent:election pred:notMainQuest ent:true .
+ent:political_factions a ent:FactionGroup .
+ent:political_factions pred:hateEachOtherFor ent:inane_reasons .
+ent:political_factions pred:involvedIn ent:Tea_Shop_mystery .
+ent:political_factions pred:represent ent:political_ideology .
+ent:ability_voices a ent:System .
+ent:ability_voices pred:representedBy ent:Strength .
+ent:ability_voices pred:representedBy ent:Dexterity .
+ent:ability_voices pred:representedBy ent:Constitution .
+ent:ability_voices pred:representedBy ent:Intelligence .
+ent:ability_voices pred:representedBy ent:Wisdom .
+ent:ability_voices pred:representedBy ent:Charisma .
+ent:ability_voices pred:provide ent:extra_information .
+ent:ability_voices pred:commentOn ent:player_actions .
+ent:ability_voices pred:commentOn ent:conversation_partners .
+ent:ability_voices pred:require ent:skill_checks .
+ent:ability_voices pred:narratorReliability ent:untrustworthy .
+ent:voices_in_your_head a ent:NarrativeDevice .
+ent:voices_in_your_head pred:sameAs ent:ability_voices .
+ent:Strength a ent:StatAbility .
+ent:Dexterity a ent:StatAbility .
+ent:Constitution a ent:StatAbility .
+ent:Intelligence a ent:StatAbility .
+ent:Wisdom a ent:StatAbility .
+ent:Charisma a ent:StatAbility .
+ent:StatAbility pred:represents ent:political_ideology .
+ent:political_ideology pred:filteredThrough ent:world_of_Esoteric_Ebb .
+ent:political_ideology pred:madeEasierToSwallowBy ent:world_of_Esoteric_Ebb .
+ent:tomato_cheat_sheet a ent:Reference .
+ent:tomato_cheat_sheet pred:knownBy ent:people_of_Esoteric_Ebb_world .
+ent:people_of_Esoteric_Ebb_world a ent:WorldInhabitants .
+ent:people_of_Esoteric_Ebb_world pred:know ent:tomato_cheat_sheet .
+ent:time_system a ent:System .
+ent:time_system pred:advancesDuring ent:all_player_actions .
+ent:time_system pred:advancesDuring ent:standing_around .
+ent:time_system pred:creates ent:tension .
+ent:first_day a ent:TimePeriod .
+ent:first_day pred:followedBy ent:Tea_Shop_mystery_escalation .
+ent:combat a ent:System .
+ent:combat pred:uses ent:initiative_rolls .
+ent:combat pred:uses ent:dice_rolls .
+ent:combat pred:uses ent:difficulty_class .
+ent:combat pred:uses ent:skill_checks .
+ent:combat pred:uses ent:spellcasting .
+ent:combat pred:hasTurnAction ent:asking_questions .
+ent:combat pred:hasTurnAction ent:casting_spells .
+ent:combat pred:lacks ent:positioning .
+ent:combat pred:lacks ent:setups .
+ent:combat pred:lacks ent:battlefield_manipulation .
+ent:combat pred:lacks ent:tactile_control .
+ent:combat pred:takesControlFrom ent:players .
+ent:combat pred:hasGoal ent:survival .
+ent:combat pred:comparedTo ent:TTRPG_combat .
+ent:combat pred:comparedTo ent:conversation_with_DM .
+ent:combat pred:affectedBy ent:dice_gods .
+ent:dice_gods a ent:RandomnessMetaphor .
+ent:hidden_enemy a ent:Enemy .
+ent:hidden_enemy pred:canAmbush ent:Cleric .
+ent:hidden_enemy pred:canGet ent:surprise_round .
+ent:hidden_enemy pred:canGrab ent:Cleric .
+ent:hidden_enemy pred:deals ent:significant_damage .
+ent:surprise_round a ent:CombatEvent .
+ent:difficulty_class_reduction a ent:Mechanic .
+ent:difficulty_class_reduction pred:performedBy ent:asking_questions .
+ent:difficulty_class_reduction pred:canOccurOn ent:next_round .
+ent:failed_rolls pred:canLeadTo ent:difficulty_class_reduction .
+ent:stat-improving_equipment a ent:System .
+ent:stat-improving_equipment pred:grants ent:bonus_points .
+ent:stat-improving_equipment pred:grants ent:special_effects .
+ent:stat-improving_equipment pred:canImprove ent:build .
+ent:stat-improving_equipment pred:canWeaken ent:build .
+<https://game-kg.local/entity/2D_conversation_sprites> a ent:ArtAsset .
+<https://game-kg.local/entity/2D_conversation_sprites> pred:usedFor ent:conversations .
+<https://game-kg.local/entity/2D_conversation_sprites> pred:provideMoreDetailThan <https://game-kg.local/entity/3D_models> .
+<https://game-kg.local/entity/3D_models> a ent:ArtAsset .
+<https://game-kg.local/entity/3D_models> pred:presentDuring ent:conversations .
+ent:actual_models pred:sameAs <https://game-kg.local/entity/3D_models> .
+ent:Pillar_of_Jor a ent:Object .
+ent:Pillar_of_Jor pred:state ent:broken .
+ent:giant_seagull a ent:Creature .
+ent:tinges_of_color a ent:EnvironmentFeature .
+ent:eye-catching_objects a ent:EnvironmentFeature .
+ent:creepy_underground_places a ent:EnvironmentFeature .
+ent:conversation_with_DM a ent:Comparison .
+ent:conversation_with_DM pred:involves ent:DM .
+ent:A_Weirdly_Beautiful_Game a ent:ArticleSection .
+ent:A_Weirdly_Beautiful_Game pred:about ent:art_style .
+ent:Esoteric_Ebb_Review_Level_2_Cleric a ent:ImageCaption .
+ent:Esoteric_Ebb_Review_Level_2_Cleric pred:depicts ent:level_2_Cleric .
+ent:level_2_Cleric a ent:ImageSubject .
+ent:level_2_Cleric pred:characterClass ent:Cleric .
+ent:level_2_Cleric pred:level "2" .
+ent:loot_goblin a ent:PlayerBehavior .
+ent:path_of_least_resistance a ent:CompletionPath .
+ent:apolitical_choice a ent:Choice .
+ent:apolitical_choice pred:honoredBy ent:Esoteric_Ebb .
+ent:ending a ent:StoryOutcome .
+ent:world_of_Esoteric_Ebb a ent:GameWorld .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Praise .
+ent:claim1 pred:about ent:Esoteric_Ebb .
+ent:claim1 pred:aspect ent:overall_experience .
+ent:claim1 pred:sentiment ent:positive .
+ent:claim1 pred:evidence "A Weirdly Wonderful Journey" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about ent:Esoteric_Ebb .
+ent:claim2 pred:aspect ent:genre .
+ent:claim2 pred:evidence "Esoteric Ebb is a super weird, new CRPG" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Praise .
+ent:claim3 pred:about ent:Esoteric_Ebb .
+ent:claim3 pred:aspect ent:freshness .
+ent:claim3 pred:sentiment ent:positive .
+ent:claim3 pred:evidence "looks to really shake up the scene with some fresh ideas" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:Esoteric_Ebb .
+ent:claim4 pred:aspect ent:freedom_and_choice .
+ent:claim4 pred:comparedTo <https://game-kg.local/entity/Baldur's_Gate_3> .
+ent:claim4 pred:evidence "it's reminiscent of Baldur's Gate 3 with the amount of freedom and choice there is in terms of the story" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Observation .
+ent:claim5 pred:about ent:Esoteric_Ebb .
+ent:claim5 pred:aspect ent:weirdness .
+ent:claim5 pred:evidence "There's no denying how odd this game is" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Praise .
+ent:claim6 pred:about ent:Esoteric_Ebb .
+ent:claim6 pred:aspect ent:overall_quality .
+ent:claim6 pred:sentiment ent:positive .
+ent:claim6 pred:evidence "despite that, it's still a very solid experience" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Observation .
+ent:claim7 pred:about ent:Christopher_Bodegard .
+ent:claim7 pred:aspect ent:creative_intent .
+ent:claim7 pred:evidence "I started to see what the developer Christopher Bodegard was going for" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:Raw_Fury .
+ent:claim8 pred:aspect ent:publisher_support .
+ent:claim8 pred:evidence "Raw Fury ... also saw their vision and decided it needed to be made a reality" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Critique .
+ent:claim9 pred:about ent:Esoteric_Ebb .
+ent:claim9 pred:aspect ent:polish .
+ent:claim9 pred:sentiment ent:negative .
+ent:claim9 pred:evidence "The game isn't perfect" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Praise .
+ent:claim10 pred:about ent:Esoteric_Ebb .
+ent:claim10 pred:aspect ent:interesting_design .
+ent:claim10 pred:sentiment ent:positive .
+ent:claim10 pred:evidence "it is incredibly interesting" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Praise .
+ent:claim11 pred:about ent:lore .
+ent:claim11 pred:aspect ent:depth .
+ent:claim11 pred:sentiment ent:positive .
+ent:claim11 pred:evidence "with a lot of deep lore" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Praise .
+ent:claim12 pred:about ent:story .
+ent:claim12 pred:aspect ent:choice_volume .
+ent:claim12 pred:sentiment ent:positive .
+ent:claim12 pred:evidence "a story that has tons of options for how you handle almost every situation" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:Esoteric_Ebb .
+ent:claim13 pred:aspect ent:rules_inspiration .
+ent:claim13 pred:comparedTo ent:Dungeons_and_Dragons .
+ent:claim13 pred:evidence "It's based on Dungeons and Dragons obviously" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:Esoteric_Ebb .
+ent:claim14 pred:aspect ent:play_feel .
+ent:claim14 pred:comparedTo ent:TTRPG .
+ent:claim14 pred:evidence "it sort of feels like sitting down to play a TTRPG with just you and the DM" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:Esoteric_Ebb .
+ent:claim15 pred:aspect ent:CRPG_structure .
+ent:claim15 pred:evidence "This CRPG is a bit different from most others you've probably played" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Observation .
+ent:claim16 pred:about ent:Esoteric_Ebb .
+ent:claim16 pred:aspect ent:text_basis .
+ent:claim16 pred:evidence "the game is almost entirely text-based" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:text-based_interactions .
+ent:claim17 pred:aspect ent:interaction_structure .
+ent:claim17 pred:evidence "every interaction will turn into a decently long conversation between you and the voices in your head" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:ability_voices .
+ent:claim18 pred:aspect ent:stat_representation .
+ent:claim18 pred:evidence "Each voice represents one of your abilities: Strength, Dexterity, Constitution, Intelligence, Wisdom, and Charisma" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Observation .
+ent:claim19 pred:about ent:ability_voices .
+ent:claim19 pred:aspect ent:information_delivery .
+ent:claim19 pred:evidence "They'll pretty much always have something to say and will provide you with extra information" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Observation .
+ent:claim20 pred:about ent:ability_voices .
+ent:claim20 pred:aspect ent:skill_checks .
+ent:claim20 pred:evidence "you'll almost always have to pass some kind of skill check" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:player_class .
+ent:claim21 pred:aspect ent:class_restriction .
+ent:claim21 pred:evidence "You don't have any say in your class since you're playing as a Cleric" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Observation .
+ent:claim22 pred:about ent:Cleric .
+ent:claim22 pred:aspect ent:build_customization .
+ent:claim22 pred:evidence "you can change what kind of Cleric you are by distributing your ability points however you'd like" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Praise .
+ent:claim23 pred:about ent:build_customization .
+ent:claim23 pred:aspect ent:choice_volume .
+ent:claim23 pred:sentiment ent:positive .
+ent:claim23 pred:evidence "There are plenty of choices there" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Praise .
+ent:claim24 pred:about ent:Esoteric_Ebb .
+ent:claim24 pred:aspect ent:forgiveness .
+ent:claim24 pred:sentiment ent:positive .
+ent:claim24 pred:evidence "the game is fairly forgiving in providing lots of paths to completion" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Observation .
+ent:claim25 pred:about ent:opening_setup .
+ent:claim25 pred:aspect ent:starting_state .
+ent:claim25 pred:evidence "the game starts with you waking up as a level one Cleric who has lost all of their gear and spells" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Observation .
+ent:claim26 pred:about ent:opening_inventory .
+ent:claim26 pred:aspect ent:starting_equipment .
+ent:claim26 pred:evidence "leaving you with only the most basic items, your helmet, and the Cure Wounds spell" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Observation .
+ent:claim27 pred:about ent:Cleric .
+ent:claim27 pred:aspect ent:goal .
+ent:claim27 pred:evidence "Your goal isn't to just figure out what happened to you, but to figure out what happened to the Tea Shop in Tolstad" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Observation .
+ent:claim28 pred:about ent:Tea_Shop .
+ent:claim28 pred:aspect ent:inciting_incident .
+ent:claim28 pred:evidence "the Tea Shop in Tolstad that was apparently blown up" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:world .
+ent:claim29 pred:aspect ent:fantasy_tone .
+ent:claim29 pred:evidence "the world you inhabit isn't a particularly high fantasy game" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Observation .
+ent:claim30 pred:about ent:world .
+ent:claim30 pred:aspect ent:political_setting .
+ent:claim30 pred:evidence "the world is instead a political nightmarescape" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Observation .
+ent:claim31 pred:about ent:NPCs .
+ent:claim31 pred:aspect ent:motivations .
+ent:claim31 pred:evidence "filled with people who have their own agendas" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Observation .
+ent:claim32 pred:about ent:political_factions .
+ent:claim32 pred:aspect ent:conflict .
+ent:claim32 pred:evidence "factions who all seem to hate each other for inane reasons" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Praise .
+ent:claim33 pred:about ent:art_style .
+ent:claim33 pred:aspect ent:fit .
+ent:claim33 pred:sentiment ent:positive .
+ent:claim33 pred:evidence "it fits the game incredibly well" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:MixedEvaluation .
+ent:claim34 pred:about ent:art_style .
+ent:claim34 pred:aspect ent:visual_quality .
+ent:claim34 pred:sentiment ent:mixed .
+ent:claim34 pred:evidence "It's a little rough, but colorful in a way that isn't simply bright" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Observation .
+ent:claim35 pred:about ent:art_style .
+ent:claim35 pred:aspect ent:retro_resemblance .
+ent:claim35 pred:evidence "It's reminiscent of the old school computer games where things were a bit more blocky" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Praise .
+ent:claim36 pred:about ent:art_style .
+ent:claim36 pred:aspect ent:definition .
+ent:claim36 pred:sentiment ent:positive .
+ent:claim36 pred:evidence "it's fairly sharp and defined" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Praise .
+ent:claim37 pred:about <https://game-kg.local/entity/2D_conversation_sprites> .
+ent:claim37 pred:aspect ent:detail .
+ent:claim37 pred:sentiment ent:positive .
+ent:claim37 pred:evidence "the 2D sprites actually provide a lot more detail than the 3D models" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Praise .
+ent:claim38 pred:about <https://game-kg.local/entity/3D_models> .
+ent:claim38 pred:aspect ent:quality .
+ent:claim38 pred:sentiment ent:positive .
+ent:claim38 pred:evidence "not that the 3D models are bad either" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Praise .
+ent:claim39 pred:about <https://game-kg.local/entity/2D_conversation_sprites> .
+ent:claim39 pred:aspect ent:characterization .
+ent:claim39 pred:sentiment ent:positive .
+ent:claim39 pred:evidence "They do a good job of portraying not just how the characters look, but their overall personality" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Observation .
+ent:claim40 pred:about ent:Snell .
+ent:claim40 pred:aspect ent:personality_depiction .
+ent:claim40 pred:evidence "Snell looks competent and confident in himself" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Observation .
+ent:claim41 pred:about ent:Visken .
+ent:claim41 pred:aspect ent:personality_depiction .
+ent:claim41 pred:evidence "Visken looks almost normal, but the more you look, the more off-putting he is" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:Lady_Sageleaf .
+ent:claim42 pred:aspect ent:appearance .
+ent:claim42 pred:evidence "Lady Sageleaf looks sort of like a goblin, but something is definitely a bit weird" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Praise .
+ent:claim43 pred:about ent:environments .
+ent:claim43 pred:aspect ent:visual_quality .
+ent:claim43 pred:sentiment ent:positive .
+ent:claim43 pred:evidence "The environments are also stunning" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Observation .
+ent:claim44 pred:about ent:environments .
+ent:claim44 pred:aspect ent:color_use .
+ent:claim44 pred:evidence "There are always tinges of color everywhere" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Observation .
+ent:claim45 pred:about ent:environments .
+ent:claim45 pred:aspect ent:points_of_interest .
+ent:claim45 pred:evidence "plenty of eye-catching things like the broken Pillar of Jor, or sometimes a giant seagull" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Praise .
+ent:claim46 pred:about ent:exploration .
+ent:claim46 pred:aspect ent:environmental_motivation .
+ent:claim46 pred:sentiment ent:positive .
+ent:claim46 pred:evidence "It really made me want to explore the areas provided" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Praise .
+ent:claim47 pred:about ent:environment_art .
+ent:claim47 pred:aspect ent:appeal .
+ent:claim47 pred:sentiment ent:positive .
+ent:claim47 pred:evidence "the environment was good-looking enough to warrant it, even the creepy underground places" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Praise .
+ent:claim48 pred:about ent:player_freedom .
+ent:claim48 pred:aspect ent:exploration .
+ent:claim48 pred:sentiment ent:positive .
+ent:claim48 pred:evidence "Esoteric Ebb gets right is giving the player an immense amount of freedom to explore and do as they'd like" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:main_story_quest .
+ent:claim49 pred:aspect ent:optionality .
+ent:claim49 pred:evidence "you could actually totally ignore it and go off to do whatever you want" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Observation .
+ent:claim50 pred:about ent:time_limit .
+ent:claim50 pred:aspect ent:duration .
+ent:claim50 pred:evidence "you only have five days to get everything sorted out before there's an election" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about <https://game-kg.local/entity/Cleric's_bosses> .
+ent:claim51 pred:aspect ent:objective .
+ent:claim51 pred:evidence "your bosses want this solved and swept under the rug to keep things running smoothly" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Praise .
+ent:claim52 pred:about ent:time_system .
+ent:claim52 pred:aspect ent:tension .
+ent:claim52 pred:sentiment ent:positive .
+ent:claim52 pred:evidence "time will march onward, giving you the needed tension to keep you moving" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Observation .
+ent:claim53 pred:about ent:mysteries_and_quests .
+ent:claim53 pred:aspect ent:solution_freedom .
+ent:claim53 pred:evidence "How you go about solving the many mysteries and quests in the game is entirely up to you" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Observation .
+ent:claim54 pred:about ent:Snell .
+ent:claim54 pred:aspect ent:companion_option .
+ent:claim54 pred:evidence "bring your goblin companion Snell with you as you delve into the dungeon below the city" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Praise .
+ent:claim55 pred:about ent:player_freedom .
+ent:claim55 pred:aspect ent:implementation .
+ent:claim55 pred:sentiment ent:positive .
+ent:claim55 pred:evidence "The freedom you have to explore and do as you please is fantastic and used to perfection" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Observation .
+ent:claim56 pred:about ent:choices .
+ent:claim56 pred:aspect ent:consequences .
+ent:claim56 pred:evidence "Every choice you make will have some sort of consequences, both good and bad" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Observation .
+ent:claim57 pred:about ent:ability_voices .
+ent:claim57 pred:aspect ent:narrator_reliability .
+ent:claim57 pred:evidence "they aren't the most trustworthy of narrators" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Observation .
+ent:claim58 pred:about ent:Tea_Shop_mystery .
+ent:claim58 pred:aspect ent:story_escalation .
+ent:claim58 pred:evidence "start diving into the mystery of the Tea Shop, along with what seems to be going on in the seedy underbelly of the town" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Observation .
+ent:claim59 pred:about ent:stat_progression .
+ent:claim59 pred:aspect ent:non-leveling_improvement .
+ent:claim59 pred:evidence "there are a lot of ways to improve your stats besides leveling up" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Observation .
+ent:claim60 pred:about ent:items .
+ent:claim60 pred:aspect ent:equipment_flexibility .
+ent:claim60 pred:evidence "Pretty much every item you gather ... can be equipped in one way or another" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Observation .
+ent:claim61 pred:about ent:items .
+ent:claim61 pred:aspect ent:stat_effects .
+ent:claim61 pred:evidence "These grant you bonus points or have special effects that can improve your build in certain spots while weakening it in others" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Observation .
+ent:claim62 pred:about ent:equipment_decisions .
+ent:claim62 pred:aspect ent:encounter_impact .
+ent:claim62 pred:evidence "Deciding what you're going to equip can make all the difference in the next encounter" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Observation .
+ent:claim63 pred:about ent:combat .
+ent:claim63 pred:aspect ent:strangeness .
+ent:claim63 pred:evidence "Combat in this game is beyond strange" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Observation .
+ent:claim64 pred:about ent:combat .
+ent:claim64 pred:aspect ent:uniqueness .
+ent:claim64 pred:evidence "I've never really seen combat be so different and yet similar to what I imagined it would be" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Observation .
+ent:claim65 pred:about ent:combat .
+ent:claim65 pred:aspect ent:DnD_structure .
+ent:claim65 pred:evidence "When you enter into combat, you roll initiative, a traditional DnD thing" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Observation .
+ent:claim66 pred:about ent:combat_turns .
+ent:claim66 pred:aspect ent:DM-like_interaction .
+ent:claim66 pred:comparedTo ent:TTRPG .
+ent:claim66 pred:evidence "it's significantly more like talking through things with a DM about what your options might be" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:combat .
+ent:claim67 pred:aspect ent:damage_events .
+ent:claim67 pred:evidence "sometimes you'll take damage, seemingly randomly, when something happens that isn't necessarily an attack" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Observation .
+ent:claim68 pred:about ent:combat_turns .
+ent:claim68 pred:aspect ent:question_mechanic .
+ent:claim68 pred:evidence "you can ask some questions in an attempt to get the DC of any roll down a little" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Observation .
+ent:claim69 pred:about ent:combat_turns .
+ent:claim69 pred:aspect ent:spellcasting .
+ent:claim69 pred:evidence "you can also cast at least one spell a turn" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Observation .
+ent:claim70 pred:about ent:Cure_Wounds .
+ent:claim70 pred:aspect ent:combat_use .
+ent:claim70 pred:evidence "most times it's Cure Wounds to keep yourself from biting the big one" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Observation .
+ent:claim71 pred:about ent:combat_encounters .
+ent:claim71 pred:aspect ent:difficulty_impression .
+ent:claim71 pred:evidence "You'll end up in some situations that feel impossible to win" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Observation .
+ent:claim72 pred:about ent:combat .
+ent:claim72 pred:aspect ent:survival_objective .
+ent:claim72 pred:evidence "your main goal is simple: survive" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Critique .
+ent:claim73 pred:about ent:combat_checks .
+ent:claim73 pred:aspect ent:fairness .
+ent:claim73 pred:sentiment ent:negative .
+ent:claim73 pred:evidence "Some of the checks will feel a bit cheesy because, well, they are" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Critique .
+ent:claim74 pred:about ent:combat .
+ent:claim74 pred:aspect ent:tactility .
+ent:claim74 pred:sentiment ent:negative .
+ent:claim74 pred:evidence "If you're hoping for something with some more tactile and controllable combat, then you may not enjoy the chaotic encounters" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Observation .
+ent:claim75 pred:about ent:combat .
+ent:claim75 pred:aspect ent:missing_mechanics .
+ent:claim75 pred:evidence "There's no positioning, no setups, and no way to manipulate the chaos of battle" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Observation .
+ent:claim76 pred:about ent:combat .
+ent:claim76 pred:aspect ent:core_ingredients .
+ent:claim76 pred:evidence "It's just you, the dice, and the choices you make" .
+ent:article1 pred:claims ent:claim77 .
+ent:claim77 a ent:Praise .
+ent:claim77 pred:about ent:combat .
+ent:claim77 pred:aspect ent:tension .
+ent:claim77 pred:sentiment ent:positive .
+ent:claim77 pred:evidence "This can lead to some really fun and tense moments during combat as you narrowly avoid catastrophe" .
+ent:article1 pred:claims ent:claim78 .
+ent:claim78 a ent:Critique .
+ent:claim78 pred:about ent:combat .
+ent:claim78 pred:aspect ent:player_control .
+ent:claim78 pred:sentiment ent:negative .
+ent:claim78 pred:evidence "it also takes a bit of control out of the players' hands" .
+ent:article1 pred:claims ent:claim79 .
+ent:claim79 a ent:Observation .
+ent:claim79 pred:about ent:hidden_enemy_encounter .
+ent:claim79 pred:aspect ent:ambush_design .
+ent:claim79 pred:evidence "a hidden enemy, who ambushes you and can get a surprise round if you aren't careful" .
+ent:article1 pred:claims ent:claim80 .
+ent:claim80 a ent:Observation .
+ent:claim80 pred:about ent:hidden_enemy_encounter .
+ent:claim80 pred:aspect ent:damage_output .
+ent:claim80 pred:evidence "dealing some significant damage to you that you'll barely survive" .
+ent:article1 pred:claims ent:claim81 .
+ent:claim81 a ent:MixedEvaluation .
+ent:claim81 pred:about ent:combat .
+ent:claim81 pred:aspect ent:overall_combat_feel .
+ent:claim81 pred:sentiment ent:mixed .
+ent:claim81 pred:evidence "combat is fun and engaging but also incredibly frustrating" .
+ent:article1 pred:claims ent:claim82 .
+ent:claim82 a ent:Critique .
+ent:claim82 pred:about ent:combat .
+ent:claim82 pred:aspect ent:dice_dependence .
+ent:claim82 pred:sentiment ent:negative .
+ent:claim82 pred:evidence "especially when the dice gods are against you" .
+ent:article1 pred:claims ent:claim83 .
+ent:claim83 a ent:Praise .
+ent:claim83 pred:about ent:combat .
+ent:claim83 pred:aspect ent:TTRPG_resemblance .
+ent:claim83 pred:sentiment ent:positive .
+ent:claim83 pred:comparedTo ent:TTRPG_combat .
+ent:claim83 pred:evidence "It's a perfect facsimile of actual TTRPG combat in some ways" .
+ent:article1 pred:claims ent:claim84 .
+ent:claim84 a ent:Critique .
+ent:claim84 pred:about ent:combat .
+ent:claim84 pred:aspect ent:punishment .
+ent:claim84 pred:sentiment ent:negative .
+ent:claim84 pred:evidence "it can feel a little more punishing" .
+ent:article1 pred:claims ent:claim85 .
+ent:claim85 a ent:Praise .
+ent:claim85 pred:about ent:combat .
+ent:claim85 pred:aspect ent:player-DM_dynamic .
+ent:claim85 pred:sentiment ent:positive .
+ent:claim85 pred:evidence "that sort of push and pull between players and DMs feels present in a way that doesn't come across in many other CRPGs" .
+ent:article1 pred:claims ent:claim86 .
+ent:claim86 a ent:Observation .
+ent:claim86 pred:about ent:Esoteric_Ebb .
+ent:claim86 pred:aspect ent:political_content .
+ent:claim86 pred:evidence "this game gets super political" .
+ent:article1 pred:claims ent:claim87 .
+ent:claim87 a ent:Observation .
+ent:claim87 pred:about ent:political_content .
+ent:claim87 pred:aspect ent:setting_scope .
+ent:claim87 pred:evidence "at least in terms of the setting and some broader strokes overall" .
+ent:article1 pred:claims ent:claim88 .
+ent:claim88 a ent:Observation .
+ent:claim88 pred:about ent:factions .
+ent:claim88 pred:aspect ent:ideological_representation .
+ent:claim88 pred:evidence "Each faction, and by extension, each Stat Ability, represents a political ideology up to a certain point" .
+ent:article1 pred:claims ent:claim89 .
+ent:claim89 a ent:Observation .
+ent:claim89 pred:about ent:political_content .
+ent:claim89 pred:aspect ent:world_filtering .
+ent:claim89 pred:evidence "They're filtered through the lens of the world, making them a bit easier to swallow" .
+ent:article1 pred:claims ent:claim90 .
+ent:claim90 a ent:Observation .
+ent:claim90 pred:about ent:election .
+ent:claim90 pred:aspect ent:story_role .
+ent:claim90 pred:evidence "there is an election going on that fuels a lot of what happens in the story" .
+ent:article1 pred:claims ent:claim91 .
+ent:claim91 a ent:Praise .
+ent:claim91 pred:about ent:political_engagement .
+ent:claim91 pred:aspect ent:player_choice .
+ent:claim91 pred:sentiment ent:positive .
+ent:claim91 pred:evidence "you can choose not to engage with the politics of it all and instead opt to be apolitical" .
+ent:article1 pred:claims ent:claim92 .
+ent:claim92 a ent:Praise .
+ent:claim92 pred:about ent:apolitical_choice .
+ent:claim92 pred:aspect ent:recognition .
+ent:claim92 pred:sentiment ent:positive .
+ent:claim92 pred:evidence "That's a legitimate choice that the game honors, which was fun" .
+ent:article1 pred:claims ent:claim93 .
+ent:claim93 a ent:Observation .
+ent:claim93 pred:about ent:story .
+ent:claim93 pred:aspect ent:faction_involvement .
+ent:claim93 pred:evidence "the story itself sort of revolves around how all the factions are involved in various parts of the mystery at the Tea Shop" .
+ent:article1 pred:claims ent:claim94 .
+ent:claim94 a ent:Praise .
+ent:claim94 pred:about ent:political_writing .
+ent:claim94 pred:aspect ent:humor .
+ent:claim94 pred:sentiment ent:positive .
+ent:claim94 pred:evidence "the game takes a more humorous approach to the political landscape" .
+ent:article1 pred:claims ent:claim95 .
+ent:claim95 a ent:Praise .
+ent:claim95 pred:about ent:political_writing .
+ent:claim95 pred:aspect ent:satire .
+ent:claim95 pred:sentiment ent:positive .
+ent:claim95 pred:evidence "It takes the time to poke fun at the more serious topics" .
+ent:article1 pred:claims ent:claim96 .
+ent:claim96 a ent:Praise .
+ent:claim96 pred:about ent:political_writing .
+ent:claim96 pred:aspect ent:criticism .
+ent:claim96 pred:sentiment ent:positive .
+ent:claim96 pred:evidence "offering some genuine criticism of the way politics works" .
+ent:article1 pred:claims ent:claim97 .
+ent:claim97 a ent:Praise .
+ent:claim97 pred:about ent:story .
+ent:claim97 pred:aspect ent:overall_quality .
+ent:claim97 pred:sentiment ent:positive .
+ent:claim97 pred:evidence "Overall, the story is pretty good" .
+ent:article1 pred:claims ent:claim98 .
+ent:claim98 a ent:Observation .
+ent:claim98 pred:about ent:story .
+ent:claim98 pred:aspect ent:length .
+ent:claim98 pred:evidence "surprisingly pretty short if you know the path of least resistance" .
+ent:article1 pred:claims ent:claim99 .
+ent:claim99 a ent:Observation .
+ent:claim99 pred:about ent:story .
+ent:claim99 pred:aspect ent:completion_time .
+ent:claim99 pred:evidence "You could probably get it all done in under 10 hours if you really pushed yourself" .
+ent:article1 pred:claims ent:claim100 .
+ent:claim100 a ent:Praise .
+ent:claim100 pred:about ent:writing .
+ent:claim100 pred:aspect ent:optional_content .
+ent:claim100 pred:sentiment ent:positive .
+ent:claim100 pred:evidence "you'd miss out on a ton of great writing" .
+ent:article1 pred:claims ent:claim101 .
+ent:claim101 a ent:Praise .
+ent:claim101 pred:about ent:characters .
+ent:claim101 pred:aspect ent:believability .
+ent:claim101 pred:sentiment ent:positive .
+ent:claim101 pred:evidence "All the characters feel real, up to a point" .
+ent:article1 pred:claims ent:claim102 .
+ent:claim102 a ent:Praise .
+ent:claim102 pred:about ent:characters .
+ent:claim102 pred:aspect ent:motivations .
+ent:claim102 pred:sentiment ent:positive .
+ent:claim102 pred:evidence "They all have wants and needs" .
+ent:article1 pred:claims ent:claim103 .
+ent:claim103 a ent:Praise .
+ent:claim103 pred:about ent:replayability .
+ent:claim103 pred:aspect ent:route_variety .
+ent:claim103 pred:sentiment ent:positive .
+ent:claim103 pred:evidence "you could play this game at least 10 or more different ways and see lots of new and interesting things" .
+ent:article1 pred:claims ent:claim104 .
+ent:claim104 a ent:Observation .
+ent:claim104 pred:about ent:choices .
+ent:claim104 pred:aspect ent:playthrough_outcome .
+ent:claim104 pred:evidence "I made so many choices that determined where I would end up" .
+ent:article1 pred:claims ent:claim105 .
+ent:claim105 a ent:Observation .
+ent:claim105 pred:about ent:choices .
+ent:claim105 pred:aspect ent:scope_beyond_dialogue .
+ent:claim105 pred:evidence "This goes beyond the choices you make in dialogue" .
+ent:article1 pred:claims ent:claim106 .
+ent:claim106 a ent:Observation .
+ent:claim106 pred:about ent:choices .
+ent:claim106 pred:aspect ent:non-dialogue_inputs .
+ent:claim106 pred:evidence "dives deeper into the choices you make for the directions you travel, the people you talk to, and the rolls you succeed or fail" .
+ent:article1 pred:claims ent:claim107 .
+ent:claim107 a ent:Observation .
+ent:claim107 pred:about ent:story_structure .
+ent:claim107 pred:aspect ent:nonlinearity .
+ent:claim107 pred:evidence "At first, I thought things would be relatively linear" .
+ent:article1 pred:claims ent:claim108 .
+ent:claim108 a ent:Praise .
+ent:claim108 pred:about ent:content_density .
+ent:claim108 pred:aspect ent:missable_content .
+ent:claim108 pred:sentiment ent:positive .
+ent:claim108 pred:evidence "I realized I was probably already missing a ton of stuff" .
+ent:article1 pred:claims ent:claim109 .
+ent:claim109 a ent:Praise .
+ent:claim109 pred:about ent:subsequent_runs .
+ent:claim109 pred:aspect ent:continued_interest .
+ent:claim109 pred:sentiment ent:positive .
+ent:claim109 pred:evidence "it doesn't stop being an interesting game with lots of freedom to choose in subsequent runs" .
+ent:article1 pred:claims ent:claim110 .
+ent:claim110 a ent:Observation .
+ent:claim110 pred:about ent:replayability .
+ent:claim110 pred:aspect ent:comparison .
+ent:claim110 pred:comparedTo <https://game-kg.local/entity/Baldur's_Gate_3> .
+ent:claim110 pred:evidence "Much like Baldur's Gate 3, you might know where the story will take you, but the journey there can be pretty different each time" .
+ent:article1 pred:claims ent:claim111 .
+ent:claim111 a ent:Praise .
+ent:claim111 pred:about ent:replayability .
+ent:claim111 pred:aspect ent:motivation .
+ent:claim111 pred:sentiment ent:positive .
+ent:claim111 pred:evidence "People who enjoy the world of Esoteric Ebb will find themselves easily gearing up for another playthrough just to see things they didn't get to see at first" .
+ent:article1 pred:claims ent:claim112 .
+ent:claim112 a ent:Critique .
+ent:claim112 pred:about ent:Esoteric_Ebb .
+ent:claim112 pred:aspect ent:problems .
+ent:claim112 pred:sentiment ent:negative .
+ent:claim112 pred:evidence "the game isn't exactly free of problems" .

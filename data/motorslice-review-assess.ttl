@@ -1,0 +1,365 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+# Factual Triples (Layer 1) - Preserved exactly from motorslice-review-claims-gs.ttl
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:MOTORSLICE .
+ent:article1 pred:reviewer ent:Eustace .
+ent:article1 pred:publicationDate "2026-05-04" .
+ent:article1 pred:publicationTime "11:00 AM EDT" .
+ent:article1 pred:title "MOTORSLICE Review" .
+ent:article1 pred:publishedAt ent:Niche_Gamer .
+ent:article1 pred:hasEthicsPolicyReference "true" .
+
+ent:MOTORSLICE a ent:Game .
+ent:MOTORSLICE a <https://game-kg.local/entity/3DPlatformer> .
+ent:MOTORSLICE pred:developer ent:Regular_Studio .
+ent:MOTORSLICE pred:publisher ent:Top_Hat_Studios .
+ent:MOTORSLICE pred:reviewCodeProvider ent:Top_Hat_Studios .
+ent:MOTORSLICE pred:platform ent:Windows_PC .
+ent:MOTORSLICE pred:reviewedOn ent:PC .
+ent:MOTORSLICE pred:availableVia ent:Steam .
+ent:MOTORSLICE pred:engine ent:Unreal_Engine_5 .
+ent:MOTORSLICE pred:alternateSpellingInArticle ent:MOTROSLICE .
+ent:MOTORSLICE pred:hasProtagonist ent:P .
+ent:MOTORSLICE pred:hasCharacter ent:G .
+ent:MOTORSLICE pred:hasCharacter ent:Orbie .
+ent:MOTORSLICE pred:hasSetting ent:deserted_megastructure .
+ent:MOTORSLICE pred:hasStructure ent:central_pillar .
+ent:MOTORSLICE pred:hasEnemyType ent:construction_machinery .
+ent:MOTORSLICE pred:hasEnemyType ent:steamroller .
+ent:MOTORSLICE pred:hasEnemyType ent:excavator .
+ent:MOTORSLICE pred:hasBossType ent:giant_Caterpillar_machines .
+ent:MOTORSLICE pred:hasGameplayElement ent:parkour .
+ent:MOTORSLICE pred:hasGameplayElement ent:chainsaw_combat .
+ent:MOTORSLICE pred:hasGameplayElement ent:platforming .
+ent:MOTORSLICE pred:hasGameplayElement ent:boss_platforming_puzzles .
+ent:MOTORSLICE pred:hasGameplayElement ent:orb_collection .
+ent:MOTORSLICE pred:hasGameplayElement ent:parrying .
+ent:MOTORSLICE pred:hasGameplayElement ent:chainsaw_riding .
+ent:MOTORSLICE pred:hasMechanic ent:wall-running .
+ent:MOTORSLICE pred:hasMechanic ent:rolling .
+ent:MOTORSLICE pred:hasMechanic ent:climbing .
+ent:MOTORSLICE pred:hasMechanic ent:swinging_bars .
+ent:MOTORSLICE pred:hasMechanic ent:square_poles .
+ent:MOTORSLICE pred:hasMechanic ent:traps .
+ent:MOTORSLICE pred:hasMechanic ent:fans .
+ent:MOTORSLICE pred:hasSystem ent:context-sensitive_controls .
+ent:MOTORSLICE pred:hasSystem ent:checkpoint_system .
+ent:MOTORSLICE pred:hasSystem ent:chapter_mechanics .
+ent:MOTORSLICE pred:hasSystem ent:orb_bonus_system .
+ent:MOTORSLICE pred:hasSystem ent:companion_drone .
+ent:MOTORSLICE pred:hasHintSystem ent:in-game_hints .
+ent:MOTORSLICE pred:hasRouteType ent:shorter_route .
+ent:MOTORSLICE pred:hasRouteType ent:scenic_route .
+ent:MOTORSLICE pred:hasChapterCount "8" .
+ent:MOTORSLICE pred:estimatedDurationMinHours "5" .
+ent:MOTORSLICE pred:estimatedDurationMaxHours "8" .
+ent:MOTORSLICE pred:soundtrackTrackCount "3" .
+ent:MOTORSLICE pred:visualStyle ent:brutalist .
+ent:MOTORSLICE pred:visualStyle ent:dusty .
+ent:MOTORSLICE pred:describedAs ent:dusty_package .
+ent:MOTORSLICE pred:uiStyle ent:minimalist .
+ent:MOTORSLICE pred:hasColorPalette ent:minimalist_color_palette .
+ent:MOTORSLICE pred:artMaterial ent:rebar .
+ent:MOTORSLICE pred:artMaterial ent:cement .
+ent:MOTORSLICE pred:artMaterial ent:dust .
+ent:MOTORSLICE pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge> .
+ent:MOTORSLICE pred:comparedTo ent:Prince_of_Persia .
+ent:MOTORSLICE pred:comparedTo ent:Sands_of_Time_trilogy .
+ent:MOTORSLICE pred:comparedTo <https://game-kg.local/entity/Wile_E._Coyote> .
+ent:MOTORSLICE pred:comparedTo ent:Lakitu .
+ent:MOTORSLICE pred:comparedTo ent:Super_Mario_64 .
+ent:MOTORSLICE pred:comparedTo ent:DeWalt_jobsite_speaker .
+ent:MOTORSLICE pred:comparedTo ent:Sands_of_Time .
+ent:MOTORSLICE pred:inspiredBy <https://game-kg.local/entity/3D_Prince_of_Persia_games> .
+
+ent:Regular_Studio a ent:Company .
+ent:Regular_Studio pred:locatedIn ent:Brazil .
+
+ent:Brazil a ent:Country .
+ent:Brazil pred:producedGame ent:Mullet_Madjack .
+ent:Brazil pred:producedGame ent:Chroma_Squad .
+ent:Brazil pred:producedGame ent:Dandara .
+
+ent:Top_Hat_Studios a ent:Company .
+ent:Top_Hat_Studios pred:providedReviewCodeFor ent:MOTORSLICE .
+
+ent:Niche_Gamer a ent:Publication .
+ent:Niche_Gamer pred:hasReviewEthicsPolicy "true" .
+
+ent:P a ent:Character .
+ent:P pred:role ent:protagonist .
+ent:P pred:characterDescription ent:melancholic_anime_girl .
+ent:P pred:characterDescription ent:cute_anime_girl .
+ent:P pred:characterDescription ent:OC_waifu .
+ent:P pred:usesWeapon ent:chainsaw .
+ent:P pred:hasCompanion ent:Orbie .
+ent:P pred:contractedBy ent:G .
+ent:P pred:canTake ent:selfies .
+ent:P pred:canPerform ent:wall-running .
+ent:P pred:canPerform ent:rolling .
+ent:P pred:canPerform ent:climbing .
+ent:P pred:canPerform ent:parrying .
+ent:P pred:canPerform ent:chainsaw_riding .
+
+ent:G a ent:Character .
+ent:G pred:role ent:handler .
+ent:G pred:characterDescription ent:enigmatic .
+ent:G pred:owns ent:observation_orb .
+ent:G pred:communicationWithP ent:cut_off .
+
+ent:Orbie a ent:Character .
+ent:Orbie a ent:CompanionDrone .
+ent:Orbie pred:characterDescription ent:annoying .
+ent:Orbie pred:formerly ent:observation_orb .
+ent:Orbie pred:communicatesWith ent:beeps_and_boops .
+ent:Orbie pred:hasPhysicalPresence ent:game_world .
+ent:Orbie pred:similarTo ent:Lakitu .
+ent:Orbie pred:canGetStuckIn ent:game_world .
+ent:Orbie pred:canKnockPlayerOff ent:ledge .
+ent:Orbie pred:canBeHitByPlayer ent:true .
+ent:Orbie pred:canCauseVisualEffect ent:cracked_camera .
+ent:Orbie pred:responseSelectableByPlayer "true" .
+ent:Orbie pred:responsesUnderstoodByP "false" .
+
+ent:deserted_megastructure a ent:Setting .
+ent:deserted_megastructure pred:visualStyle ent:brutalist .
+ent:deserted_megastructure pred:hasScale ent:city-sized .
+ent:deserted_megastructure pred:describedAs ent:sandy_giant .
+ent:deserted_megastructure pred:describedAs ent:cement_behemoth .
+ent:deserted_megastructure pred:hasFeature ent:open_spaces .
+ent:deserted_megastructure pred:hasFeature ent:closed_spaces .
+ent:deserted_megastructure pred:hasFeature ent:shadows .
+ent:deserted_megastructure pred:hasFeature ent:traps .
+ent:deserted_megastructure pred:hasFeature ent:bottomless_pits .
+ent:deserted_megastructure pred:hasFeature ent:central_pillar .
+ent:deserted_megastructure pred:madeOf ent:rebar .
+ent:deserted_megastructure pred:madeOf ent:cement .
+ent:deserted_megastructure pred:coveredIn ent:dust .
+ent:deserted_megastructure pred:hasPlatform ent:lamp_posts .
+ent:deserted_megastructure pred:hasPlatform ent:metal_girders .
+
+ent:central_pillar a ent:Location .
+ent:central_pillar pred:role ent:crossroads .
+ent:central_pillar pred:locatedIn ent:superstructure .
+ent:central_pillar pred:shows ent:explored_areas .
+ent:central_pillar pred:shows ent:boss_husks .
+
+# Central pillar walkway details
+ent:central_pillar_walkway a ent:Walkway .
+ent:central_pillar_walkway pred:locatedAt ent:central_pillar .
+ent:central_pillar_walkway pred:hasRails "false" .
+ent:central_pillar_walkway pred:lacks ent:OSHA_oversight .
+ent:central_pillar_walkway pred:hasRoute ent:scenic_route .
+ent:central_pillar_walkway pred:saferTraversalMethod ent:chainsaw_riding .
+
+ent:parkour a ent:GameplayElement .
+ent:parkour pred:includes ent:wall-running .
+ent:parkour pred:includes ent:rolling .
+ent:parkour pred:includes ent:climbing .
+ent:parkour pred:includes ent:hanging_from_a_bar .
+ent:parkour pred:includes ent:holding_on_to_a_ledge .
+ent:parkour pred:includes ent:climbing_a_girder .
+ent:parkour pred:comparedTo ent:Prince_of_Persia .
+ent:parkour pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge> .
+
+ent:chainsaw_combat a ent:GameplayElement .
+ent:chainsaw_combat pred:includes ent:single-slice_enemy_kills .
+ent:chainsaw_combat pred:includes ent:deflecting_flying_saw_blades .
+ent:chainsaw_combat pred:includes ent:parrying .
+ent:chainsaw_combat pred:includes ent:sneaking_behind_enemies .
+
+ent:bosses a ent:EnemyType .
+ent:bosses pred:canBeParried "true" .
+ent:bosses pred:requireClimbingForSignificantDamage "true" .
+ent:bosses pred:haveSafeHideyHoles "true" .
+ent:bosses pred:progressionStyle ent:trial_and_error .
+
+ent:boss_platforming_puzzles a ent:GameplayElement .
+ent:boss_platforming_puzzles pred:requires ent:climbing_bosses .
+ent:boss_platforming_puzzles pred:requires ent:slicing_highlighted_sections .
+ent:boss_platforming_puzzles pred:target ent:giant_Caterpillar_machines .
+
+ent:orbs a ent:Collectible .
+ent:orbs pred:provide ent:situational_bonus .
+ent:orbs pred:canBeLaunchedInto ent:enemy .
+ent:orbs pred:launchCondition ent:player_positioned_between_orb_and_enemy .
+ent:orbs pred:resetOn ent:player_death .
+ent:orbs pred:canBeBankedAt ent:designated_checkpoint .
+ent:orbs pred:areOptional "true" .
+ent:orbs pred:foundIn ent:most_sections .
+ent:orbs pred:scatteredAround ent:level .
+
+ent:soundtrack a ent:AudioFeature .
+ent:soundtrack pred:genre <https://game-kg.local/entity/atmospheric_Drum_n'_Bass> .
+ent:soundtrack pred:trackCount "3" .
+
+ent:checkpoint_system a ent:System .
+ent:checkpoint_system pred:checkpointFrequency ent:plentiful .
+ent:checkpoint_system pred:maxProgressLoss ent:one_minute .
+ent:checkpoint_system pred:mistakeSeverity ent:not_too_severe .
+
+ent:context-sensitive_controls a ent:ControlSystem .
+ent:context-sensitive_controls pred:usesSameButtonForDifferentActions "true" .
+ent:context-sensitive_controls pred:exampleButton ent:space .
+ent:context-sensitive_controls pred:dependsOn ent:player_context .
+ent:context-sensitive_controls pred:hasFewKeysToMemorize "true" .
+ent:context-sensitive_controls pred:exampleContext ent:hanging_from_a_bar .
+ent:context-sensitive_controls pred:exampleContext ent:holding_on_to_a_ledge .
+ent:context-sensitive_controls pred:exampleContext ent:climbing_a_girder .
+
+ent:jumping a ent:Mechanic .
+ent:jumping pred:hasUncertainty ent:too_high .
+ent:jumping pred:hasUncertainty ent:barely_low_enough .
+
+ent:mid-air_tucking a ent:Mechanic .
+ent:mid-air_tucking pred:requires ent:tucking_legs .
+ent:mid-air_tucking pred:intendedLandingTarget ent:coccyx .
+ent:mid-air_tucking pred:causes ent:landing_roll .
+ent:mid-air_tucking pred:usefulForPrecisePlatformingPercent "30" .
+ent:mid-air_tucking pred:notUsefulForPrecisePlatformingPercent "70" .
+
+<https://game-kg.local/entity/GameUserSettings.ini> a ent:ConfigurationFile .
+<https://game-kg.local/entity/GameUserSettings.ini> pred:filePath "%localappdata%\\MotorSlice\\Saved\\Config\\Windows\\GameUserSettings.ini" .
+<https://game-kg.local/entity/GameUserSettings.ini> pred:containsSetting <https://game-kg.local/entity/sg.GlobalIlluminationQuality> .
+
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> a ent:ConfigurationSetting .
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> pred:recommendedValue "1" .
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> pred:recommendedValue "0" .
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> pred:affects ent:barely_visible_glow .
+
+<https://game-kg.local/entity/1080_Ti> a ent:GraphicsCard .
+
+ent:potato_graphics_settings a ent:GraphicsSettings .
+ent:Medium_settings a ent:GraphicsSettings .
+ent:High_settings a ent:GraphicsSettings .
+
+<https://game-kg.local/entity/60_FPS> a ent:Framerate .
+
+ent:OSHA_oversight a ent:SafetyOversight .
+
+ent:minimalist_color_palette a ent:ColorPalette .
+
+ent:bad_anime a ent:MediaComparison .
+
+ent:dusty_package a ent:Description .
+ent:sandy_giant a ent:Description .
+ent:cement_behemoth a ent:Description .
+
+ent:Unreal_Engine_5 a ent:GameEngine .
+
+ent:Mullet_Madjack a ent:IndieGame .
+ent:Chroma_Squad a ent:IndieGame .
+ent:Dandara a ent:IndieGame .
+
+<https://game-kg.local/entity/Mirror's_Edge> a ent:Game .
+
+ent:Prince_of_Persia a ent:GameSeries .
+ent:Sands_of_Time_trilogy a ent:GameSeries .
+
+ent:Super_Mario_64 a ent:Game .
+
+ent:Lakitu a ent:Character .
+
+ent:Bob_the_Builder a ent:TVSeries .
+
+ent:DeWalt_jobsite_speaker a ent:Speaker .
+ent:iPod a ent:MusicPlayer .
+
+<https://game-kg.local/entity/Wile_E._Coyote> a ent:CartoonCharacter .
+
+ent:Sands_of_Time a ent:Game .
+
+
+# Link Game to Assessments
+
+ent:MOTORSLICE pred:hasAssessment ent:MOTORSLICE_OverallAssessment,
+    ent:MOTORSLICE_WorldPresentationAssessment,
+    ent:MOTORSLICE_NarrativeCharacterAssessment,
+    ent:MOTORSLICE_CombatAssessment,
+    ent:MOTORSLICE_SystemsOnboardingAssessment,
+    ent:MOTORSLICE_ActivitiesProgressionAssessment,
+    ent:MOTORSLICE_PerformanceAssessment,
+    ent:MOTORSLICE_RecommendationAssessment .
+
+
+# Layer 2 Consolidated Facet Assessments
+
+# 1. Overall Experience Assessment
+ent:MOTORSLICE_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:solid_foundation, ent:singular_vision, ent:brutalist_style, ent:quite_fun, ent:great_overall_progression, ent:cinematic_style_and_presentation, ent:snappy_controls, ent:Sands_of_Time_alternative ;
+    pred:negative ent:questionable_longevity, ent:unwieldy_late-game, ent:frustrating_mess, ent:systems_fall_apart ;
+    pred:mixedQuality ent:starts_great_but_gets_unwieldy, ent:challenging_late-game ;
+    pred:comparedTo ent:Sands_of_Time_trilogy, ent:Prince_of_Persia, <https://game-kg.local/entity/Mirror's_Edge> ;
+    pred:summary "MOTORSLICE is a 3D platformer with a solid foundation, a clear, singular vision, and a striking brutalist style. It offers a great overall progression, cinematic style, and snappy controls that make it a fun and adequate alternative to the Sands of Time trilogy. However, its longevity is questionable, and the experience becomes increasingly unwieldy and frustrating in its later stages as new, unreliable systems are introduced and platforming mechanics fall apart." .
+
+# 2. World and Presentation Assessment
+ent:MOTORSLICE_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:brutalist_landscape, ent:impossibly_tall_brutalist_landscape, ent:clever_use_of_shadows, ent:minimalist_ui, ent:minimalist_color_palette, ent:atmospheric_soundtrack, ent:sandy_giant_atmosphere, ent:visual_continuity_at_hub ;
+    pred:negative ent:limited_soundtrack_tracks ;
+    pred:mixedQuality ent:drum_n_bass_soundtrack ;
+    pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge>, ent:DeWalt_jobsite_speaker, ent:iPod ;
+    pred:summary "The world of MOTORSLICE is characterized by an ever-present, city-sized brutalist superstructure of concrete, rebar, and dust that creates an impressive sense of scale, making the player feel tiny and insignificant. The minimalist UI and color palette evoke Mirror's Edge, but with a much dustier, rugged aesthetic akin to a DeWalt jobsite speaker rather than an iPod. While the atmospheric Drum n' Bass soundtrack is decent, it is severely limited to only three tracks across the 5 to 8 hour playtime." .
+
+# 3. Narrative and Characters Assessment
+ent:MOTORSLICE_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:melancholic_yet_cute_anime_girl, ent:OC_waifu_appeal ;
+    pred:negative ent:pointless_conversations, ent:dialogue_drags_on, ent:annoying_companion_drone, ent:one-way_conversations_limitation, ent:handler_communication_cut_off ;
+    pred:observation ent:P_melancholic_anime_girl, ent:Orbie_beeps_and_boops, ent:one-way_conversations, ent:G_communication_cut_off, ent:dialogue_in_picturesque_sections ;
+    pred:summary "The narrative and character interactions in MOTORSLICE are generally weak and feel uninspired. While the protagonist P is a cute, melancholic anime girl who can take selfies, her companion drone Orbie is annoying and communication with her handler G is cut off early on. P's one-way conversations with Orbie in picturesque sections drag on for too long, lack any poignant meaning due to her inability to understand his beeps and boops, and are entirely skippable." .
+
+# 4. Combat Assessment
+ent:MOTORSLICE_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:chainsaw_combat, ent:parrying, ent:single-slice_enemy_kills, ent:deflecting_flying_saw_blades, ent:sneaking_up_from_behind, ent:climbing_bosses, ent:slicing_highlighted_sections, ent:parrying_steamrollers, ent:safe_hidey-holes ;
+    pred:positive ent:satisfying_parry_mechanic, ent:single-slice_combat, ent:deflecting_projectiles, ent:parrying_steamrollers ;
+    pred:negative ent:unclear_boss_progression, ent:high_punishment_from_large_enemies, ent:trial_and_error_bosses ;
+    pred:comparedTo ent:Bob_the_Builder ;
+    pred:summary "Combat in MOTORSLICE is a mixed bag. Basic enemies can be satisfyingly dispatched with a single chainsaw slice, and flying saw blades can be deflected. Parrying is a core mechanic, allowing the player to deflect large enemies—even steamrollers. However, larger construction machinery enemies pose lethal threats, and the game's giant Caterpillar bosses act as complex, hazardous platforming puzzles that suffer from trial-and-error design and unclear progression cues." .
+
+# 5. Systems and Onboarding Assessment
+ent:MOTORSLICE_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:context-sensitive_controls, ent:checkpoint_system, ent:snappy_animations, ent:move_availability_from_get-go ;
+    pred:positive ent:plentiful_and_forgiving_checkpoints, ent:moves_available_from_start, ent:snappy_animations, ent:accessible_to_newcomers ;
+    pred:negative ent:accident-prone_context-sensitive_controls, ent:button_over-holding_issues ;
+    pred:comparedTo ent:Sands_of_Time_trilogy ;
+    pred:summary "The game's control and onboarding systems are mixed. Snappy animations and a control scheme heavily inspired by the Sands of Time trilogy make traversal feel familiar and accessible to newcomers, and all movement abilities are unlocked from the very beginning. The checkpoint system is incredibly generous and forgiving. However, the context-sensitive spacebar actions are accident-prone, and it is too easy to over-hold buttons, leading to accidental jumps and deaths." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:MOTORSLICE_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:chapter_mechanics, ent:orb_collection, ent:central_pillar_hub, ent:mid-air_tucking, ent:fans_airflow, ent:companion_drone_physics ;
+    pred:positive ent:interesting_hub_continuity, ent:shorter_route_choices, ent:optional_orb_challenges ;
+    pred:negative ent:empty_traversal_stretches, ent:cumbersome_orb_combat, ent:unreliable_late-game_platforming, ent:companion_drone_obstruction, ent:mid-air_tucking_roll_downside, ent:lethal_fan_precision_requirement ;
+    pred:comparedTo <https://game-kg.local/entity/Wile_E._Coyote>, ent:Prince_of_Persia, <https://game-kg.local/entity/Mirror's_Edge> ;
+    pred:summary "Progression and level design are heavily mixed. Each of the 8 chapters introduces a new mechanic, and the central pillar crossroads offers a great sense of world continuity by showing explored areas. However, levels suffer from long, empty stretches of running. Furthermore, late-game platforming becomes highly unreliable: mid-air tucking rolls the player, making it useless for precise platforming; fans require lethal entry precision; the optional orb collection is cumbersome; and the physical presence of the companion drone Orbie frequently obstructs the player, even knocking them off ledges." .
+
+# 7. Technical Performance Assessment
+ent:MOTORSLICE_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:mixed ;
+    pred:platform ent:Windows_PC, ent:PC ;
+    pred:positive ent:ini_tweak_framerate_stabilization, ent:medium_to_high_settings_support ;
+    pred:negative ent:unstable_framerate_on_older_gpus, ent:poor_out-of-box_optimization ;
+    pred:summary "Technical performance on PC is mixed. Out of the box, the Unreal Engine 5 game runs poorly on older GPUs like the GTX 1080 Ti, with frame rates fluctuating between 20 and 40 FPS even on potato settings. However, editing the GameUserSettings.ini to lower or disable global illumination stabilizes the framerate to a smooth 60 FPS on Medium to High settings without visibly impacting image quality, aside from losing a barely visible glow." .
+
+# 8. Recommendation Assessment
+ent:MOTORSLICE_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:mixed ;
+    pred:recommendedFor ent:Sands_of_Time_fans, ent:brutalist_aesthetic_admirers, ent:players_seeking_snappy_traversal ;
+    pred:notRecommendedFor ent:players_easily_frustrated_by_trial_and_error, ent:players_seeking_polished_late-game_mechanics ;
+    pred:comparedTo ent:Sands_of_Time_trilogy ;
+    pred:summary "MOTORSLICE is recommended as an adequate and fun alternative for fans of the Prince of Persia: Sands of Time trilogy who appreciate snappy traversal controls and a striking, atmospheric brutalist aesthetic. However, it is not recommended for players who are easily frustrated by trial-and-error boss fights, cumbersome optional systems, or unpolished, highly punishing platforming mechanics in the latter half of the game." .

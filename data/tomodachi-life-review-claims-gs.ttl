@@ -1,0 +1,663 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:article1 pred:reviewer ent:Alana_Hagues .
+ent:article1 pred:publicationDate "2026-04-15" .
+ent:article1 pred:publicationTime "14:00" .
+ent:article1 pred:versionReviewed ent:European .
+ent:article1 pred:platformInHeadline ent:Switch .
+ent:article1 pred:headline "Tomodachi Life: Living the Dream Review (Switch)" .
+ent:article1 pred:dek "Do you feel like talking about Life?" .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> a ent:Game .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:publisher ent:Nintendo .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:platform ent:Switch .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:platform ent:Switch_1 .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:platform ent:Switch_2 .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:series ent:Tomodachi .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:shortName ent:Living_the_Dream .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:sequelTo ent:Tomodachi_Life .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:comparedTo ent:The_Sims .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSetting ent:player_island .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasCharacterType ent:Mii .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Mii_creator .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:voice_filters .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Mii_autonomy .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:happiness .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:wishes .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Wishing_Fountain .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Troubles .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Build_Mode .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:touchscreen_functionality .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:in-game_lexicon .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:relationships .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:online_restrictions .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasMode ent:short-session_play .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasTone ent:simplistic .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasTone ent:absurdist .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasTone ent:Nintendo-esque .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_Miis .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:populating_an_island .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:unlocking_stores .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:unlocking_buildings .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:placing_decorations .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:feeding_Miis .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:giving_Miis_clothes .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:giving_Miis_gifts .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:petting_Miis .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:moving_Miis_to_locations .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:solving_Troubles .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:playing_minigames .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:bowling .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity <https://game-kg.local/entity/What's_Missing%3F> .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:drawing_Mii_faces .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_structures .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_interiors .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_exteriors .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_food .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_books .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_video_games .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_custom_pathways .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:romances .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:marriages .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:relationship_repair .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:non-binary_gender_option .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:choice_of_pronouns .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:no_clothing_restrictions .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:no_gender_restrictions_on_relationships .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasPerformanceTarget "30fps" .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:maxMiiCount "70" .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasRepeatedEvent ent:spring_bear_ride .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasRepeatedEvent ent:hiccup_rut .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasOnlineRestriction ent:Mii_sharing_restriction .
+ent:Tomodachi_Life a ent:Game .
+ent:Tomodachi_Life pred:platform <https://game-kg.local/entity/3DS> .
+ent:Tomodachi_Life pred:releasedBefore <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:Tomodachi_Life pred:maxMiiCount "100" .
+ent:Tomodachi a ent:GameSeries .
+ent:Living_the_Dream pred:sameAs <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:European a ent:GameVersion .
+ent:Alana_Hagues a ent:Person .
+ent:Alana_Hagues pred:authored ent:article1 .
+ent:Nintendo a ent:Company .
+ent:The_Sims a ent:GameSeries .
+ent:Switch a ent:Console .
+ent:Switch_1 a ent:Console .
+ent:Switch_2 a ent:Console .
+ent:Switch_2 pred:hasFeature ent:Mouse_Mode .
+<https://game-kg.local/entity/3DS> a ent:Console .
+ent:player_island a ent:GameLocation .
+ent:player_island pred:inhabitedBy ent:Mii .
+ent:player_island pred:canExpand ent:true .
+ent:player_island pred:hasDecorations ent:true .
+ent:player_island pred:hasBuilding ent:stores .
+ent:player_island pred:hasBuilding ent:local_restaurant .
+ent:player_island pred:hasResidence ent:Mii_houses .
+ent:player_island pred:hasObject ent:trees .
+ent:player_island pred:hasObject ent:vending_machines .
+ent:player_island pred:hasObject ent:tables .
+ent:Mii a ent:Avatar .
+ent:Mii pred:canBeBasedOn ent:self .
+ent:Mii pred:canBeBasedOn ent:real-life_family_member .
+ent:Mii pred:canBeBasedOn ent:friend .
+ent:Mii pred:canBeBasedOn ent:celebrity .
+ent:Mii pred:canBeBasedOn ent:TV_character .
+ent:Mii pred:canBeBasedOn ent:media_character .
+ent:Mii pred:canHave ent:voice .
+ent:Mii pred:canHave ent:clothes .
+ent:Mii pred:canHave ent:food_preferences .
+ent:Mii pred:canHave ent:relationships .
+ent:Mii pred:canHave ent:dreams .
+ent:Mii pred:canHave ent:Troubles .
+ent:Mii pred:canHave ent:happiness .
+ent:Mii pred:canHave ent:gifts .
+ent:Mii pred:canHave ent:gender .
+ent:Mii pred:canHave ent:pronouns .
+ent:Mii pred:canBe <https://game-kg.local/entity/aro%2Face> .
+ent:Mii pred:canLiveTogether ent:true .
+ent:Mii_creator a ent:System .
+ent:Mii_creator pred:hasOptionCount ent:hundreds_of_options .
+ent:Mii_creator pred:supports ent:drawing_on_character_face .
+ent:Mii_creator pred:usedFor ent:creating_own_Mii .
+ent:voice_filters a ent:System .
+ent:voice_filters pred:affect ent:Mii_voices .
+ent:voice_filters pred:canMakeVoiceSoundLike ent:question-like_speech .
+ent:voice_filters pred:canMakeVoiceSoundLike ent:high-pitched_speech .
+ent:Mii_autonomy a ent:System .
+ent:Mii_autonomy pred:allows ent:Miis_walking_around_island .
+ent:Mii_autonomy pred:allows ent:Miis_talking_to_other_Miis .
+ent:happiness a ent:System .
+ent:happiness pred:grants ent:wishes .
+ent:wishes a ent:Currency .
+ent:wishes pred:spentAt ent:Wishing_Fountain .
+ent:Wishing_Fountain a ent:System .
+ent:Wishing_Fountain pred:usesCurrency ent:wishes .
+ent:Troubles a ent:System .
+ent:Troubles pred:indicatedBy ent:bubble_above_head .
+ent:Troubles pred:solvedBy ent:talking_to_Miis .
+ent:Build_Mode a ent:System .
+ent:Build_Mode pred:supports ent:decorating_island .
+ent:Build_Mode pred:supports ent:redecorating_island .
+ent:Build_Mode pred:supports ent:rearranging_island .
+ent:Build_Mode pred:uses ent:decorations .
+ent:touchscreen_functionality a ent:System .
+ent:touchscreen_functionality pred:supports ent:creation_tools .
+ent:touchscreen_functionality pred:supports ent:petting_Miis .
+ent:touchscreen_functionality pred:supports ent:using_in-game_keyboard .
+ent:touchscreen_functionality pred:doesNotSupport ent:picking_up_Miis .
+ent:touchscreen_functionality pred:doesNotSupport ent:decorating_island_in_Build_Mode .
+ent:touchscreen_functionality pred:doesNotSupport ent:most_menus .
+ent:Switch_2_version a ent:GameVersion .
+ent:Switch_2_version pred:versionOf <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:Switch_2_version pred:hasEnhancement ent:resolution_boost .
+ent:Switch_2_version pred:runsAt "30fps" .
+ent:Switch_2_version pred:lacksFeature ent:Mouse_Mode_implementation .
+ent:relationships a ent:System .
+ent:relationships pred:includes ent:friendships .
+ent:relationships pred:includes ent:dating .
+ent:relationships pred:includes ent:romances .
+ent:relationships pred:includes ent:marriages .
+ent:relationships pred:includes ent:squabbles .
+ent:relationships pred:canBeRepaired ent:true .
+ent:relationships pred:hasNoGenderRestrictions ent:true .
+ent:online_restrictions a ent:System .
+ent:online_restrictions pred:restrict ent:sharing_Miis .
+ent:Mii_sharing_restriction a ent:OnlineRestriction .
+ent:Mii_houses a ent:Residence .
+ent:Mii_houses pred:canHave ent:interiors .
+ent:Mii_houses pred:canHave ent:exteriors .
+ent:stores a ent:BuildingCategory .
+ent:local_restaurant a ent:GameLocation .
+ent:local_restaurant pred:locatedOn ent:player_island .
+ent:food_shop a ent:Shop .
+ent:food_shop pred:sells ent:food_items .
+ent:clothes_shop a ent:Shop .
+ent:clothes_shop pred:sells ent:clothes .
+ent:clothes_shop pred:usesCurrency ent:money .
+ent:food_items a ent:ItemCategory .
+ent:clothes a ent:ItemCategory .
+ent:gifts a ent:ItemCategory .
+ent:money a ent:Currency .
+ent:bowling a ent:Minigame .
+<https://game-kg.local/entity/What's_Missing%3F> a ent:Minigame .
+ent:Treasure a ent:ItemType .
+ent:Treasure pred:canBeGivenTo ent:Mii .
+ent:Mii_preferences a ent:PreferenceSystem .
+ent:Mii_preferences pred:discoveredBy ent:trial-and-error .
+ent:trial-and-error a ent:DiscoveryMethod .
+ent:seance_dream a ent:Dream .
+ent:seance_dream pred:hasParticipant ent:rabbits .
+ent:seance_dream pred:hasParticipant ent:coral .
+ent:seance_dream pred:hasParticipant ent:shells .
+ent:spring_ride_dream a ent:Dream .
+ent:spring_ride_dream pred:locatedIn ent:safari_parks .
+ent:chocolate-chip_cake_avalanche_dream a ent:Dream .
+ent:chocolate-chip_cake_avalanche_dream pred:hasObject ent:chocolate-chip_cakes .
+ent:chocolate-chip_cake_avalanche_dream pred:designQuality ent:poorly_designed_by_reviewer .
+ent:spring_bear_ride a ent:RepeatedEvent .
+ent:spring_bear_ride pred:hasBackdrop ent:realistic_photo_of_a_lion .
+ent:spring_bear_ride pred:observedCountMin "5" .
+ent:hiccup_rut a ent:RepeatedEvent .
+ent:realistic_photo_of_a_lion a ent:Backdrop .
+ent:TomodachiShare a ent:CommunityResource .
+ent:TomodachiShare pred:provides ent:Mii_design_inspiration .
+ent:Vivi a ent:Character .
+ent:Vivi pred:appearsIn ent:Final_Fantasy_IX .
+ent:Dante a ent:Character .
+ent:Dante pred:appearsIn ent:Devil_May_Cry .
+ent:DMC pred:sameAs ent:Devil_May_Cry .
+ent:Guts a ent:Character .
+ent:Guts pred:appearsIn ent:Berserk .
+ent:Tom_Nook a ent:Character .
+ent:Tom_Nook pred:appearsIn ent:Animal_Crossing .
+ent:Vincent_Valentine a ent:Character .
+ent:Vincent_Valentine pred:appearsIn ent:Final_Fantasy_VII .
+ent:Moomintroll a ent:Character .
+ent:Moomintroll pred:sleepsNextTo ent:strange_purple_Eiffel_Tower .
+ent:strange_purple_Eiffel_Tower a ent:CustomStructure .
+ent:Miles a ent:cat .
+ent:Miles pred:hasEyeQuality ent:gormless .
+ent:Miles pred:hasMarking ent:weird_stripes .
+ent:Zach a ent:Person .
+ent:Zach pred:relationshipToReviewer ent:partner .
+ent:Zach pred:relationshipToReviewer ent:IRL_husband .
+<https://game-kg.local/entity/Zach's_Mii> a ent:Mii .
+<https://game-kg.local/entity/Zach's_Mii> pred:basedOn ent:Zach .
+ent:Lydia a ent:Character .
+<https://game-kg.local/entity/reviewer's_Mii> a ent:Mii .
+<https://game-kg.local/entity/reviewer's_Mii> pred:basedOn ent:Alana_Hagues .
+<https://game-kg.local/entity/reviewer's_cat_Mii> a ent:Mii .
+<https://game-kg.local/entity/reviewer's_cat_Mii> pred:basedOn ent:Miles .
+<https://game-kg.local/entity/reviewer's_cat_Treasure> a ent:Treasure .
+<https://game-kg.local/entity/reviewer's_cat_Treasure> pred:basedOn ent:Miles .
+ent:death a ent:LexiconWord .
+ent:silver-haired_man a ent:ConversationTopic .
+ent:fried_spring_rolls a ent:Food .
+ent:milkshake a ent:Food .
+ent:Final_Fantasy_IX a ent:Game .
+ent:Final_Fantasy_VII a ent:Game .
+ent:Devil_May_Cry a ent:GameSeries .
+ent:Berserk a ent:MediaSeries .
+ent:Animal_Crossing a ent:GameSeries .
+ent:Nathan_Fielder_show a ent:TVShow .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Observation .
+ent:claim1 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim1 pred:aspect ent:genre .
+ent:claim1 pred:comparedTo ent:The_Sims .
+ent:claim1 pred:evidence "This isn't a life sim, it's more like a simplistic, absurdist, Nintendo-esque take on The Sims" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about ent:player_island .
+ent:claim2 pred:aspect ent:player_role .
+ent:claim2 pred:evidence "You are the master of your own island" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Observation .
+ent:claim3 pred:about ent:player_island .
+ent:claim3 pred:aspect ent:population .
+ent:claim3 pred:evidence "which you populate with Miis of all kinds: yourself, real-life family members, friends, celebrities, or characters from TV shows and media you love (or hate)" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:progression .
+ent:claim4 pred:aspect ent:island_expansion .
+ent:claim4 pred:evidence "Add more Miis to your island and you unlock more stores and buildings, plus your island will gradually get bigger" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Observation .
+ent:claim5 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim5 pred:aspect ent:core_activity .
+ent:claim5 pred:evidence "This is all about creating Miis and letting them live their lives" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Praise .
+ent:claim6 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim6 pred:aspect ent:humor .
+ent:claim6 pred:sentiment ent:positive .
+ent:claim6 pred:evidence "Living the Dream started off as one of the funniest video games I've ever played" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Praise .
+ent:claim7 pred:about ent:Mii_creator .
+ent:claim7 pred:aspect ent:detail .
+ent:claim7 pred:sentiment ent:positive .
+ent:claim7 pred:evidence "The Mii creator is absurdly detailed with hundreds of options and the ability to draw on your character's face" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Praise .
+ent:claim8 pred:about ent:voice_filters .
+ent:claim8 pred:aspect ent:humor .
+ent:claim8 pred:sentiment ent:positive .
+ent:claim8 pred:evidence "that's when the uncontrollable giggles kick in" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Praise .
+ent:claim9 pred:about ent:Mii_interactions .
+ent:claim9 pred:aspect ent:humor .
+ent:claim9 pred:sentiment ent:positive .
+ent:claim9 pred:evidence "I got to witness some of the most absurdly funny interactions" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Observation .
+ent:claim10 pred:about ent:Mii_dreams .
+ent:claim10 pred:aspect ent:examples .
+ent:claim10 pred:evidence "Seances with rabbits, coral, or shells, spring rides through safari parks, an avalanche of chocolate-chip cakes" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Observation .
+ent:claim11 pred:about ent:restaurant_scenario .
+ent:claim11 pred:aspect ent:presentation .
+ent:claim11 pred:comparedTo ent:sitcom .
+ent:claim11 pred:comparedTo ent:Nathan_Fielder_show .
+ent:claim11 pred:evidence "some Miis gathered at the local restaurant and a sitcom-like scenario would play out" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim12 pred:aspect ent:interactivity .
+ent:claim12 pred:evidence "Living the Dream is much more interactive than Tomodachi Life was on 3DS" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:Miis .
+ent:claim13 pred:aspect ent:autonomy .
+ent:claim13 pred:evidence "Miis will actually walk around the island now and talk to other Miis themselves" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:Miis .
+ent:claim14 pred:aspect ent:direct_manipulation .
+ent:claim14 pred:evidence "you can pick them up and take them to any place of your choosing, have them stare at trees or use vending machines, or sit at tables on their own" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:happiness .
+ent:claim15 pred:aspect ent:progression_role .
+ent:claim15 pred:evidence "Raising happiness is the one thing you really want to do in Living the Dream, as doing so gives you wishes" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Observation .
+ent:claim16 pred:about ent:Mii_preferences .
+ent:claim16 pred:aspect ent:discovery_method .
+ent:claim16 pred:evidence "figure out what kind of clothes, gifts, or foods each Mii likes - which is basically trial-and-error" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:Troubles .
+ent:claim17 pred:aspect ent:problem_solving .
+ent:claim17 pred:evidence "solve their Troubles by talking to them when they have a little bubble above their heads" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim18 pred:aspect ent:session_structure .
+ent:claim18 pred:evidence "There's a rhythm to Living the Dream, a kind of short-session game" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Observation .
+ent:claim19 pred:about ent:short-session_loop .
+ent:claim19 pred:aspect ent:activities .
+ent:claim19 pred:evidence "see what new food items the shop has, how much money I'll spend on clothes, and go around and fix Miis' problems" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Observation .
+ent:claim20 pred:about ent:minigames .
+ent:claim20 pred:aspect ent:examples .
+ent:claim20 pred:evidence "Sometimes I'll play a minigame with a few of them, like bowling, or What's Missing?" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:in-game_lexicon .
+ent:claim21 pred:aspect ent:custom_words .
+ent:claim21 pred:evidence "as long as I've introduced the word 'death' to the in-game lexicon" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Observation .
+ent:claim22 pred:about ent:emergent_character_scenarios .
+ent:claim22 pred:aspect ent:cross-media_examples .
+ent:claim22 pred:evidence "Dante from Devil May Cry can talk to Guts from Berserk about 'a silver-haired man'" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Observation .
+ent:claim23 pred:about ent:relationships .
+ent:claim23 pred:aspect ent:outcomes .
+ent:claim23 pred:evidence "Romances, marriages, and relationships can flourish or fizzle out with a little encouragement" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:custom_creations .
+ent:claim24 pred:aspect ent:cat_drawing .
+ent:claim24 pred:evidence "I can even draw an approximation of my cat as a Mii or as a Treasure to give to another resident" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Praise .
+ent:claim25 pred:about ent:Mii_design .
+ent:claim25 pred:aspect ent:accessibility .
+ent:claim25 pred:sentiment ent:positive .
+ent:claim25 pred:evidence "you don't have to be good at drawing to design a hilarious congregation of Miis" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Praise .
+ent:claim26 pred:about ent:creativity .
+ent:claim26 pred:aspect ent:breadth .
+ent:claim26 pred:sentiment ent:positive .
+ent:claim26 pred:evidence "the creativity is incredible across the board" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Observation .
+ent:claim27 pred:about ent:customization .
+ent:claim27 pred:aspect ent:creative_tools .
+ent:claim27 pred:evidence "you can actually design structures ... create interiors and exteriors for your Mii's houses, design your own food, books, and video games, and even create custom pathways" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Observation .
+ent:claim28 pred:about ent:Moomintroll .
+ent:claim28 pred:aspect ent:custom_structure_preference .
+ent:claim28 pred:evidence "Moomintroll has become fond of sleeping next to my strange purple Eiffel Tower" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:touchscreen_functionality .
+ent:claim29 pred:aspect ent:supported_uses .
+ent:claim29 pred:evidence "You can use the touchscreen for all of these things, and for a few other moments in-game, like petting your Miis and using the in-game keyboard" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Critique .
+ent:claim30 pred:about ent:touchscreen_functionality .
+ent:claim30 pred:aspect ent:limitations .
+ent:claim30 pred:sentiment ent:negative .
+ent:claim30 pred:evidence "the touchscreen functionality is weirdly limited" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Critique .
+ent:claim31 pred:about ent:touchscreen_functionality .
+ent:claim31 pred:aspect ent:unsupported_interactions .
+ent:claim31 pred:sentiment ent:negative .
+ent:claim31 pred:evidence "I can't use it to pick up my Miis or decorate my island in Build Mode. I can't even use it in most menus" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Critique .
+ent:claim32 pred:about ent:Mouse_Mode_implementation .
+ent:claim32 pred:aspect ent:Switch_2_support .
+ent:claim32 pred:sentiment ent:negative .
+ent:claim32 pred:evidence "the lack of Mouse Mode implementation on Switch 2" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Praise .
+ent:claim33 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim33 pred:aspect ent:visuals .
+ent:claim33 pred:sentiment ent:positive .
+ent:claim33 pred:evidence "Living the Dream looks great on both Switch 1 and Switch 2" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Observation .
+ent:claim34 pred:about ent:Switch_2_version .
+ent:claim34 pred:aspect ent:resolution .
+ent:claim34 pred:evidence "with the latter getting a resolution boost" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Critique .
+ent:claim35 pred:about ent:Switch_2_version .
+ent:claim35 pred:aspect ent:frame_rate .
+ent:claim35 pred:sentiment ent:negative .
+ent:claim35 pred:evidence "I'm surprised the game runs at 30fps" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Critique .
+ent:claim36 pred:about ent:dream_sequences .
+ent:claim36 pred:aspect ent:performance .
+ent:claim36 pred:sentiment ent:negative .
+ent:claim36 pred:evidence "it drops frames thanks to some high-octane falling action" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Observation .
+ent:claim37 pred:about ent:Nintendo .
+ent:claim37 pred:aspect ent:requested_updates .
+ent:claim37 pred:evidence "I hope Nintendo at least adds Mouse Mode and perhaps expands the number of Miis you can have on the island" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Critique .
+ent:claim38 pred:about ent:Mii_count .
+ent:claim38 pred:aspect ent:reduction_from_3DS .
+ent:claim38 pred:sentiment ent:negative .
+ent:claim38 pred:evidence "70, down from 100 on 3DS" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Praise .
+ent:claim39 pred:about ent:Build_Mode .
+ent:claim39 pred:aspect ent:preview_impression .
+ent:claim39 pred:sentiment ent:positive .
+ent:claim39 pred:evidence "this was one of my favourite parts of the preview period" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Critique .
+ent:claim40 pred:about ent:Build_Mode_decorations .
+ent:claim40 pred:aspect ent:variety .
+ent:claim40 pred:sentiment ent:negative .
+ent:claim40 pred:evidence "as I unlocked more and more decorations, the variety felt a little limited" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Praise .
+ent:claim41 pred:about ent:Build_Mode .
+ent:claim41 pred:aspect ent:simplicity .
+ent:claim41 pred:sentiment ent:positive .
+ent:claim41 pred:evidence "I still redecorate and rearrange my island frequently thanks to how simple it is" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Critique .
+ent:claim42 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim42 pred:aspect ent:core_experience_without_customization .
+ent:claim42 pred:sentiment ent:negative .
+ent:claim42 pred:evidence "without the customisation options, Living the Dream is basically an elaborate game of watching goldfish and imagining personalities for them" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Critique .
+ent:claim43 pred:about ent:novelty .
+ent:claim43 pred:aspect ent:longevity .
+ent:claim43 pred:sentiment ent:negative .
+ent:claim43 pred:evidence "the novelty of the bizarre hijinks wore off after about 10 hours" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Observation .
+ent:claim44 pred:about ent:review_playtime .
+ent:claim44 pred:aspect ent:duration .
+ent:claim44 pred:evidence "I'm more than triple that now" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Critique .
+ent:claim45 pred:about ent:repeated_events .
+ent:claim45 pred:aspect ent:repetition .
+ent:claim45 pred:sentiment ent:negative .
+ent:claim45 pred:evidence "I've seen at least five different Miis ride a spring bear in front of a realistic photo of a lion" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Critique .
+ent:claim46 pred:about ent:repeated_events .
+ent:claim46 pred:aspect ent:repetition .
+ent:claim46 pred:sentiment ent:negative .
+ent:claim46 pred:evidence "I've watched multiple residents get stuck in a hiccup rut" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Critique .
+ent:claim47 pred:about ent:game_loop .
+ent:claim47 pred:aspect ent:repetition .
+ent:claim47 pred:sentiment ent:negative .
+ent:claim47 pred:evidence "I felt like I was falling into the same rhythms all the time" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Critique .
+ent:claim48 pred:about ent:game_loop .
+ent:claim48 pred:aspect ent:engagement .
+ent:claim48 pred:sentiment ent:negative .
+ent:claim48 pred:evidence "I got bored of the loop" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:MixedEvaluation .
+ent:claim49 pred:about ent:short_play_sessions .
+ent:claim49 pred:aspect ent:mitigating_repetition .
+ent:claim49 pred:sentiment ent:mixed .
+ent:claim49 pred:evidence "which the short play sessions helped with, but it sometimes felt meaningless" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Critique .
+ent:claim50 pred:about ent:romance_targeting .
+ent:claim50 pred:aspect ent:reliability .
+ent:claim50 pred:sentiment ent:negative .
+ent:claim50 pred:evidence "Trying to get certain Miis to fall in love, especially the more Miis you have, sometimes felt a little hit-and-miss" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Praise .
+ent:claim51 pred:about ent:marriage_outcome .
+ent:claim51 pred:aspect ent:reward .
+ent:claim51 pred:sentiment ent:positive .
+ent:claim51 pred:evidence "It did make the eventual joining together and marriage all the sweeter" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Observation .
+ent:claim52 pred:about ent:relationship_drama .
+ent:claim52 pred:aspect ent:squabbles .
+ent:claim52 pred:evidence "we had a squabble over something absolutely ridiculous" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Praise .
+ent:claim53 pred:about ent:relationships .
+ent:claim53 pred:aspect ent:repairability .
+ent:claim53 pred:sentiment ent:positive .
+ent:claim53 pred:evidence "you can usually repair those relationships" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Praise .
+ent:claim54 pred:about ent:relationships .
+ent:claim54 pred:aspect ent:drama .
+ent:claim54 pred:sentiment ent:positive .
+ent:claim54 pred:evidence "it adds a little more drama to friendships and dating" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Praise .
+ent:claim55 pred:about ent:relationships .
+ent:claim55 pred:aspect ent:improvements .
+ent:claim55 pred:sentiment ent:positive .
+ent:claim55 pred:evidence "relationships are another area where Living the Dream has made big strides forward" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Praise .
+ent:claim56 pred:about ent:relationship_restrictions .
+ent:claim56 pred:aspect ent:gender_inclusivity .
+ent:claim56 pred:sentiment ent:positive .
+ent:claim56 pred:evidence "The game has no restrictions on gender or relationships" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Praise .
+ent:claim57 pred:about ent:identity_options .
+ent:claim57 pred:aspect ent:inclusivity .
+ent:claim57 pred:sentiment ent:positive .
+ent:claim57 pred:evidence "the addition of a non-binary gender option, choice of pronouns, and lack of clothing restrictions means this is a win for everyone" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Praise .
+ent:claim58 pred:about ent:creating_Miis .
+ent:claim58 pred:aspect ent:personal_comfort .
+ent:claim58 pred:sentiment ent:positive .
+ent:claim58 pred:evidence "Creating a plethora of Miis has been a bit of a tonic for me over the past few weeks" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Praise .
+ent:claim59 pred:about ent:creating_Miis .
+ent:claim59 pred:aspect ent:favorite_element .
+ent:claim59 pred:sentiment ent:positive .
+ent:claim59 pred:evidence "is the most surprising thing I love about Living the Dream" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:MixedEvaluation .
+ent:claim60 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim60 pred:aspect ent:improvements_over_original .
+ent:claim60 pred:sentiment ent:mixed .
+ent:claim60 pred:evidence "despite all of the improvements the game makes over the original Tomodachi Life, I feel myself slipping back into that rhythm that has worn me out a little" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Critique .
+ent:claim61 pred:about ent:preference_discovery .
+ent:claim61 pred:aspect ent:tedium .
+ent:claim61 pred:sentiment ent:negative .
+ent:claim61 pred:evidence "I've sat blank-faced, trying to figure out whether Guts likes fried spring rolls or milkshake" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Critique .
+ent:claim62 pred:about ent:sharing_experience .
+ent:claim62 pred:aspect ent:online_restrictions .
+ent:claim62 pred:sentiment ent:negative .
+ent:claim62 pred:evidence "I wish it's an experience I could share with others a little easier, too, but with the online restrictions ... it feels a lot more solitary than it should" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:MixedEvaluation .
+ent:claim63 pred:about ent:Mii_sharing_restriction .
+ent:claim63 pred:aspect ent:reviewer_understanding .
+ent:claim63 pred:sentiment ent:mixed .
+ent:claim63 pred:evidence "including restricting sharing Miis, which I do understand" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Praise .
+ent:claim64 pred:about ent:unlocking_new_things .
+ent:claim64 pred:aspect ent:motivation .
+ent:claim64 pred:sentiment ent:positive .
+ent:claim64 pred:evidence "Unlocking new things brings a little spark to it" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:MixedEvaluation .
+ent:claim65 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim65 pred:aspect ent:overall_experience .
+ent:claim65 pred:sentiment ent:mixed .
+ent:claim65 pred:evidence "I'd say I've been Living the Nice Life rather than the Dream, and that's okay" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Praise .
+ent:claim66 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim66 pred:aspect ent:strangeness .
+ent:claim66 pred:sentiment ent:positive .
+ent:claim66 pred:evidence "Tomodachi Life: Living the Dream is the strangest thing you'll play from Nintendo" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Praise .
+ent:claim67 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim67 pred:aspect ent:laughs .
+ent:claim67 pred:sentiment ent:positive .
+ent:claim67 pred:evidence "bringing with it laughs ... in abundance" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim68 pred:aspect ent:creativity .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "bringing with it ... creativity in abundance" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Critique .
+ent:claim69 pred:about <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:claim69 pred:aspect ent:structure .
+ent:claim69 pred:sentiment ent:negative .
+ent:claim69 pred:evidence "it follows a familiar structure that isn't always enthralling or hilarious" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Praise .
+ent:claim70 pred:about ent:Tomodachi_fans .
+ent:claim70 pred:aspect ent:audience_fit .
+ent:claim70 pred:sentiment ent:positive .
+ent:claim70 pred:evidence "Tomodachi fans will certainly be living the dream with this new entry" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Critique .
+ent:claim71 pred:about ent:reviewer_retention .
+ent:claim71 pred:aspect ent:desire_to_return .
+ent:claim71 pred:sentiment ent:negative .
+ent:claim71 pred:evidence "I'm not desperate to keep coming back to my island" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Critique .
+ent:claim72 pred:about ent:variety .
+ent:claim72 pred:aspect ent:amount .
+ent:claim72 pred:sentiment ent:negative .
+ent:claim72 pred:evidence "A little more variety would've been welcome" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Praise .
+ent:claim73 pred:about ent:customisation .
+ent:claim73 pred:aspect ent:return_motivation .
+ent:claim73 pred:sentiment ent:positive .
+ent:claim73 pred:evidence "the customisation ... will have me peep in every so often for a little pick-me-up" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Praise .
+ent:claim74 pred:about ent:emergent_character_scenarios .
+ent:claim74 pred:aspect ent:return_motivation .
+ent:claim74 pred:sentiment ent:positive .
+ent:claim74 pred:evidence "the thought of my cat being best friends with DMC's Dante, will have me peep in every so often for a little pick-me-up" .

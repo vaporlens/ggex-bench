@@ -1,0 +1,202 @@
+[
+  {
+    "gameName": "Crimson Desert",
+    "reviewUrl": "https://www.eurogamer.net/crimson-desert-review",
+    "txtFile": "eurogamer-crimson-desert-review.txt",
+    "ttlFile": "eurogamer-crimson-desert-review-assess.ttl",
+    "characterCount": 11553,
+    "wordCount": 1852,
+    "tripleCount": 515,
+    "claimsTtlFile": "eurogamer-crimson-desert-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Mouse: P.I. for Hire",
+    "reviewUrl": "https://www.ign.com/articles/mouse-pi-for-hire-review",
+    "txtFile": "ign-mouse-pi-for-hire-review.txt",
+    "ttlFile": "ign-mouse-pi-for-hire-review-assess.ttl",
+    "characterCount": 10304,
+    "wordCount": 1872,
+    "tripleCount": 788,
+    "claimsTtlFile": "ign-mouse-pi-for-hire-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Pragmata",
+    "reviewUrl": "https://www.pcgamer.com/games/third-person-shooter/pragmata-review/",
+    "txtFile": "pcgamer-pragmata-review.txt",
+    "ttlFile": "pcgamer-pragmata-review-assess.ttl",
+    "characterCount": 9300,
+    "wordCount": 1576,
+    "tripleCount": 515,
+    "claimsTtlFile": "pcgamer-pragmata-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Baldur's Gate 3",
+    "reviewUrl": "https://gamerant.com/baldurs-gate-3-review/",
+    "txtFile": "gamerant-baldurs-gate-3-review.txt",
+    "ttlFile": "gamerant-baldurs-gate-3-review-assess.ttl",
+    "characterCount": 12726,
+    "wordCount": 2189,
+    "tripleCount": 485,
+    "claimsTtlFile": "gamerant-baldurs-gate-3-review.ttl"
+  },
+  {
+    "gameName": "Esoteric Ebb",
+    "reviewUrl": "https://www.dualshockers.com/esoteric-ebb-review/",
+    "txtFile": "dualshockers-esoteric-ebb-review.txt",
+    "ttlFile": "dualshockers-esoteric-ebb-review-assess.ttl",
+    "characterCount": 11961,
+    "wordCount": 2165,
+    "tripleCount": 860,
+    "claimsTtlFile": "dualshockers-esoteric-ebb-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Mewgenics",
+    "reviewUrl": "https://www.shacknews.com/article/148080/mewgenics-review-score",
+    "txtFile": "shacknews-mewgenics-review.txt",
+    "ttlFile": "shacknews-mewgenics-review-assess.ttl",
+    "characterCount": 7481,
+    "wordCount": 1285,
+    "tripleCount": 670,
+    "claimsTtlFile": "shacknews-mewgenics-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Resident Evil Requiem",
+    "reviewUrl": "https://gameinformer.com/review/resident-evil-requiem/a-sublime-sepulchre",
+    "txtFile": "gameinformer-resident-evil-requiem-review.txt",
+    "ttlFile": "gameinformer-resident-evil-requiem-review-assess.ttl",
+    "characterCount": 7607,
+    "wordCount": 1307,
+    "tripleCount": 560,
+    "claimsTtlFile": "gameinformer-resident-evil-requiem-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Saros",
+    "reviewUrl": "https://www.tomsguide.com/gaming/saros-review",
+    "txtFile": "tomsguide-saros-review.txt",
+    "ttlFile": "tomsguide-saros-review-assess.ttl",
+    "characterCount": 9994,
+    "wordCount": 1650,
+    "tripleCount": 840,
+    "claimsTtlFile": "tomsguide-saros-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "MOTORSLICE",
+    "reviewUrl": "https://nichegamer.com/reviews/motorslice-review/",
+    "txtFile": "motorslice-review.txt",
+    "ttlFile": "motorslice-review-assess.ttl",
+    "characterCount": 9701,
+    "wordCount": 1685,
+    "tripleCount": 761,
+    "claimsTtlFile": "motorslice-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Diablo 4: Lord of Hatred",
+    "reviewUrl": "https://fextralife.com/diablo-4-lord-of-hatred-review/",
+    "txtFile": "diablo-4-lord-of-hatred-review.txt",
+    "ttlFile": "diablo-4-lord-of-hatred-review-assess.ttl",
+    "characterCount": 10046,
+    "wordCount": 1761,
+    "tripleCount": 833,
+    "claimsTtlFile": "diablo-4-lord-of-hatred-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Dead as Disco",
+    "reviewUrl": "https://www.gamescreed.com/review/dead-as-disco-review",
+    "txtFile": "dead-as-disco-review.txt",
+    "ttlFile": "dead-as-disco-review-assess.ttl",
+    "characterCount": 11802,
+    "wordCount": 1969,
+    "tripleCount": 992,
+    "claimsTtlFile": "dead-as-disco-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Directive 8020",
+    "reviewUrl": "https://www.gamespot.com/reviews/the-dark-pictures-anthology-has-never-been-more-adrift-directive-8020-review/1900-6418488/",
+    "txtFile": "directive-8020-review.txt",
+    "ttlFile": "directive-8020-review-assess.ttl",
+    "characterCount": 9090,
+    "wordCount": 1518,
+    "tripleCount": 623,
+    "claimsTtlFile": "directive-8020-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "REPLACED",
+    "reviewUrl": "https://www.destructoid.com/reviews/replaced-review/",
+    "txtFile": "replaced-review.txt",
+    "ttlFile": "replaced-review-assess.ttl",
+    "characterCount": 6211,
+    "wordCount": 1021,
+    "tripleCount": 545,
+    "claimsTtlFile": "replaced-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Tomodachi Life: Living the Dream",
+    "reviewUrl": "https://www.nintendolife.com/reviews/nintendo-switch/tomodachi-life-living-the-dream",
+    "txtFile": "tomodachi-life-review.txt",
+    "ttlFile": "tomodachi-life-review-assess.ttl",
+    "characterCount": 8993,
+    "wordCount": 1606,
+    "tripleCount": 660,
+    "claimsTtlFile": "tomodachi-life-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Moomintroll: Winter's Warmth",
+    "reviewUrl": "https://screenrant.com/moomintroll-winters-warmth-review/",
+    "txtFile": "moomintroll-review.txt",
+    "ttlFile": "moomintroll-review-assess.ttl",
+    "characterCount": 5279,
+    "wordCount": 925,
+    "tripleCount": 478,
+    "claimsTtlFile": "moomintroll-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "MotoGP 26",
+    "reviewUrl": "https://www.theouterhaven.net/motogp-26-review-motor-racing-in-style/",
+    "txtFile": "motogp-26-review.txt",
+    "ttlFile": "motogp-26-review-assess.ttl",
+    "characterCount": 6682,
+    "wordCount": 1166,
+    "tripleCount": 563,
+    "claimsTtlFile": "motogp-26-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Wax Heads",
+    "reviewUrl": "https://smashpad.com/wax-heads-review/",
+    "txtFile": "wax-heads-review.txt",
+    "ttlFile": "wax-heads-review-assess.ttl",
+    "characterCount": 13875,
+    "wordCount": 2430,
+    "tripleCount": 799,
+    "claimsTtlFile": "wax-heads-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Invincible VS",
+    "reviewUrl": "https://giantbomb.com/reviews/invincible-vs-review",
+    "txtFile": "invincible-vs-review.txt",
+    "ttlFile": "invincible-vs-review-assess.ttl",
+    "characterCount": 10596,
+    "wordCount": 1780,
+    "tripleCount": 732,
+    "claimsTtlFile": "invincible-vs-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Reanimal",
+    "reviewUrl": "https://www.eurogamer.net/reanimal-review",
+    "txtFile": "reanimal-review.txt",
+    "ttlFile": "reanimal-review-assess.ttl",
+    "characterCount": 8366,
+    "wordCount": 1338,
+    "tripleCount": 771,
+    "claimsTtlFile": "reanimal-review-claims-gs.ttl"
+  },
+  {
+    "gameName": "Romeo is a Dead Man",
+    "reviewUrl": "https://www.gamesradar.com/games/action/romeo-is-a-dead-man-review/",
+    "txtFile": "romeo-is-a-dead-man-review.txt",
+    "ttlFile": "romeo-is-a-dead-man-review-assess.ttl",
+    "characterCount": 7229,
+    "wordCount": 1225,
+    "tripleCount": 550,
+    "claimsTtlFile": "romeo-is-a-dead-man-review-claims-gs.ttl"
+  }
+]

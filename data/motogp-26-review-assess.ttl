@@ -1,0 +1,243 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:title "MotoGP 26 Review - Motor Racing In Style" .
+ent:article1 pred:subtitle "A steady ride that never quite hits top gear" .
+ent:article1 pred:reviewOf ent:MotoGP_26 .
+ent:article1 pred:reviewer ent:James_Clarkson .
+ent:article1 pred:publicationDate "2026-05-03" .
+
+ent:MotoGP_26 a ent:RacingGame .
+ent:MotoGP_26 a ent:SimulationRacingGame .
+ent:MotoGP_26 pred:seriesEntry ent:MotoGP_series .
+ent:MotoGP_26 pred:developer <https://game-kg.local/entity/Milestone_S.r.l.> .
+ent:MotoGP_26 pred:publisher <https://game-kg.local/entity/Milestone_S.r.l.> .
+ent:MotoGP_26 pred:releaseDate "2026-04-29" .
+ent:MotoGP_26 pred:platform ent:Nintendo_Switch .
+ent:MotoGP_26 pred:platform ent:Nintendo_Switch_2 .
+ent:MotoGP_26 pred:platform ent:PC .
+ent:MotoGP_26 pred:platform ent:PlayStation_5 .
+ent:MotoGP_26 pred:platform <https://game-kg.local/entity/Xbox_Series_X%7CS> .
+ent:MotoGP_26 pred:reviewedOn ent:Xbox_Series_X .
+ent:MotoGP_26 pred:genre ent:Racing .
+ent:MotoGP_26 pred:basedOn ent:MotoGP_championship .
+ent:MotoGP_26 pred:hasContent ent:official_MotoGP_teams .
+ent:MotoGP_26 pred:hasContent ent:official_MotoGP_riders .
+ent:MotoGP_26 pred:hasContent ent:official_MotoGP_circuits .
+ent:MotoGP_26 pred:hasMode ent:Career_mode .
+ent:MotoGP_26 pred:hasMode ent:My_Career .
+ent:MotoGP_26 pred:hasMode ent:online_mode .
+ent:MotoGP_26 pred:hasMode ent:Race_now .
+ent:MotoGP_26 pred:hasMode ent:time_trial .
+ent:MotoGP_26 pred:hasMode ent:split-screen .
+ent:MotoGP_26 pred:hasPlayStyle ent:Arcade .
+ent:MotoGP_26 pred:hasPlayStyle ent:Pro .
+ent:MotoGP_26 pred:hasSystem ent:handling_model .
+ent:MotoGP_26 pred:hasSystem ent:riding_assists .
+ent:MotoGP_26 pred:hasSystem ent:AI_difficulty_slider .
+ent:MotoGP_26 pred:hasSystem ent:adaptive_difficulty .
+ent:MotoGP_26 pred:hasSystem ent:control_remapping .
+ent:MotoGP_26 pred:hasSystem ent:authentic_presentation .
+ent:MotoGP_26 pred:hasSystem ent:progression .
+ent:MotoGP_26 pred:hasRidingElement ent:braking .
+ent:MotoGP_26 pred:hasRidingElement ent:lean_angles .
+ent:MotoGP_26 pred:hasRidingElement ent:throttle_control .
+ent:MotoGP_26 pred:hasTrackFeature ent:track_lights .
+ent:MotoGP_26 pred:hasTrackFeature ent:tighter_corners .
+ent:MotoGP_26 pred:hasTrackFeature ent:longer_straights .
+ent:MotoGP_26 pred:hasAudience ent:MotoGP_fans .
+ent:MotoGP_26 pred:hasAudience ent:newcomers .
+ent:MotoGP_26 pred:hasAudience ent:veterans .
+ent:MotoGP_26 pred:hasAudience ent:long-time_fans .
+ent:MotoGP_26 pred:hasAudience ent:simulation_racing_fans .
+ent:MotoGP_26 pred:hasAudience ent:motorcycle_fans .
+ent:MotoGP_26 pred:hasAudience ent:Motorheads .
+ent:MotoGP_26 pred:supportsOnlinePlayersUpTo "26" .
+ent:MotoGP_26 pred:lacksMode ent:team_manager_mode .
+ent:MotoGP_26 pred:lacksSystem ent:online_ranking .
+ent:MotoGP_26 pred:comparedTo ent:F1 .
+
+ent:James_Clarkson a ent:Person .
+ent:James_Clarkson pred:role ent:reviewer .
+
+<https://game-kg.local/entity/Milestone_S.r.l.> a ent:Company .
+<https://game-kg.local/entity/Milestone_S.r.l.> pred:developerOf ent:MotoGP_26 .
+<https://game-kg.local/entity/Milestone_S.r.l.> pred:publisherOf ent:MotoGP_26 .
+
+ent:MotoGP_series a ent:GameSeries .
+ent:MotoGP_series pred:hasEntry ent:MotoGP_26 .
+ent:MotoGP_series pred:seriesLength ent:long-running .
+ent:MotoGP_series pred:racingType ent:two-wheeled_racing .
+
+ent:MotoGP_championship a ent:MotorsportChampionship .
+ent:MotoGP_championship pred:hasTeams ent:official_MotoGP_teams .
+ent:MotoGP_championship pred:hasRiders ent:official_MotoGP_riders .
+ent:MotoGP_championship pred:hasCircuits ent:official_MotoGP_circuits .
+
+ent:official_MotoGP_teams a ent:TeamGroup .
+ent:official_MotoGP_riders a ent:RiderGroup .
+ent:official_MotoGP_circuits a ent:CircuitGroup .
+
+ent:Career_mode a ent:GameMode .
+ent:Career_mode pred:returnsIn ent:MotoGP_26 .
+ent:Career_mode pred:allowsActivity ent:climb_ranks .
+ent:Career_mode pred:allowsActivity ent:manage_team_across_seasons .
+ent:Career_mode pred:hasQuality ent:functional .
+ent:Career_mode pred:hasQuality ent:occasionally_engaging .
+ent:Career_mode pred:hasIssue ent:does_not_evolve_formula .
+
+ent:My_Career a ent:GameMode .
+ent:My_Career pred:allowsActivity ent:race_for_team .
+ent:My_Career pred:allowsActivity ent:affect_bike .
+ent:My_Career pred:allowsActivity ent:start_in_MotoG3 .
+ent:My_Career pred:allowsActivity ent:progress_to_MotoGP .
+ent:My_Career pred:becomesRepetitiveWith ent:same_tracks .
+ent:My_Career pred:becomesRepetitiveWith ent:same_AI .
+
+ent:online_mode a ent:GameMode .
+ent:online_mode pred:allowsActivity ent:host_lobby .
+ent:online_mode pred:allowsActivity ent:join_lobby .
+ent:online_mode pred:supportsOnlinePlayersUpTo "26" .
+ent:online_mode pred:lacksSystem ent:online_ranking .
+
+ent:Race_now a ent:GameMode .
+ent:Race_now pred:allowsActivity ent:single_track_race .
+ent:Race_now pred:allowsActivity ent:time_trial .
+
+ent:split-screen a ent:GameMode .
+ent:split-screen pred:includedIn ent:MotoGP_26 .
+
+ent:Arcade a ent:PlayStyle .
+ent:Arcade pred:intendedFor ent:new_players .
+ent:Arcade pred:hasFeature ent:assistance .
+ent:Arcade pred:hasFeature ent:guidance .
+
+ent:Pro a ent:PlayStyle .
+ent:Pro pred:intendedFor ent:experienced_players .
+ent:Pro pred:experienceType ent:Authentic .
+ent:Pro pred:lacksFeature ent:assistance .
+ent:Pro pred:lacksFeature ent:guidance .
+
+ent:riding_assists a ent:AccessibilityFeature .
+ent:riding_assists pred:canAssistWith ent:braking .
+ent:riding_assists pred:canAssistWith ent:steering .
+ent:riding_assists pred:canAssistWith ent:acceleration .
+
+ent:control_remapping a ent:AccessibilityFeature .
+ent:control_remapping pred:supportsAccessibilityFor ent:players_unable_to_hold_a_controller_fully .
+
+ent:AI_difficulty_slider a ent:DifficultyFeature .
+ent:AI_difficulty_slider pred:canAdjust ent:challenge .
+
+ent:adaptive_difficulty a ent:DifficultyFeature .
+
+ent:team_manager_mode a ent:GameMode .
+ent:team_manager_mode pred:similarToModeIn ent:F1 .
+ent:team_manager_mode pred:wouldAllowActivity ent:choose_racers .
+ent:team_manager_mode pred:wouldAllowActivity ent:manage_bike .
+ent:team_manager_mode pred:wouldAllowActivity <https://game-kg.local/entity/manage_R%26D> .
+
+ent:F1 a ent:RacingGameSeries .
+ent:F1 pred:hasMode ent:team_manager_mode .
+
+ent:MotoGP a ent:RacingClass .
+ent:MotoG3 a ent:RacingClass .
+ent:MotoG3 pred:careerPrecedes ent:MotoGP .
+
+ent:track_lights a ent:TrackFeature .
+ent:tighter_corners a ent:TrackFeature .
+ent:longer_straights a ent:TrackFeature .
+
+ent:braking a ent:RidingElement .
+ent:lean_angles a ent:RidingElement .
+ent:throttle_control a ent:RidingElement .
+
+ent:same_tracks a ent:TrackRepetition .
+ent:same_AI a ent:OpponentPattern .
+
+ent:online_ranking a ent:OnlineSystem .
+
+# Facet Assessments Link
+ent:MotoGP_26 pred:hasAssessment ent:MotoGP_26_OverallAssessment,
+        ent:MotoGP_26_WorldPresentationAssessment,
+        ent:MotoGP_26_NarrativeCharacterAssessment,
+        ent:MotoGP_26_CombatAssessment,
+        ent:MotoGP_26_SystemsOnboardingAssessment,
+        ent:MotoGP_26_ActivitiesProgressionAssessment,
+        ent:MotoGP_26_PerformanceAssessment,
+        ent:MotoGP_26_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:MotoGP_26_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:slick_technical_soundness, ent:dependable_experience, ent:strong_core_racing, ent:good_racer ;
+    pred:negative ent:plays_it_safe, ent:lacks_innovation, ent:doesnt_find_extra_gear, ent:missing_team_management_mode ;
+    pred:mixedQuality ent:steady_ride_without_top_gear, ent:confident_lap_without_pole_position, ent:functional_but_uninspired, ent:refinement_over_step_forward ;
+    pred:comparedTo ent:F1 ;
+    pred:summary "MotoGP 26 is perceived as a slick, technically sound, and dependable two-wheeled racing simulation. It delivers enjoyable and strong core racing with rewarding lap satisfaction, but it is held back by playing things too safe and lacking significant game-to-game innovation. While everything works and it provides a functional ride, it represents more of a refinement than a true step forward, ultimately failing to find the extra gear to push it into pole position." .
+
+# 2. World and Presentation Assessment
+ent:MotoGP_26_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:feature ent:track_lights, ent:tighter_corners, ent:longer_straights, ent:authentic_presentation ;
+    pred:positive ent:heavy_lifting_presentation, ent:fantastic_visuals, ent:authentic_broadcast_feel, ent:tangible_sense_of_speed, ent:looks_the_part ;
+    pred:negative ent:not_a_night-and-day_leap ;
+    pred:observation ent:bikes_glinting_under_lights, ent:threading_tighter_corners_and_straights ;
+    pred:summary "The visual presentation of MotoGP 26 is highly praised for doing a lot of heavy lifting. Running on Xbox Series X, the races look fantastic with bikes glinting under track lights and circuits providing an authentic broadcast atmosphere. A tangible sense of speed is felt particularly on long straights and when threading through tight corners, and while the visual improvement is not a night-and-day leap over previous entries, it remains polished enough to feel completely current." .
+
+# 3. Narrative and Characters Assessment
+ent:MotoGP_26_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:complete_motogp_license ;
+    pred:negative ent:routine_off-track_elements ;
+    pred:observation ent:official_MotoGP_teams, ent:official_MotoGP_riders, ent:official_MotoGP_circuits, ent:MotoGP_championship, ent:Career_mode ;
+    pred:summary "As a licensed sports simulation, MotoGP 26 does not feature a traditional story or narrative characters, instead focusing entirely on capturing the real-world MotoGP championship with its full roster of official teams, riders, and circuits. Career mode maps this onto a progression ladder starting in MotoG3 and moving up to MotoGP, though the off-track career elements feel routine and fail to evolve the formula in a meaningful way." .
+
+# 4. Combat Assessment
+ent:MotoGP_26_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:braking, ent:lean_angles, ent:throttle_control, ent:handling_model ;
+    pred:positive ent:strong_core_racing_action, ent:satisfying_race_tension, ent:rewarding_lap_mastery, ent:solid_bike_weight, ent:rides_well ;
+    pred:negative ent:forgiving_handling_for_veterans ;
+    pred:summary "The core moment-to-moment gameplay consists of highly satisfying on-track racing action. Pushing for positions in tight battles corner after corner provides great tension and satisfaction. The physical riding model is excellent, giving the bikes a solid sense of weight and making manual control of braking, lean angles, and throttle control feel deeply rewarding when nailing a clean lap, though the overall handling model may feel slightly too forgiving in places for seasoned veterans." .
+
+# 5. Systems and Onboarding Assessment
+ent:MotoGP_26_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:riding_assists, ent:AI_difficulty_slider, ent:adaptive_difficulty, ent:control_remapping, ent:Arcade, ent:Pro ;
+    pred:positive ent:approachability_for_newcomers, ent:flexible_difficulty_options, ent:praise-worthy_control_remapping, ent:outstanding_accessibility, ent:broad_audience_reach ;
+    pred:negative ent:relying_on_difficulty_alone ;
+    pred:summary "MotoGP 26 features exceptional onboarding and accessibility systems. Players can choose between two main play styles: Arcade, which offers plenty of assistance and automated riding aids (braking, steering, and acceleration) to make it highly approachable for newcomers, and Pro, which presents an authentic simulation without hand-holding. With flexible AI difficulty sliders, adaptive difficulty, and a stellar control remapping feature, the game stands out by allowing every motorhead—including players unable to hold a controller fully—to participate." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:MotoGP_26_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:Career_mode, ent:My_Career, ent:online_mode, ent:Race_now, ent:time_trial, ent:split-screen, ent:team_manager_mode ;
+    pred:positive ent:nice_career_ladder, ent:surprising_split-screen ;
+    pred:negative ent:repetitive_career_mode, ent:routine_off-track_elements, ent:steady_but_unexciting_progression, ent:limited_career_scope, ent:missing_team_management_mode, ent:basic_online_mode, ent:no_online_ranking, ent:online_lack_of_stakes, ent:standard_race_now_options ;
+    pred:comparedTo ent:F1 ;
+    pred:summary "Activities and progression in MotoGP 26 are highly mixed. On the positive side, climbing the ranks from MotoG3 to MotoGP in career mode is satisfying, and the inclusion of local split-screen is a pleasant surprise. However, the career mode feels dated and repetitive, lacking the deeper team-management and R&D systems found in competing titles like F1, which limits its staying power. Online multiplayer is also disappointing; it is extremely basic, lacking any ranked matchmaking, which often turns the 26-player lobby races into stakes-free demolition derbies." .
+
+# 7. Technical Performance Assessment
+ent:MotoGP_26_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:platform ent:Xbox_Series_X ;
+    pred:positive ent:slick_technical_stability, ent:fantastic_performance_on_xbox_series_x ;
+    pred:summary "The game runs extremely well on a technical level, particularly on the reviewed Xbox Series X platform. It maintains a stable and slick frame rate with no performance hiccups, graphical glitches, or software crashes reported, delivering a highly dependable and technically polished gaming experience." .
+
+# 8. Recommendation Assessment
+ent:MotoGP_26_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:mixed ;
+    pred:recommendedFor ent:simulation_racing_fans, ent:motorcycle_fans, ent:newcomers, ent:Motorheads ;
+    pred:notRecommendedFor ent:veterans_seeking_deep_innovation, ent:players_seeking_ranked_online_play ;
+    pred:comparedTo ent:F1 ;
+    pred:summary "MotoGP 26 comes as a mixed recommendation. It is highly recommended for newcomers looking for a friendly and highly customizable entry point to two-wheeled racing, as well as simulation fans and motorheads seeking a polished, dependable racing experience on the track. However, it is not recommended for franchise veterans expecting significant gameplay innovation, robust team-management systems comparable to F1, or players seeking structured, high-stakes online matchmaking." .

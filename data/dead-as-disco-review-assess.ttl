@@ -1,0 +1,327 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Dead_as_Disco .
+ent:article1 pred:reviewer ent:Wasbir_Sadat .
+ent:article1 pred:publicationDate "2026-05-08" .
+ent:Dead_as_Disco a ent:RhythmActionGame .
+ent:Dead_as_Disco a ent:BeatEmUpGame .
+ent:Dead_as_Disco a ent:ActionGame .
+ent:Dead_as_Disco a ent:IndependentGame .
+ent:Dead_as_Disco pred:developer ent:Brain_Jar_Games .
+ent:Dead_as_Disco pred:developmentStatus ent:EarlyAccess .
+ent:Dead_as_Disco pred:hasProtagonist ent:Charlie_Disco .
+ent:Dead_as_Disco pred:hasPlayableCharacter ent:Charlie_Disco .
+ent:Dead_as_Disco pred:hasFaction ent:Idols .
+ent:Dead_as_Disco pred:hasLocation ent:Encore .
+ent:Dead_as_Disco pred:hasLocation ent:Encore_hub .
+ent:Dead_as_Disco pred:hasLocation ent:lounge .
+ent:Dead_as_Disco pred:hasLocation ent:bright_metro_stop .
+ent:Dead_as_Disco pred:hasLocation ent:fast-moving_trains .
+ent:Dead_as_Disco pred:hasLocation ent:cosmic_arenas .
+ent:Dead_as_Disco pred:hasSetting ent:afterlife .
+ent:Dead_as_Disco pred:hasTheme ent:music_business .
+ent:Dead_as_Disco pred:hasTheme ent:fame .
+ent:Dead_as_Disco pred:hasTheme ent:vanity .
+ent:Dead_as_Disco pred:hasTheme ent:celebrity_culture .
+ent:Dead_as_Disco pred:hasActivity ent:dancing .
+ent:Dead_as_Disco pred:hasActivity ent:punching .
+ent:Dead_as_Disco pred:hasActivity ent:kicking .
+ent:Dead_as_Disco pred:hasActivity ent:fighting_enemies .
+ent:Dead_as_Disco pred:hasActivity ent:getting_the_band_back_together .
+ent:Dead_as_Disco pred:hasActivity ent:buying_upgrades .
+ent:Dead_as_Disco pred:hasActivity ent:buying_skins .
+ent:Dead_as_Disco pred:hasActivity ent:fixing_up_the_lounge .
+ent:Dead_as_Disco pred:hasActivity ent:score_challenges .
+ent:Dead_as_Disco pred:hasActivity ent:survival-style_fights .
+ent:Dead_as_Disco pred:hasActivity ent:replaying_levels .
+ent:Dead_as_Disco pred:hasSystem ent:rhythm-based_combat .
+ent:Dead_as_Disco pred:hasSystem ent:on-beat_scoring .
+ent:Dead_as_Disco pred:hasSystem ent:Fever_meter .
+ent:Dead_as_Disco pred:hasSystem ent:Fever_Rush .
+ent:Dead_as_Disco pred:hasSystem ent:custom_music_system .
+ent:Dead_as_Disco pred:hasSystem ent:Encore_hub .
+ent:Dead_as_Disco pred:hasSystem ent:fans_currency .
+ent:Dead_as_Disco pred:hasSystem ent:skill_tree .
+ent:Dead_as_Disco pred:hasSystem ent:progression_system .
+ent:Dead_as_Disco pred:hasSystem ent:Infinite_Disco_mode .
+ent:Dead_as_Disco pred:hasSystem ent:rating_system .
+ent:Dead_as_Disco pred:hasEnemyType ent:hordes_of_enemies .
+ent:Dead_as_Disco pred:hasBossType ent:Idols .
+ent:Dead_as_Disco pred:hasArtStyle ent:comic_book-inspired_neon .
+ent:Dead_as_Disco pred:hasMusicGenre ent:pop .
+ent:Dead_as_Disco pred:hasMusicGenre ent:synthwave .
+ent:Dead_as_Disco pred:hasMusicGenre ent:hip-hop .
+ent:Dead_as_Disco pred:hasMusicGenre ent:metal .
+ent:Dead_as_Disco pred:hasTone ent:loud .
+ent:Dead_as_Disco pred:hasTone ent:flashy .
+ent:Dead_as_Disco pred:hasTone ent:silly .
+ent:Dead_as_Disco pred:hasTone ent:wacky .
+ent:Dead_as_Disco pred:hasTone ent:over-the-top .
+ent:Dead_as_Disco pred:hasTone ent:absurd .
+ent:Dead_as_Disco pred:hasWorldProperty ent:dreamlike .
+ent:Dead_as_Disco pred:hasWorldProperty ent:reality_shifting .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:disjointed_story .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:disjointed_world-building .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:confused_plot .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:unfinished_plot .
+ent:Dead_as_Disco pred:hasNarrativeIssue ent:sluggish_story_pace .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:boss_fight_drag .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:balance_issues .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:combo_resets .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:loss_of_player_control .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:off-screen_visual_signals .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:dominant_moves .
+ent:Dead_as_Disco pred:hasGameplayIssue ent:repetitive_play .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:spectacular_combat .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:addictive_flow_state .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:player_expression .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:replayability .
+ent:Dead_as_Disco pred:hasGameplayStrength ent:custom_playlists .
+ent:Dead_as_Disco pred:platformMentioned ent:Steam_Deck .
+ent:Dead_as_Disco pred:comparedTo ent:Sifu .
+ent:Dead_as_Disco pred:comparedTo ent:Hi-Fi_Rush .
+ent:Dead_as_Disco pred:comparedTo <https://game-kg.local/entity/Scott_Pilgrim_vs._the_World> .
+ent:Dead_as_Disco pred:comparedTo ent:Arkham_series .
+ent:Dead_as_Disco pred:plannedFeature ent:multiplayer .
+ent:Dead_as_Disco pred:plannedFeature ent:customization_features .
+ent:Brain_Jar_Games a ent:Company .
+ent:Brain_Jar_Games pred:developerOf ent:Dead_as_Disco .
+ent:Dead_as_Disco pred:isFirstGameOf ent:Brain_Jar_Games .
+ent:Wasbir_Sadat a ent:Person .
+ent:Wasbir_Sadat pred:role ent:Reviewer .
+ent:Charlie_Disco a ent:Character .
+ent:Charlie_Disco pred:characterRole ent:famous_drummer .
+ent:Charlie_Disco pred:characterRole ent:music_star .
+ent:Charlie_Disco pred:hasTrait ent:charismatic .
+ent:Charlie_Disco pred:hasTrait ent:likable .
+ent:Charlie_Disco pred:hasTrait ent:swaggering .
+ent:Charlie_Disco pred:hasAbility ent:light_attacks .
+ent:Charlie_Disco pred:hasAbility ent:alternate_strikes .
+ent:Charlie_Disco pred:hasAbility ent:dodges .
+ent:Charlie_Disco pred:hasAbility ent:counterattacks .
+ent:Charlie_Disco pred:hasAbility ent:takedowns .
+ent:Charlie_Disco pred:hasAbility ent:special_moves .
+ent:Charlie_Disco pred:hasAbility ent:finishers .
+ent:Charlie_Disco pred:canUnlock ent:combat_upgrades .
+ent:Charlie_Disco pred:canUnlock ent:new_moves .
+ent:Charlie_Disco pred:usesResource ent:Fever_meter .
+ent:Charlie_Disco pred:returnedAfterYears "10" .
+ent:Charlie_Disco pred:associatedWith ent:Idols .
+ent:Charlie_Disco pred:hasAnimation ent:snapping_fingers .
+ent:Charlie_Disco pred:hasAnimation ent:tapping_foot .
+ent:Charlie_Disco pred:hasMovement ent:extravagant_dance_skills .
+ent:Charlie_Disco pred:hasMovement ent:poses .
+ent:Charlie_Disco pred:hasMovement ent:swagger .
+ent:Charlie_Disco pred:hasMovement ent:silky_glides .
+ent:Charlie_Disco pred:hasUnknownMotivation "true" .
+ent:Charlie_Disco pred:mayHaveBeenShot "true" .
+ent:Idols a ent:Faction .
+ent:Idols pred:formerTeammatesOf ent:Charlie_Disco .
+ent:Idols pred:role ent:hostile_performers .
+ent:Idols pred:hasArenaTheme ent:music-themed_arenas .
+ent:Idols pred:hasAttackPattern ent:attack_routines .
+ent:Idols pred:hasStageFeature ent:stage_stunts .
+ent:Idols pred:hasDesignStyle ent:odd_forms .
+ent:Idols pred:hasDesignStyle ent:dramatic_forms .
+ent:Idols pred:hasPersonalityEffect ent:unique_levels .
+ent:Idols pred:hasPersonalityEffect ent:memorable_levels .
+ent:Encore a ent:Club .
+ent:Encore pred:resembles ent:purgatory .
+ent:Encore pred:hasHubArea ent:Encore_hub .
+ent:Encore_hub a ent:HubArea .
+ent:Encore_hub pred:usesCurrency ent:fans .
+ent:Encore_hub pred:contains ent:lounge .
+ent:Encore_hub pred:visitedBetween ent:rounds .
+ent:fans a ent:Currency .
+ent:fans a ent:Experience .
+ent:fans pred:earnedBy ent:playing .
+ent:fans pred:earnedBy ent:completing_chores .
+ent:fans pred:earnedBy ent:high-score_goals .
+ent:fans pred:earnedBy ent:levels .
+ent:fans pred:spentOn ent:upgrades .
+ent:fans pred:spentOn ent:skins .
+ent:fans pred:spentOn ent:lounge_repairs .
+ent:fans pred:spentOn ent:cosmetics .
+ent:rhythm-based_combat a ent:CombatSystem .
+ent:rhythm-based_combat pred:timedWith ent:music .
+ent:rhythm-based_combat pred:allowsOffBeatAttacks "true" .
+ent:rhythm-based_combat pred:rewards ent:on-beat_strikes .
+ent:rhythm-based_combat pred:includesAction ent:punch .
+ent:rhythm-based_combat pred:includesAction ent:kick .
+ent:rhythm-based_combat pred:includesAction ent:dodge .
+ent:rhythm-based_combat pred:includesAction ent:parry .
+ent:rhythm-based_combat pred:includesAction ent:finisher .
+ent:rhythm-based_combat pred:inspiredBy ent:Sifu .
+ent:rhythm-based_combat pred:inspiredBy ent:Arkham_series .
+ent:rhythm-based_combat pred:supportsPlayerType ent:new_players .
+ent:rhythm-based_combat pred:supportsPlayerType ent:experienced_players .
+ent:rhythm-based_combat pred:supportsGoal ent:high_scores .
+ent:rhythm-based_combat pred:supportsGoal ent:rhythm_chain_optimization .
+ent:on-beat_strikes a ent:CombatAction .
+ent:on-beat_strikes pred:hasEffect ent:more_powerful .
+ent:on-beat_strikes pred:hasEffect ent:more_visually_impressive .
+ent:on-beat_strikes pred:hasEffect ent:higher_score_chance .
+ent:Fever_meter a ent:Resource .
+ent:Fever_meter pred:builtBy ent:attacking .
+ent:Fever_meter pred:builtBy ent:staying_angry .
+ent:Fever_meter pred:enables ent:Fever_Rush .
+ent:Fever_Rush a ent:CombatMode .
+ent:Fever_Rush pred:temporarilyImproves ent:player_actions .
+ent:Fever_Rush pred:changesBattleSpeed ent:faster .
+ent:Fever_Rush pred:changesBattleDifficulty ent:easier .
+ent:Fever_Rush pred:changesPresentation ent:more_disorganized .
+ent:Fever_Rush pred:createsFeeling ent:one_with_the_music .
+ent:custom_music_system a ent:System .
+ent:custom_music_system pred:allows ent:adding_own_songs .
+ent:custom_music_system pred:allows ent:manual_BPM_changes .
+ent:custom_music_system pred:enables ent:custom_battle_experiences .
+ent:custom_music_system pred:uses ent:own_playlists .
+ent:custom_music_system pred:supportsGenre ent:heavy_metal .
+ent:custom_music_system pred:supportsGenre ent:synthwave .
+ent:custom_music_system pred:supportsGenre ent:hip-hop .
+ent:custom_music_system pred:supportsGenre ent:pop .
+ent:Infinite_Disco_mode a ent:GameMode .
+ent:Infinite_Disco_mode pred:hasChallenge ent:score_challenges .
+ent:Infinite_Disco_mode pred:hasChallenge ent:survival-style_fights .
+ent:Infinite_Disco_mode pred:supports ent:own_playlists .
+ent:Infinite_Disco_mode pred:uses ent:rating_system .
+ent:Infinite_Disco_mode pred:rewards ent:fans .
+ent:Infinite_Disco_mode pred:supports ent:upgrades .
+ent:Infinite_Disco_mode pred:supports ent:cosmetics .
+ent:skill_tree a ent:ProgressionSystem .
+ent:skill_tree pred:hasQuality ent:basic .
+ent:skill_tree pred:hasQuality ent:functional .
+ent:skill_tree pred:unlocks ent:combat_upgrades .
+ent:skill_tree pred:unlocks ent:punching_upgrades .
+ent:skill_tree pred:unlocks ent:playstyle_upgrades .
+ent:skill_tree pred:unlocks ent:new_moves .
+ent:progression_system a ent:ProgressionSystem .
+ent:progression_system pred:comparedTo ent:full_RPGs .
+ent:progression_system pred:supports ent:progressing_through_stages .
+ent:progression_system pred:supports ent:trying_out_different_tactics .
+ent:progression_system pred:grindLevel ent:not_too_grindy .
+ent:progression_system pred:happensThrough ent:repeated_play .
+ent:windmill_attack a ent:CombatMove .
+ent:windmill_attack pred:builds ent:score_increases .
+ent:windmill_attack pred:builds ent:Fever_Rush_meter .
+ent:windmill_attack pred:balanceStatus ent:overpowered .
+ent:Profit a ent:Boss .
+ent:Profit pred:hasIssue ent:off-screen_visual_signals .
+ent:Profit pred:hasIssue ent:too_many_enemy_hits .
+ent:boss_fights pred:canDragBecauseOf ent:enormous_health_pools .
+ent:boss_fights pred:possibleDesignReason ent:full_song_playback .
+ent:boss_fights pred:requiresLearning ent:counter_windows .
+ent:boss_fights pred:requiresLearning ent:patterns .
+ent:boss_encounters pred:canWaitFor ent:musical_cues .
+ent:cinematic_transitions pred:canBreakUp ent:bouts .
+ent:finishers pred:canBreakUp ent:bouts .
+ent:combo_streaks pred:canBeReset "true" .
+ent:long_movements pred:canPreventControlOf ent:Charlie_Disco .
+ent:mastery pred:moreImportantThan ent:stat_boosts .
+ent:upgrades pred:doNotTotallyChange ent:combat .
+ent:art_style pred:hasElement ent:neon_hues .
+ent:art_style pred:hasElement ent:over-the-top_motions .
+ent:art_style pred:hasElement ent:odd_locales .
+ent:art_style pred:inspiredBy ent:comic_books .
+ent:level_design pred:changesAs ent:songs_progress .
+ent:stage_changes pred:hasSpeed ent:fast .
+ent:stage_changes pred:isFeatureOf ent:Dead_as_Disco .
+ent:subway_stations pred:become ent:fast-moving_trains .
+ent:colors pred:explodeOn ent:screen .
+ent:lighting pred:changesWith ent:music .
+ent:music a ent:CoreElement .
+ent:music pred:crucialFor ent:rhythm-action_games .
+ent:game_music pred:tailoredTo ent:combat .
+ent:game_music pred:tailoredTo ent:stage_design .
+ent:sound pred:hasQuality ent:great .
+ent:audio_feedback pred:hasQuality ent:significant .
+ent:Charlie_Disco_hits pred:soundLike ent:percussion_instruments .
+ent:percussion_instrument_sound pred:supportsImpression ent:battle_and_music_go_together .
+ent:Steam_Deck a ent:HandheldGamingDevice .
+ent:Sifu a ent:Game .
+ent:Hi-Fi_Rush a ent:Game .
+<https://game-kg.local/entity/Scott_Pilgrim_vs._the_World> a ent:MediaWork .
+ent:Arkham_series a ent:GameSeries .
+ent:full_RPGs a ent:GameCategory .
+
+# Facet Assessments Link
+ent:Dead_as_Disco pred:hasAssessment ent:Dead_as_Disco_OverallAssessment,
+    ent:Dead_as_Disco_WorldPresentationAssessment,
+    ent:Dead_as_Disco_NarrativeCharacterAssessment,
+    ent:Dead_as_Disco_CombatAssessment,
+    ent:Dead_as_Disco_SystemsOnboardingAssessment,
+    ent:Dead_as_Disco_ActivitiesProgressionAssessment,
+    ent:Dead_as_Disco_PerformanceAssessment,
+    ent:Dead_as_Disco_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:Dead_as_Disco_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:solid_foundation, ent:thrilling_action, ent:addictive_music-driven_gameplay_cycle, ent:unique_personality, ent:energy_and_creativity ;
+    pred:negative ent:balance_issues, ent:sluggish_story_pace, ent:boss_fight_drag ;
+    pred:mixedQuality ent:wacky_and_absurd_tone, ent:early_access_state ;
+    pred:comparedTo ent:Sifu, ent:Hi-Fi_Rush, <https://game-kg.local/entity/Scott_Pilgrim_vs._the_World>, ent:Arkham_series ;
+    pred:summary "Dead as Disco is an extremely stylish and energetic independent rhythm beat-'em-up in Early Access with a solid foundation, thrilling action, and an addictive music-driven cycle. While it is not a perfect experience due to minor balance issues, sluggish narrative pacing, and dragging boss fights, its unique personality, creativity, and tone shine through." .
+
+# 2. World and Presentation Assessment
+ent:Dead_as_Disco_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:breathtaking_visuals, ent:comic_book-inspired_neon, ent:stage_changes, ent:environment_transformation, ent:great_sound, ent:audio_feedback, ent:excellent_voice_acting, ent:character_designs, ent:Charlie_Disco_swagger, ent:Idols_dramatic_forms, ent:vocal_enthusiasm ;
+    pred:summary "The visual and audio presentation is outstanding, characterized by breathtaking comic-book-inspired neon visuals, over-the-top motions, and amazing character designs like Charlie Disco's swagger. The soundtrack dynamically blends pop, synthwave, hip-hop, and metal, with environment transformations making fights feel like real-life music videos, backed by significant audio feedback and enthusiastic voice acting." .
+
+# 3. Narrative and Characters Assessment
+ent:Dead_as_Disco_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:charismatic_main_character, ent:fascinating_mystery ;
+    pred:negative ent:disjointed_story, ent:disjointed_world-building, ent:confused_plot, ent:unfinished_plot, ent:sluggish_story_pace, ent:relationship_clarity_issues ;
+    pred:observation ent:Charlie_Disco_returned_from_dead, ent:band_reunion_quest, ent:mysterious_shooting ;
+    pred:summary "The story is in need of further development, with a plot that feels like a disjointed first act of a larger show, characterized by sluggish pacing, confused world-building, and sudden dialogue that assumes prior knowledge of character relationships. However, Charlie Disco's charismatic personality and the intriguing mystery of his return keep players fascinated." .
+
+# 4. Combat Assessment
+ent:Dead_as_Disco_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:rhythm-based_combat, ent:on-beat_scoring, ent:Fever_meter, ent:Fever_Rush, ent:custom_music_system, ent:light_attacks, ent:alternate_strikes, ent:dodges, ent:counterattacks, ent:takedowns, ent:special_moves, ent:finishers ;
+    pred:positive ent:spectacular_combat, ent:addictive_flow_state, ent:dance-like_fight_choreography, ent:satisfying_counters_and_dodges, ent:Fever_Rush_flow ;
+    pred:negative ent:boss_fight_drag, ent:balance_issues, ent:combo_resets, ent:loss_of_player_control, ent:off-screen_visual_signals, ent:dominant_moves, ent:windmill_attack_dominance, ent:repetitive_play ;
+    pred:comparedTo ent:Sifu, ent:Arkham_series ;
+    pred:summary "Combat is the game's finest feature, timing almost all actions to the music to create a spectacular dance-like flow state where landing strikes on beat provides immense feedback. However, it suffers from notable balance issues, such as the windmill attack dominating other options, long combo animations removing player control, cinematic transitions resetting combo streaks, and certain bosses dragging out encounters." .
+
+# 5. Systems and Onboarding Assessment
+ent:Dead_as_Disco_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:custom_music_system, ent:on-beat_scoring ;
+    pred:positive ent:highly_accessible_timing, ent:easy_to_play_yet_deep, ent:excellent_custom_playlist_support, ent:flexible_timing_window ;
+    pred:summary "The systems and onboarding are remarkably accessible; unlike other rhythm games with strict timing windows, players can hit anytime, while on-beat hits are heavily incentivized. Furthermore, the custom music system is a massive success, allowing players to add own playlists and adjust BPM by hand to tailor their experiences." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:Dead_as_Disco_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:Encore_hub, ent:fans_currency, ent:skill_tree, ent:progression_system, ent:Infinite_Disco_mode, ent:rating_system ;
+    pred:positive ent:addictive_progression_loop, ent:not_too_grindy, ent:Encore_hub_pacing_break, ent:high_replayability_via_harder_settings, ent:Infinite_Disco_challenges ;
+    pred:negative ent:basic_skill_tree, ent:limited_progression_depth ;
+    pred:summary "Progression and activities are highly engaging; the main loop rewards players with 'fans' (currency/XP) for completing chores, goals, and stages to unlock basic but functional skill upgrades. The Encore hub offers a welcome thematic break, while Infinite Disco mode and harder stage settings invite replayability without feeling grindy." .
+
+# 7. Technical Performance Assessment
+ent:Dead_as_Disco_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:platform ent:Steam_Deck ;
+    pred:positive ent:performs_well_on_handhelds ;
+    pred:negative ent:crashing, ent:screen_tearing ;
+    pred:summary "Technical performance is generally positive: the game performs well on handheld devices like the Steam Deck despite reduced graphics. Minor technical issues such as crashes and screen tearing are present but do not significantly detract from the presentation." .
+
+# 8. Recommendation Assessment
+ent:Dead_as_Disco_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:rhythm_game_fans, ent:beat_em_up_enthusiasts, ent:players_seeking_high_audiovisual_energy, ent:creative_players ;
+    pred:notRecommendedFor ent:players_demanding_complete_narratives, ent:players_seeking_deep_progression ;
+    pred:summary "Highly recommended for fans of stylish independent action and rhythm games who appreciate audiovisual energy, custom music expression, and satisfying combat flow. It is less recommended for those who prioritize a polished, complete narrative or deep RPG progression, as the game is currently in Early Access." .

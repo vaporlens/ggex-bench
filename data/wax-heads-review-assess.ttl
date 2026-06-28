@@ -1,0 +1,458 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Wax_Heads .
+ent:article1 pred:title "REVIEW - Cozy-punk narrative sim \\\"Wax Heads\\\" perfectly encapsulates an incredibly important relationship between community and music" .
+ent:article1 pred:mentionsPreviousArticle ent:Wax_Heads_demo_preview_article .
+ent:Wax_Heads a ent:NarrativeSim .
+ent:Wax_Heads pred:genre ent:CozyPunk .
+ent:Wax_Heads pred:developer ent:Patattie_Games .
+ent:Wax_Heads pred:developerMember ent:Rothio_Tome .
+ent:Wax_Heads pred:developerMember ent:Murray_Somerwolff .
+ent:Wax_Heads pred:composer ent:Gina_Loughlin .
+ent:Wax_Heads pred:setInCountry ent:England .
+ent:Wax_Heads pred:hasSetting ent:local_record_store .
+ent:Wax_Heads pred:hasLocation ent:Repeater_Records .
+ent:Wax_Heads pred:hasLocation ent:nameless_town .
+ent:Wax_Heads pred:hasPlayerRole ent:new_record_store_employee .
+ent:Wax_Heads pred:hasActivity ent:record_recommendations .
+ent:Wax_Heads pred:hasActivity ent:deduction .
+ent:Wax_Heads pred:hasActivity ent:clue_hunting .
+ent:Wax_Heads pred:hasActivity ent:customer_service .
+ent:Wax_Heads pred:hasActivity ent:coworker_conversations .
+ent:Wax_Heads pred:hasActivity ent:odd_jobs .
+ent:Wax_Heads pred:hasActivity ent:flyer_design .
+ent:Wax_Heads pred:hasSystem ent:album_recommendation_system .
+ent:Wax_Heads pred:hasSystem ent:customer_rating_system .
+ent:Wax_Heads pred:hasSystem ent:dialogue_choices .
+ent:Wax_Heads pred:hasSystem ent:in-game_phone .
+ent:Wax_Heads pred:hasSystem ent:visitors_app .
+ent:Wax_Heads pred:hasSystem ent:character_dialogue_tracker .
+ent:Wax_Heads pred:hasSystem ent:stats_screen .
+ent:Wax_Heads pred:hasSystem ent:jukebox_app .
+ent:Wax_Heads pred:hasGameplayLoop ent:scheduled_work_shifts .
+ent:Wax_Heads pred:hasGameplayLoop ent:talking_with_coworkers .
+ent:Wax_Heads pred:hasGameplayLoop ent:opening_the_store .
+ent:Wax_Heads pred:hasGameplayLoop ent:helping_customers .
+ent:Wax_Heads pred:hasGameplayElement ent:plot .
+ent:Wax_Heads pred:hasGameplayElement ent:character_growth .
+ent:Wax_Heads pred:hasGameplayElement ent:low-stakes_mysteries .
+ent:Wax_Heads pred:hasMusic ent:original_music .
+ent:Wax_Heads pred:hasBand ent:Girl_Junk .
+ent:Wax_Heads pred:hasBlog ent:Walking_the_Cow .
+ent:Wax_Heads pred:hasSocialPlatform ent:Phonogram .
+ent:Wax_Heads pred:hasWorld ent:Wax_Heads_musical_world .
+ent:Wax_Heads pred:hasTheme ent:music .
+ent:Wax_Heads pred:hasTheme ent:community .
+ent:Wax_Heads pred:hasTheme ent:connection .
+ent:Wax_Heads pred:hasTheme ent:mutual_aid .
+ent:Wax_Heads pred:hasTheme ent:collective_action .
+ent:Wax_Heads pred:hasTheme ent:socialism .
+ent:Wax_Heads pred:hasTheme ent:unions .
+ent:Wax_Heads pred:hasTheme ent:LGBTQ_inclusion .
+ent:Wax_Heads pred:hasTheme ent:anti-capitalism .
+ent:Wax_Heads pred:hasTheme ent:anti-gentrification .
+ent:Wax_Heads pred:hasTheme ent:anti-corporate_takeover .
+ent:Wax_Heads pred:hasTheme ent:critique_of_generative_AI_in_music .
+ent:Wax_Heads pred:hasTone ent:funny .
+ent:Wax_Heads pred:hasTone ent:touching .
+ent:Wax_Heads pred:hasTone ent:political .
+ent:Wax_Heads pred:hasTone ent:punk .
+ent:Wax_Heads pred:hasCharacter ent:Morgan .
+ent:Wax_Heads pred:hasCharacter ent:Paul .
+ent:Wax_Heads pred:hasCharacter ent:Abi .
+ent:Wax_Heads pred:hasCharacter ent:Hank .
+ent:Wax_Heads pred:hasCharacter ent:customer_with_puppies .
+ent:Wax_Heads pred:hasCharacter ent:shy_woman .
+ent:Wax_Heads pred:hasCharacter ent:second_woman .
+ent:Wax_Heads pred:hasCharacter ent:stoner_rock_customer .
+ent:Wax_Heads pred:hasCharacter ent:mascot_customer .
+ent:Wax_Heads pred:hasCharacter <https://game-kg.local/entity/mascot_customer's_daughter> .
+ent:Wax_Heads pred:hasRepresentation ent:queer_characters .
+ent:Wax_Heads pred:hasRepresentation ent:transgender_characters .
+ent:Wax_Heads pred:hasRepresentation ent:nonbinary_characters .
+ent:Wax_Heads pred:hasAudience ent:music_heads .
+ent:Wax_Heads pred:hasAudience ent:radio_listeners .
+ent:Wax_Heads pred:hasAudience ent:CD_buyers .
+ent:Wax_Heads pred:hasAudience ent:obscure_music_seekers .
+ent:Wax_Heads pred:hasAudience ent:puzzle_fans .
+ent:Wax_Heads pred:hasAudience ent:visual_novel_fans .
+ent:Wax_Heads pred:hasReaderRequirement ent:reading_well .
+ent:Wax_Heads pred:platformMentioned ent:Xbox_Series_S .
+ent:Wax_Heads pred:platformMentioned ent:PC .
+ent:Wax_Heads pred:comparedTo ent:Mass_Effect .
+ent:Wax_Heads pred:comparedTo ent:Disco_Elysium .
+ent:Wax_Heads pred:hasTechnicalIssue ent:controller_sticker_placement_bug .
+ent:Wax_Heads pred:hasTechnicalIssue ent:incorrect_stick_prompt .
+ent:Wax_Heads pred:hasTechnicalIssue ent:console_freeze .
+ent:Wax_Heads pred:hasTechnicalIssue ent:copy_editing_inconsistencies .
+ent:Wax_Heads pred:hasTechnicalIssue ent:riot_grrrl_misspelling .
+ent:Wax_Heads pred:expectedImprovement ent:post-launch_patches .
+ent:Wax_Heads pred:createdPrimarilyByPeopleCount "2" .
+ent:Patattie_Games a ent:Developer .
+ent:Rothio_Tome a ent:Person .
+ent:Rothio_Tome pred:memberOf ent:Patattie_Games .
+ent:Murray_Somerwolff a ent:Person .
+ent:Murray_Somerwolff pred:memberOf ent:Patattie_Games .
+ent:Gina_Loughlin a ent:Composer .
+ent:Gina_Loughlin pred:composerOf ent:Wax_Heads .
+ent:Gina_Loughlin pred:created ent:Wax_Heads_bands .
+ent:Gina_Loughlin pred:created ent:Wax_Heads_albums .
+ent:Gina_Loughlin pred:created ent:Wax_Heads_album_art .
+ent:Gina_Loughlin pred:shoutsOut ent:Peripheral_Vision .
+ent:Repeater_Records a ent:RecordStore .
+ent:Repeater_Records pred:locatedIn ent:nameless_town .
+ent:Repeater_Records pred:appearsIn ent:Wax_Heads .
+ent:Repeater_Records pred:functionsAs ent:community_hub .
+ent:Repeater_Records pred:hasVibe ent:cozy .
+ent:Repeater_Records pred:hasRoomCount ent:several_rooms .
+ent:Repeater_Records pred:takesPlacePercentage "90" .
+ent:Repeater_Records pred:contains ent:books_of_socialism .
+ent:Repeater_Records pred:contains ent:union_books .
+ent:Repeater_Records pred:contains ent:anti-rich_abstract_designs .
+ent:Repeater_Records pred:hasCustomerType ent:frequent_flyers .
+ent:Repeater_Records pred:hasCustomerType ent:materialistic_collectors .
+ent:Repeater_Records pred:hasCustomerType ent:turbo_fans .
+ent:Repeater_Records pred:hasCustomer ent:customer_with_puppies .
+ent:Repeater_Records pred:hasCustomer ent:stoner_rock_customer .
+ent:Repeater_Records pred:hasCustomer ent:mascot_customer .
+ent:Repeater_Records pred:hasDateEvent ent:two_women_date .
+ent:Repeater_Records pred:hasDateEvent ent:two_women_break_up .
+ent:Repeater_Records pred:hasDateEvent ent:two_women_get_back_together .
+ent:Morgan a ent:Character .
+ent:Morgan pred:role ent:boss .
+ent:Morgan pred:characterDescription <https://game-kg.local/entity/80s_pop_has-been> .
+ent:Paul a ent:Character .
+ent:Paul pred:race ent:Black .
+ent:Paul pred:sexuality ent:gay .
+ent:Paul pred:hasTrait ent:sweet .
+ent:Paul pred:hasTrait ent:activist .
+ent:Paul pred:worksAt ent:Repeater_Records .
+ent:Paul pred:worksMultipleJobs "true" .
+ent:Paul pred:creates ent:zines .
+ent:Paul pred:createsZinesTo ent:inform_others .
+ent:Abi a ent:Character .
+ent:Abi pred:worksAt ent:Repeater_Records .
+ent:Abi pred:hasTrait ent:supportive_friend .
+ent:Abi pred:friendOf ent:Girl_Junk .
+ent:Abi pred:supportsBand ent:Girl_Junk .
+ent:Abi pred:doesActivity ent:marketing .
+ent:Abi pred:doesActivity ent:booking_gigs .
+ent:Abi pred:triesToBook ent:Girl_Junk_gigs .
+ent:Hank a ent:Character .
+ent:Hank pred:worksAt ent:Repeater_Records .
+ent:Hank pred:characterDescription ent:older_punk .
+ent:Hank pred:hasTrait ent:tender-hearted .
+ent:Hank pred:hasCondition ent:anxiety_disorder .
+ent:Hank pred:memberOf ent:multiple_bands .
+ent:Hank pred:hasIssueWith ent:enjoying_performing .
+ent:Hank pred:hasIssueWith ent:confronting_others .
+ent:Girl_Junk a ent:Band .
+ent:Walking_the_Cow a ent:MusicBlog .
+ent:Walking_the_Cow pred:appearsInUniverseOf ent:Wax_Heads .
+ent:Walking_the_Cow pred:hasTone ent:sardonic .
+ent:Walking_the_Cow pred:hasTone ent:stuffy .
+ent:Walking_the_Cow pred:hasTone ent:opinionated .
+ent:Phonogram a ent:SocialMediaPlatform .
+ent:Phonogram pred:showsOutcomeOf ent:record_recommendations .
+ent:Phonogram pred:showsPostsOf ent:people_listening_to_chosen_album .
+ent:Phonogram pred:providesHintsAbout ent:future_customers .
+ent:in-game_phone pred:hasApp ent:Walking_the_Cow_app .
+ent:in-game_phone pred:hasApp ent:Phonogram .
+ent:in-game_phone pred:hasApp ent:character_dialogue_tracker .
+ent:in-game_phone pred:hasApp ent:stats_screen .
+ent:in-game_phone pred:hasApp ent:jukebox_app .
+ent:in-game_phone pred:hasApp ent:visitors_app .
+ent:Walking_the_Cow_app a ent:PhoneApp .
+ent:Walking_the_Cow_app pred:views ent:Walking_the_Cow .
+ent:character_dialogue_tracker pred:tracks ent:character_dialogue .
+ent:character_dialogue_tracker pred:comparedTo ent:RPGs .
+ent:stats_screen pred:intendedFor ent:numbers_nerds .
+ent:jukebox_app pred:changes ent:background_music .
+ent:background_music pred:originalityPercentage "100" .
+ent:album_recommendation_system a ent:System .
+ent:album_recommendation_system pred:uses ent:deduction .
+ent:album_recommendation_system pred:uses ent:world_knowledge .
+ent:album_recommendation_system pred:hasRating ent:sad .
+ent:album_recommendation_system pred:hasRating ent:rad .
+ent:album_recommendation pred:canSoundtrack ent:moment .
+ent:album_recommendation pred:canProvide ent:friendly_empathetic_hand .
+ent:album_recommendation pred:canEmpower ent:listener .
+ent:album_recommendation pred:canBeFor ent:self .
+ent:album_recommendation pred:canBeFor ent:someone_else .
+ent:Wax_Heads_music a ent:OriginalSoundtrack .
+ent:Wax_Heads_music pred:createdBy ent:Gina_Loughlin .
+ent:Wax_Heads_music pred:includesGenre ent:glittery_pop .
+ent:Wax_Heads_music pred:includesGenre ent:driving_post-punk .
+ent:Wax_Heads_music pred:includesGenre ent:wistful_80s_rock .
+ent:Wax_Heads_music pred:includesGenre ent:liminal_ambient .
+ent:Wax_Heads_music pred:includesGenre ent:churning_metal .
+ent:Wax_Heads_music pred:includesGenre ent:stream-of-consciousness_rap .
+ent:Wax_Heads_music pred:includesGenre ent:snappy_electronica .
+ent:Wax_Heads_music pred:hasVocalsBy <https://game-kg.local/entity/Xalavier_Nelson_Jr.> .
+ent:Wax_Heads_music pred:playsIn ent:background .
+ent:Wax_Heads_musical_world a ent:ContainedMusicalWorld .
+ent:Wax_Heads_bands a ent:FictionalBands .
+ent:Wax_Heads_albums a ent:FictionalAlbums .
+ent:Wax_Heads_album_art a ent:FictionalAlbumArt .
+<https://game-kg.local/entity/Xalavier_Nelson_Jr.> a ent:Person .
+<https://game-kg.local/entity/Xalavier_Nelson_Jr.> pred:headOf ent:Strange_Scaffold .
+<https://game-kg.local/entity/Xalavier_Nelson_Jr.> pred:providedVocalsFor ent:stream-of-consciousness_rap .
+ent:Strange_Scaffold a ent:Developer .
+ent:Post_Void_game_theme a ent:Music .
+ent:Post_Void_game_theme pred:appearsIn ent:Wax_Heads .
+ent:Post_Void_game_theme pred:themeOf ent:Post_Void .
+ent:Post_Void a ent:Game .
+ent:Tom_Waits a ent:Musician .
+ent:Tom_Waits pred:describedAs ent:blues_laureate .
+ent:Kim_Gordon a ent:Musician .
+ent:Kim_Gordon pred:describedAs ent:noise_rock_legend .
+ent:David_Lynch a ent:Artist .
+ent:Turnover a ent:Band .
+ent:Peripheral_Vision a ent:Album .
+ent:Peripheral_Vision pred:artist ent:Turnover .
+ent:art_style pred:informedBy <https://game-kg.local/entity/Bryan_Lee_O'Malley> .
+ent:art_style pred:informedBy ent:Scott_Pilgrim .
+ent:art_style pred:comparedTo ent:Doug .
+<https://game-kg.local/entity/Bryan_Lee_O'Malley> a ent:Artist .
+ent:Scott_Pilgrim a ent:Media .
+ent:Doug a ent:Cartoon .
+ent:music_enjoyment pred:hasRoutine ent:unsleeving_vinyl .
+ent:music_enjoyment pred:hasRoutine ent:placing_vinyl_on_turntable .
+ent:music_enjoyment pred:hasRoutine ent:flipping_LP .
+ent:music_enjoyment pred:hasRoutine ent:learning_lyrics .
+ent:music_enjoyment pred:hasFormat ent:vinyl .
+ent:music_enjoyment pred:hasFormat ent:cassette_tape .
+ent:music_enjoyment pred:hasFormat ent:CDs .
+ent:music_enjoyment pred:hasFormat ent:streaming .
+ent:old_favorite_album_or_song pred:usedFor ent:nostalgia .
+ent:old_favorite_album_or_song pred:usedFor ent:pick-me-up .
+ent:old_favorite_album_or_song pred:comparedTo ent:scripture_verse .
+ent:frequent_flyers a ent:CustomerType .
+ent:frequent_flyers pred:seek ent:life-altering_records .
+ent:frequent_flyers pred:seek ent:bearable-life_records .
+ent:materialistic_collectors a ent:CustomerType .
+ent:materialistic_collectors pred:build ent:collections .
+ent:turbo_fans a ent:CustomerType .
+ent:turbo_fans pred:buy ent:artist_new_records .
+ent:turbo_fans pred:support ent:artists .
+ent:customer_with_puppies a ent:Customer .
+ent:customer_with_puppies pred:holds ent:puppies .
+ent:customer_with_puppies pred:hasBoyfriend ent:customer_with_boyfriend .
+ent:puppies pred:namedAfter ent:popular_band_members .
+ent:customer_with_boyfriend a ent:Character .
+ent:customer_with_boyfriend pred:receivesGift ent:album .
+ent:shy_woman a ent:Customer .
+ent:shy_woman pred:wantsToGiveNumberTo ent:second_woman .
+ent:second_woman a ent:Customer .
+ent:second_woman pred:receivesNumberFrom ent:player .
+ent:two_women_date a ent:Event .
+ent:two_women_date pred:takesPlaceAt ent:Repeater_Records .
+ent:two_women_break_up a ent:Event .
+ent:two_women_get_back_together a ent:Event .
+ent:stoner_rock_customer a ent:Customer .
+ent:stoner_rock_customer pred:requests ent:stoner_rock_album .
+ent:stoner_rock_customer pred:isOn ent:psychedelics .
+ent:stoner_rock_album a ent:AlbumCategory .
+ent:mascot_customer a ent:Customer .
+ent:mascot_customer pred:wears ent:mascot_uniform .
+<https://game-kg.local/entity/mascot_customer's_daughter> pred:hasTrait ent:helpful .
+<https://game-kg.local/entity/mascot_customer's_daughter> pred:mediatesBetween ent:reviewer .
+<https://game-kg.local/entity/mascot_customer's_daughter> pred:mediatesBetween ent:mascot_customer .
+ent:sociopolitical_slant pred:includesCritiqueOf ent:generative_AI_music .
+ent:sociopolitical_slant pred:includesCritiqueOf ent:landlords .
+ent:sociopolitical_slant pred:includesCritiqueOf ent:gentrification_of_neighborhoods .
+ent:sociopolitical_slant pred:includesCritiqueOf ent:corporate_takeovers .
+ent:sociopolitical_slant pred:includesCritiqueOf ent:capitalism .
+ent:anti-rich_abstract_designs pred:depict ent:richest_1_percent .
+ent:anti-rich_abstract_designs pred:depict ent:guillotine_blade .
+ent:feminist_and_gender_theory_zine a ent:Zine .
+ent:feminist_and_gender_theory_zine pred:contains ent:contemporary_feminist_theory .
+ent:feminist_and_gender_theory_zine pred:contains ent:gender_theory .
+ent:feminist_and_gender_theory_zine pred:contains ent:real-life_citations .
+ent:LGBTQ_inclusion pred:describedAs ent:uncompromising .
+ent:LGBTQ_inclusion pred:describedAs ent:refreshing .
+ent:queer_characters pred:reflect ent:real_world .
+ent:transgender_characters pred:pronounsListedIn ent:visitors_app .
+ent:nonbinary_characters pred:pronounsListedIn ent:visitors_app .
+ent:flyer_design a ent:Minigame .
+ent:flyer_design pred:uses ent:stickers .
+ent:flyer_design pred:hadControllerIssueOn ent:Xbox_Series_S .
+ent:flyer_design pred:workedOn ent:PC .
+ent:controller_sticker_placement_bug a ent:Bug .
+ent:controller_sticker_placement_bug pred:platform ent:Xbox_Series_S .
+ent:controller_sticker_placement_bug pred:inputDevice ent:controller .
+ent:controller_sticker_placement_bug pred:prevents ent:placing_sticker_on_flyer_paper .
+ent:controller_sticker_placement_bug pred:doesNotBlock ent:game_progression .
+ent:incorrect_stick_prompt a ent:Bug .
+ent:incorrect_stick_prompt pred:promptedInput ent:right_stick .
+ent:incorrect_stick_prompt pred:actualInput ent:left_stick .
+ent:incorrect_stick_prompt pred:scope ent:whole_game .
+ent:console_freeze a ent:Bug .
+ent:console_freeze pred:platform ent:console .
+ent:console_freeze pred:occurredDuring ent:mascot_customer_interaction .
+ent:dialogue_choices a ent:System .
+ent:dialogue_choices pred:criticizedAs ent:illusion_of_choice .
+ent:dialogue_choices pred:leadToSamePath "true" .
+ent:copy_editing_inconsistencies pred:include ent:grammar_inconsistencies .
+ent:copy_editing_inconsistencies pred:include ent:case_inconsistencies .
+ent:copy_editing_inconsistencies pred:include ent:punctuation_inconsistencies .
+ent:riot_grrrl_misspelling pred:incorrectForm ent:riot_girl .
+ent:riot_grrrl_misspelling pred:correctForm ent:riot_grrrl .
+ent:Mass_Effect a ent:Game .
+ent:Disco_Elysium a ent:Game .
+ent:RPGs a ent:GameGenre .
+ent:reviewer pred:hasExperience ent:music_writing .
+ent:reviewer pred:musicWritingDuration ent:almost_a_decade .
+ent:reviewer pred:musicArticlesApproximateCount "1000" .
+ent:reviewer pred:gamesWritingJourney ent:budding .
+ent:reviewer pred:wouldLikeToWorkOn ent:Wax_Heads .
+ent:reviewer pred:isBiasedAbout ent:album_recommendation .
+ent:reviewer pred:playedGamesForYears "30" .
+ent:reviewer pred:listenedToBetweenPlaySessions ent:Peripheral_Vision .
+ent:reviewer pred:identifiesUnderUmbrella <https://game-kg.local/entity/LGBTQ%2B> .
+ent:reviewer pred:isAllyOf <https://game-kg.local/entity/LGBTQ%2B> .
+
+# Facet Assessments Link
+ent:Wax_Heads pred:hasAssessment ent:Wax_Heads_OverallAssessment,
+    ent:Wax_Heads_WorldPresentationAssessment,
+    ent:Wax_Heads_NarrativeCharacterAssessment,
+    ent:Wax_Heads_CombatAssessment,
+    ent:Wax_Heads_SystemsOnboardingAssessment,
+    ent:Wax_Heads_ActivitiesProgressionAssessment,
+    ent:Wax_Heads_PerformanceAssessment,
+    ent:Wax_Heads_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:Wax_Heads_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:earnest_combination_of_games_and_music,
+        ent:award-winning_personal_resonance,
+        ent:perfect_encapsulation_of_community_and_music,
+        ent:long-lasting_emotional_impact,
+        ent:unifying_beauty_and_purpose,
+        ent:touching_and_funny_tone,
+        ent:deserving_of_the_world,
+        ent:laborious_meaningful_reflection_of_reality,
+        ent:idealized_near_future,
+        ent:community_uplift,
+        ent:profound_personal_understanding ;
+    pred:negative ent:technical_and_polish_snafus,
+        ent:dialogue_linearity,
+        ent:copy_editing_inconsistencies,
+        ent:controller_sticker_placement_bug ;
+    pred:mixedQuality ent:overall_impact_of_flaws ;
+    pred:comparedTo ent:Mass_Effect,
+        ent:Disco_Elysium ;
+    pred:summary "Wax Heads is an exceptionally heartwarming, funny, and cozy-punk narrative simulation that earnestly merges a love for gaming and music. It perfectly encapsulates the profound, intimate relationship between community and music, leaving a lasting emotional impact and a unifying beauty and purpose. Despite minor technical polish snafus, grammatical inconsistencies in writing, and dialogue linearity that limits conversation choices, the flaws are not enough to sour this profoundly resonant and meaningful reflection of our own world." .
+
+# 2. World and Presentation Assessment
+ent:Wax_Heads_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:bold_and_unique_art_style,
+        ent:excellent_original_music,
+        ent:impressive_musical_variation,
+        ent:world-enriching_soundtrack,
+        ent:cool_full-circle_music_moments,
+        ent:cozy_store_atmosphere,
+        ent:lovingly_colored_world ;
+    pred:comparedTo ent:Scott_Pilgrim,
+        ent:Doug,
+        ent:Peripheral_Vision ;
+    pred:summary "The world of Wax Heads is lovingly colored in, both literally and figuratively, featuring a bold and unique art style informed by Scott Pilgrim and classic expressive cartoons like Doug. The audio presentation is a massive highlight, boasting a 100% original, world-enriching soundtrack composed by Gina Loughlin that spans pop, post-punk, '80s rock, ambient, metal, rap, and electronica. From the cozy vibes of Repeater Records to cool full-circle musical references like Turnover's Peripheral Vision, it creates a wonderfully cohesive and immersive musical world." .
+
+# 3. Narrative and Characters Assessment
+ent:Wax_Heads_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:well-written_characters,
+        ent:uncompromising_lgbtq_inclusion,
+        ent:caustic_insightful_sociopolitical_slant,
+        ent:acutely_touching_plot,
+        ent:empathetic_interactions ;
+    pred:negative ent:dialogue_linearity,
+        ent:illusion_of_choice,
+        ent:copy_editing_inconsistencies,
+        ent:riot_grrrl_misspelling ;
+    pred:observation ent:Repeater_Records_arc,
+        ent:Paul_activism_and_zines,
+        ent:Abi_supporting_Girl_Junk,
+        ent:Hank_anxiety_disorder,
+        ent:diverse_queer_and_trans_characters,
+        ent:sociopolitical_themes ;
+    pred:summary "The narrative and character writing in Wax Heads is outstandingly heartwarming and politically sharp, featuring an uncompromising and refreshing inclusion of queer, nonbinary, and trans characters alongside a diverse cast of clients. Coworkers like Paul, Abi, and Hank are sweet, tenderly drawn, and memorable, backed by a caustic yet thoughtful anti-capitalist, pro-union sociopolitical slant. However, conversation paths are highly linear, with dialogue choices often presenting merely an illusion of agency, and the text suffers from minor copy-editing inconsistencies such as spelling 'riot grrrl' as 'riot girl'." .
+
+# 4. Combat Assessment
+ent:Wax_Heads_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:album_recommendation_system,
+        ent:deduction,
+        ent:clue_hunting,
+        ent:customer_service ;
+    pred:positive ent:satisfying_low-stakes_mysteries,
+        ent:meaningful_album_recommendations,
+        ent:elated_positive_reactions,
+        ent:cozy_puzzle_solving ;
+    pred:summary "Wax Heads is a cozy, peaceful narrative simulation with no traditional combat. Interaction focuses entirely on running the record store, listening to customer desires, and utilizing deduction and clue-hunting to recommend the perfect albums. Each recommendation functions as an engaging, low-stakes mystery that feels intimate and satisfying, delivering a strong sense of elation upon receiving positive feedback." .
+
+# 5. Systems and Onboarding Assessment
+ent:Wax_Heads_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:in-game_phone,
+        ent:visitors_app,
+        ent:jukebox_app,
+        ent:character_dialogue_tracker,
+        ent:stats_screen ;
+    pred:positive ent:highly_accessible_mechanics,
+        ent:functional_phone_apps,
+        ent:informative_dialogue_tracker,
+        ent:non-music_expert_accessibility ;
+    pred:summary "The game systems are highly accessible, requiring no advanced real-world musical expertise to enjoy. The in-game phone serves as an excellent central interface housing several functional apps: a character dialogue tracker that makes reviewing previous conversations easy (reminiscent of RPG trackers), a jukebox app for customizing background tunes, a stats screen for numbers enthusiasts, and social platforms like Phonogram that offer gameplay hints and satisfying feedback on prior album recommendations." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:Wax_Heads_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:scheduled_work_shifts,
+        ent:clue_hunting,
+        ent:flyer_design,
+        ent:customer_rating_system ;
+    pred:positive ent:engaging_gameplay_loop,
+        ent:rewarding_customer_ratings,
+        ent:charming_side_jobs,
+        ent:delightful_community_activities ;
+    pred:summary "Progression follows a highly satisfying and cozy daily gameplay loop centered around scheduled work shifts at Repeater Records. Activities include opening the store, chatting with coworkers, helping customers with their specific needs, designing show flyers, and executing other odd jobs to uplift the local community. Progression is driven by deduction-based customer quests—ranging from simple record matching to complex matchmaking and gift recommendations—which reward players with 'rad' rankings and meaningful world events." .
+
+# 7. Technical Performance Assessment
+ent:Wax_Heads_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:mixed ;
+    pred:platform ent:Xbox_Series_S,
+        ent:PC,
+        ent:console ;
+    pred:positive ent:flawless_pc_performance,
+        ent:playable_workarounds ;
+    pred:negative ent:console_freezes,
+        ent:controller_input_bugs,
+        ent:sticker_placement_failure,
+        ent:incorrect_control_prompts ;
+    pred:summary "Technical performance is mixed, showing a stark contrast between platforms. While the PC version runs flawlessly with no issues, the console version (evaluated on Xbox Series S) suffers from notable bugs. These include inexplicable console freezes during mascot customer interactions, a sticker placement bug that prevents designing flyers using a controller, and incorrect control prompts throughout the game directing players to use the right stick when the left stick is actually required." .
+
+# 8. Recommendation Assessment
+ent:Wax_Heads_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:music_lovers,
+        ent:puzzle_fans,
+        ent:visual_novel_enthusiasts,
+        ent:cozy_game_players,
+        ent:players_seeking_strong_narratives,
+        ent:punks_and_activists ;
+    pred:notRecommendedFor ent:players_demanding_complete_narratives,
+        ent:discerning_grammar_sticklers ;
+    pred:summary "Highly recommended for music enthusiasts, puzzle fans who enjoy deduction and clue-hunting, visual novel lovers seeking character growth, and anyone looking for a heartwarming, sociopolitically conscious cozy experience. It is particularly resonant for punks, activists, retail workers, and members of the LGBTQ+ community. It is not recommended for players seeking deep dialogic choices and major narrative branching, or those highly sensitive to minor copy-editing typos and grammatical mistakes." .

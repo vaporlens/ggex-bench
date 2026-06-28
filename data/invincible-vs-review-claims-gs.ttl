@@ -1,0 +1,735 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Invincible_VS .
+ent:article1 pred:reviewer ent:Shawn_McDowell .
+ent:article1 pred:publication ent:Giant_Bomb .
+ent:article1 pred:publicationDate "April 30, 2026" .
+ent:article1 pred:reviewScore "3.5 out of 5 stars" .
+ent:Invincible_VS a ent:FightingGame .
+ent:Invincible_VS pred:subgenre ent:TagTeamFighter .
+ent:Invincible_VS pred:basedOn ent:Invincible_IP .
+ent:Invincible_VS pred:developer ent:Quarter_Up .
+ent:Invincible_VS pred:hasCombatSystem <https://game-kg.local/entity/3v3_combat_system> .
+ent:Invincible_VS pred:hasPlane <https://game-kg.local/entity/2D_plane> .
+ent:Invincible_VS pred:hasFocus ent:tagging_between_characters .
+ent:Invincible_VS pred:hasFocus ent:combo_extension .
+ent:Invincible_VS pred:hasMode ent:story_mode .
+ent:Invincible_VS pred:hasMode ent:arcade_mode .
+ent:Invincible_VS pred:hasMode ent:online_matches .
+ent:Invincible_VS pred:hasMode ent:standard_matches .
+ent:Invincible_VS pred:hasMode ent:multiplayer .
+ent:Invincible_VS pred:hasMode ent:single-player .
+ent:Invincible_VS pred:hasSystem ent:combo_meter .
+ent:Invincible_VS pred:hasSystem ent:Active_Tag .
+ent:Invincible_VS pred:hasSystem ent:pushblocking .
+ent:Invincible_VS pred:hasSystem ent:Heroic_Strike .
+ent:Invincible_VS pred:hasSystem ent:Counter_Tags .
+ent:Invincible_VS pred:hasSystem ent:Assist_Breakers .
+ent:Invincible_VS pred:hasSystem ent:Boost_gauge .
+ent:Invincible_VS pred:hasSystem ent:simplified_control_scheme .
+ent:Invincible_VS pred:hasSystem ent:motion_control_scheme .
+ent:Invincible_VS pred:hasSystem ent:tutorial .
+ent:Invincible_VS pred:hasSystem ent:online_leaderboard .
+ent:Invincible_VS pred:hasPresentationFeature ent:original_animation .
+ent:Invincible_VS pred:hasPresentationFeature ent:Spider-Verse-esque_art_direction .
+ent:Invincible_VS pred:hasPresentationFeature ent:soundtrack .
+ent:Invincible_VS pred:hasPresentationFeature ent:voice_acting .
+ent:Invincible_VS pred:hasPresentationFeature ent:personalized_voice_lines .
+ent:Invincible_VS pred:hasPresentationFeature ent:character_banter .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Invincible .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Atom_Eve .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Bulletproof .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Omni-Man .
+ent:Invincible_VS pred:hasPlayableCharacter ent:Thula .
+ent:Invincible_VS pred:hasPriceUSD "50" .
+ent:Invincible_VS pred:priceCategory ent:slightly_budget-priced .
+ent:Invincible_VS pred:playerModeFocus ent:competition .
+ent:Invincible_VS pred:targetAudience ent:FGC .
+ent:Invincible_VS pred:targetAudience ent:tournament_players .
+ent:Invincible_VS pred:targetAudience ent:new_players .
+ent:Invincible_VS pred:targetAudience ent:hardcore_players .
+ent:Invincible_VS pred:targetAudience ent:casual_players .
+ent:Invincible_VS pred:targetAudience ent:Offline_Warriors .
+ent:Invincible_VS pred:comparedTo <https://game-kg.local/entity/Marvel_vs._Capcom> .
+ent:Invincible_VS pred:comparedTo ent:Dragon_Ball_FighterZ .
+ent:Invincible_VS pred:comparedTo ent:Killer_Instinct_2013 .
+ent:Invincible_VS pred:comparedTo ent:Street_Fighter .
+ent:Invincible_VS pred:comparedTo ent:Marvel_Tokon .
+ent:Invincible_IP a ent:IP .
+ent:Invincible_IP pred:hasMedium ent:television_show .
+ent:Invincible_IP pred:hasMedium ent:comic .
+ent:Quarter_Up a ent:Company .
+ent:Quarter_Up pred:developerOf ent:Invincible_VS .
+ent:Quarter_Up pred:hasStaffFrom ent:Killer_Instinct_2013 .
+ent:Killer_Instinct_2013 a ent:FightingGame .
+ent:Killer_Instinct_2013 pred:releaseYear "2013" .
+ent:Killer_Instinct_2013 pred:hasMechanicInfluence ent:combo_meter .
+ent:Killer_Instinct_2013 pred:hasMechanicInfluence ent:combo_glue .
+<https://game-kg.local/entity/Marvel_vs._Capcom> a ent:FightingGameSeries .
+<https://game-kg.local/entity/Marvel_vs._Capcom_2> a ent:FightingGame .
+<https://game-kg.local/entity/Marvel_vs._Capcom_2> pred:knownFor ent:broken_mechanics .
+ent:Dragon_Ball_FighterZ a ent:FightingGame .
+ent:Marvel_Tokon a ent:FightingGame .
+ent:Street_Fighter a ent:FightingGameSeries .
+ent:Invincible a ent:Character .
+ent:Invincible pred:hasLevel3SuperLine "Just fucking die!!!" .
+ent:Atom_Eve a ent:Character .
+ent:Bulletproof a ent:Character .
+ent:Omni-Man a ent:Character .
+ent:Thula a ent:Character .
+ent:Ella a ent:Character .
+ent:Aleks_Le a ent:VoiceActor .
+ent:Aleks_Le pred:voicesCharacter ent:Invincible .
+<https://game-kg.local/entity/3v3_combat_system> a ent:CombatSystem .
+<https://game-kg.local/entity/3v3_combat_system> pred:teamSize "3" .
+<https://game-kg.local/entity/3v3_combat_system> pred:playedOn <https://game-kg.local/entity/2D_plane> .
+<https://game-kg.local/entity/3v3_combat_system> pred:uses ent:tagging_between_characters .
+<https://game-kg.local/entity/3v3_combat_system> pred:uses ent:combo_extension .
+ent:combo_meter a ent:System .
+ent:combo_meter pred:inspiredBy ent:Killer_Instinct_2013 .
+ent:combo_meter pred:fillsWhen ent:hits_land .
+ent:combo_meter pred:causesWhenFull ent:combo_fallout .
+ent:combo_meter pred:decreasedBy ent:Active_Tag .
+ent:combo_meter pred:encourages ent:whole_team_usage .
+ent:Active_Tag a ent:System .
+ent:Active_Tag pred:usedFor ent:tagging_mid-combo .
+ent:Active_Tag pred:usedFor ent:combo_extension .
+ent:Active_Tag pred:decreases ent:combo_meter .
+ent:Active_Tag pred:causes ent:incoming_character_homes_in_on_opponent .
+ent:pushblocking a ent:DefensiveOption .
+ent:pushblocking pred:effect ent:shove_opponent_away .
+ent:Heroic_Strike a ent:DefensiveOption .
+ent:Heroic_Strike pred:availability ent:while_blocking .
+ent:Heroic_Strike pred:similarTo ent:Focus_Attacks .
+ent:Heroic_Strike pred:similarTo ent:Drive_Impacts .
+ent:Heroic_Strike pred:usedFor ent:retaliation .
+ent:Focus_Attacks pred:appearsIn ent:Street_Fighter .
+ent:Drive_Impacts pred:appearsIn ent:Street_Fighter .
+ent:Counter_Tags a ent:DefensiveOption .
+ent:Counter_Tags pred:usedFor ent:parry_Active_Tag .
+ent:Counter_Tags pred:effect ent:cut_combo_short .
+ent:Assist_Breakers a ent:DefensiveOption .
+ent:Assist_Breakers a ent:ComboBreakerEquivalent .
+ent:Assist_Breakers pred:costs ent:Boost_gauge .
+ent:Assist_Breakers pred:converts ent:benched_character_health .
+ent:Assist_Breakers pred:creates ent:recoverable_health .
+ent:Assist_Breakers pred:effect ent:rescue_lead_character .
+ent:Boost_gauge a ent:Meter .
+ent:Boost_gauge pred:usedFor ent:EX_moves .
+ent:Boost_gauge pred:spentBy ent:Assist_Breakers .
+ent:simplified_control_scheme a ent:ControlScheme .
+ent:simplified_control_scheme pred:status ent:default .
+ent:simplified_control_scheme pred:inputFocus ent:pad-centric .
+ent:motion_control_scheme a ent:ControlScheme .
+ent:motion_control_scheme pred:status ent:optional .
+ent:motion_control_scheme pred:supportsInput ent:Z_motion .
+ent:story_mode a ent:GameMode .
+ent:story_mode pred:hasOriginalAnimationMinutes "25" .
+ent:story_mode pred:animationStyle <https://game-kg.local/entity/3D_animation> .
+ent:story_mode pred:intersperses ent:playable_fights .
+ent:story_mode pred:durationHours "a little over an hour" .
+ent:story_mode pred:reviewerPlaythroughMinutes "90" .
+ent:story_mode pred:scenarioType ent:what-if_scenario .
+ent:story_mode pred:marketedAs "like watching an episode of the television show" .
+ent:arcade_mode a ent:GameMode .
+ent:arcade_mode pred:structure ent:traditional_ladder-style_experience .
+ent:arcade_mode pred:hasOpponentType ent:computer-controlled_teams .
+ent:arcade_mode pred:hasScoring ent:point_system .
+ent:arcade_mode pred:hasLeaderboard ent:online_leaderboard .
+ent:arcade_mode pred:hasReward ent:short_barely-animated_cutscene .
+ent:arcade_mode pred:lacksFeature ent:lead-in_stories .
+ent:arcade_mode pred:lacksFeature ent:custom_between-fight_interactions .
+ent:single-player a ent:PlayerMode .
+ent:single-player pred:includes ent:story_mode .
+ent:single-player pred:includes ent:arcade_mode .
+ent:multiplayer a ent:PlayerMode .
+ent:multiplayer pred:hasCore <https://game-kg.local/entity/3v3_combat_system> .
+ent:FGC a ent:Community .
+ent:FGC pred:fullName ent:Fighting_Game_Community .
+ent:FGC pred:associatedWith ent:fighting_games .
+ent:Offline_Warriors a ent:AudienceSegment .
+ent:Offline_Warriors pred:preference ent:offline_play .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Observation .
+ent:claim1 pred:about ent:reviewer .
+ent:claim1 pred:aspect ent:relationship_to_IP .
+ent:claim1 pred:evidence "I am not a fan of Invincible. The show, the comic, none of it" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about ent:reviewer .
+ent:claim2 pred:aspect ent:genre_preference .
+ent:claim2 pred:evidence "What I am a fan of is fighting games of all shapes and sizes" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Observation .
+ent:claim3 pred:about <https://game-kg.local/entity/Marvel_vs._Capcom> .
+ent:claim3 pred:aspect ent:reviewer_affinity .
+ent:claim3 pred:sentiment ent:positive .
+ent:claim3 pred:evidence "The Marvel vs. Capcom series in particular holds a special place in my heart" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:Invincible_VS .
+ent:claim4 pred:aspect ent:pre-release_interest .
+ent:claim4 pred:sentiment ent:positive .
+ent:claim4 pred:reason ent:Quarter_Up_Killer_Instinct_connection .
+ent:claim4 pred:evidence "part of the development team at Quarter Up made my favorite fighting game, Killer Instinct (2013), has made me increasingly excited for Invincible VS" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:MixedEvaluation .
+ent:claim5 pred:about ent:Invincible_VS .
+ent:claim5 pred:aspect ent:overall_reaction .
+ent:claim5 pred:sentiment ent:mixed .
+ent:claim5 pred:evidence "I haven’t been this torn on a fighting game in quite some time" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:MixedEvaluation .
+ent:claim6 pred:about ent:Invincible_VS .
+ent:claim6 pred:aspect ent:overall_structure .
+ent:claim6 pred:sentiment ent:mixed .
+ent:claim6 pred:evidence "Invincible VS feels like two distinct halves that make an uneven whole" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Praise .
+ent:claim7 pred:about ent:core_fighting_game .
+ent:claim7 pred:aspect ent:fun .
+ent:claim7 pred:sentiment ent:positive .
+ent:claim7 pred:evidence "The core fighting game here is incredibly fun to play!" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:Invincible_VS .
+ent:claim8 pred:aspect ent:combat_format .
+ent:claim8 pred:evidence "It’s a 3v3 combat system on a 2D plane" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Observation .
+ent:claim9 pred:about ent:Invincible_VS .
+ent:claim9 pred:aspect ent:combat_focus .
+ent:claim9 pred:evidence "with a focus on tagging between characters to get out of sticky situations and extend combos" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Observation .
+ent:claim10 pred:about ent:Invincible_VS .
+ent:claim10 pred:aspect ent:genre_familiarity .
+ent:claim10 pred:comparedTo <https://game-kg.local/entity/Marvel_vs._Capcom> .
+ent:claim10 pred:comparedTo ent:Dragon_Ball_FighterZ .
+ent:claim10 pred:evidence "If you’ve played a Marvel vs. Capcom game or Dragon Ball FighterZ, that base is very familiar" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Praise .
+ent:claim11 pred:about ent:Invincible_VS .
+ent:claim11 pred:aspect ent:formula_changes .
+ent:claim11 pred:sentiment ent:positive .
+ent:claim11 pred:evidence "little twists on the formula that solve a bunch of gripes people have had" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:combo_meter .
+ent:claim12 pred:aspect ent:inspiration .
+ent:claim12 pred:comparedTo ent:Killer_Instinct .
+ent:claim12 pred:evidence "A slightly simplified version of the combo meter from Killer Instinct is present" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:combo_meter .
+ent:claim13 pred:aspect ent:function .
+ent:claim13 pred:evidence "Smack them when that meter is full, and they’ll fall out of the combo to the ground" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Praise .
+ent:claim14 pred:about ent:combo_meter .
+ent:claim14 pred:aspect ent:player_agency .
+ent:claim14 pred:sentiment ent:positive .
+ent:claim14 pred:evidence "this ensures that you’ll never be sitting there for many seconds at a time, watching impotently as your characters get beat up" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:Invincible_VS .
+ent:claim15 pred:aspect ent:damage_model .
+ent:claim15 pred:evidence "the overall high-damage nature of attacks" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Praise .
+ent:claim16 pred:about ent:Active_Tag .
+ent:claim16 pred:aspect ent:combo_reliability .
+ent:claim16 pred:sentiment ent:positive .
+ent:claim16 pred:evidence "tagging to a teammate mid-combo will cause the incoming character to home in on the opponent" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Praise .
+ent:claim17 pred:about ent:Active_Tag .
+ent:claim17 pred:aspect ent:execution_leniency .
+ent:claim17 pred:sentiment ent:positive .
+ent:claim17 pred:evidence "ensuring that most combos will continue even if your timing of special moves is slightly imperfect" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:Active_Tag .
+ent:claim18 pred:aspect ent:combo_meter_interaction .
+ent:claim18 pred:evidence "the combo meter can also be decreased a small amount with each Active Tag" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Praise .
+ent:claim19 pred:about ent:Active_Tag .
+ent:claim19 pred:aspect ent:team_usage .
+ent:claim19 pred:sentiment ent:positive .
+ent:claim19 pred:evidence "encouraging use of your whole team rather than relying on one strong character" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Praise .
+ent:claim20 pred:about ent:Invincible_VS .
+ent:claim20 pred:aspect ent:tag_fighter_philosophy .
+ent:claim20 pred:sentiment ent:positive .
+ent:claim20 pred:evidence "it’s very satisfying and comforting to see a tag fighter double down on the genre’s intended appeal" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:Marvel_Tokon .
+ent:claim21 pred:aspect ent:FGC_apprehension .
+ent:claim21 pred:evidence "the Fighting Game Community currently sits with a decent amount of apprehension about the upcoming Marvel Tokon’s system" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Praise .
+ent:claim22 pred:about ent:defensive_options .
+ent:claim22 pred:aspect ent:novelty .
+ent:claim22 pred:sentiment ent:positive .
+ent:claim22 pred:evidence "New and interesting defensive options are also present and welcome" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Praise .
+ent:claim23 pred:about ent:defensive_options .
+ent:claim23 pred:aspect ent:match_balance .
+ent:claim23 pred:sentiment ent:positive .
+ent:claim23 pred:evidence "to keep matches from feeling completely one-sided" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:pushblocking .
+ent:claim24 pred:aspect ent:function .
+ent:claim24 pred:evidence "Traditional pushblocking is present, allowing you to shove the opponent away a little" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Observation .
+ent:claim25 pred:about ent:Heroic_Strike .
+ent:claim25 pred:aspect ent:activation_condition .
+ent:claim25 pred:evidence "It’s a universal move that can only be performed while blocking" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Observation .
+ent:claim26 pred:about ent:Heroic_Strike .
+ent:claim26 pred:aspect ent:comparison .
+ent:claim26 pred:comparedTo ent:Focus_Attacks .
+ent:claim26 pred:comparedTo ent:Drive_Impacts .
+ent:claim26 pred:evidence "functions similarly to the armored Focus Attacks/Drive Impacts from Street Fighter" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Praise .
+ent:claim27 pred:about ent:Heroic_Strike .
+ent:claim27 pred:aspect ent:retaliation .
+ent:claim27 pred:sentiment ent:positive .
+ent:claim27 pred:evidence "allowing you to easily retaliate against opponents who won’t stop mashing" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Observation .
+ent:claim28 pred:about ent:Counter_Tags .
+ent:claim28 pred:aspect ent:function .
+ent:claim28 pred:evidence "Counter Tags give you the chance to 'parry' an incoming Active Tag and cut your opponent’s combo short" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:Assist_Breakers .
+ent:claim29 pred:aspect ent:function .
+ent:claim29 pred:evidence "Assist Breakers round out the suite by being the tag team equivalent of a combo breaker" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Observation .
+ent:claim30 pred:about ent:Assist_Breakers .
+ent:claim30 pred:aspect ent:resource_cost .
+ent:claim30 pred:evidence "Spend most of your Boost (EX move) gauge and convert half of a benched character’s health to recoverable health" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Praise .
+ent:claim31 pred:about ent:combat_additions .
+ent:claim31 pred:aspect ent:chaos_management .
+ent:claim31 pred:sentiment ent:positive .
+ent:claim31 pred:evidence "All of these additions are smart ways to keep the fast, frenetic nature of a tag fighter from feeling like uncontrollable chaos" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Observation .
+ent:claim32 pred:about ent:tag_fighters .
+ent:claim32 pred:aspect ent:approachability .
+ent:claim32 pred:evidence "It’s the fighting game subgenre that has always been the least approachable" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Praise .
+ent:claim33 pred:about ent:Invincible_VS .
+ent:claim33 pred:aspect ent:newcomer_accessibility .
+ent:claim33 pred:sentiment ent:positive .
+ent:claim33 pred:evidence "does everything right system-wise to welcome in newcomers" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Praise .
+ent:claim34 pred:about ent:Invincible_VS .
+ent:claim34 pred:aspect ent:offensive_accessibility .
+ent:claim34 pred:sentiment ent:positive .
+ent:claim34 pred:evidence "let them feel like they can easily perform flashy offensive strings" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Praise .
+ent:claim35 pred:about ent:Invincible_VS .
+ent:claim35 pred:aspect ent:defensive_accessibility .
+ent:claim35 pred:sentiment ent:positive .
+ent:claim35 pred:evidence "rewarding defensive maneuvers" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Praise .
+ent:claim36 pred:about ent:Invincible_VS .
+ent:claim36 pred:aspect ent:depth .
+ent:claim36 pred:sentiment ent:positive .
+ent:claim36 pred:evidence "without taking away depth for hardcore players" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Observation .
+ent:claim37 pred:about ent:simplified_control_scheme .
+ent:claim37 pred:aspect ent:default_status .
+ent:claim37 pred:evidence "A simplified, pad-centric control scheme is the default" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Observation .
+ent:claim38 pred:about ent:motion_control_scheme .
+ent:claim38 pred:aspect ent:optional_status .
+ent:claim38 pred:evidence "there’s an entirely optional 'motion' control scheme" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Praise .
+ent:claim39 pred:about ent:control_schemes .
+ent:claim39 pred:aspect ent:inclusivity .
+ent:claim39 pred:sentiment ent:positive .
+ent:claim39 pred:evidence "Everyone is welcome" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Praise .
+ent:claim40 pred:about ent:multiplayer_core .
+ent:claim40 pred:aspect ent:quality .
+ent:claim40 pred:sentiment ent:positive .
+ent:claim40 pred:evidence "As brilliant as the multiplayer core is" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Critique .
+ent:claim41 pred:about ent:single-player_offerings .
+ent:claim41 pred:aspect ent:content_volume .
+ent:claim41 pred:sentiment ent:negative .
+ent:claim41 pred:evidence "even describing the single-player offerings as 'thin' might be a bit charitable" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:story_mode .
+ent:claim42 pred:aspect ent:marketing .
+ent:claim42 pred:evidence "The story mode has been marketed as 'like watching an episode of the television show'" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Critique .
+ent:claim43 pred:about ent:story_mode .
+ent:claim43 pred:aspect ent:scope .
+ent:claim43 pred:sentiment ent:negative .
+ent:claim43 pred:evidence "The problem is, it’s like watching an episode of the show. One" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Observation .
+ent:claim44 pred:about ent:story_mode .
+ent:claim44 pred:aspect ent:animation_volume .
+ent:claim44 pred:evidence "There’s around 25 minutes of original animation" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Praise .
+ent:claim45 pred:about ent:story_mode_animation .
+ent:claim45 pred:aspect ent:visual_quality .
+ent:claim45 pred:sentiment ent:positive .
+ent:claim45 pred:evidence "usually gorgeous and full of action" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Observation .
+ent:claim46 pred:about ent:story_mode .
+ent:claim46 pred:aspect ent:structure .
+ent:claim46 pred:evidence "Those videos have been interspersed with playable fights" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Observation .
+ent:claim47 pred:about ent:story_mode .
+ent:claim47 pred:aspect ent:duration .
+ent:claim47 pred:evidence "an experience a little over an hour long" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Observation .
+ent:claim48 pred:about ent:story_mode .
+ent:claim48 pred:aspect ent:reviewer_completion_time .
+ent:claim48 pred:evidence "my story mode playthrough clocked in at an even 90 minutes" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:story_mode .
+ent:claim49 pred:aspect ent:concept .
+ent:claim49 pred:evidence "I don’t hate the idea of 'playing through an episode of the show' being the basis for a fighting game’s main single-player content" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Critique .
+ent:claim50 pred:about ent:story_mode .
+ent:claim50 pred:aspect ent:completeness .
+ent:claim50 pred:sentiment ent:negative .
+ent:claim50 pred:evidence "the singular episode on offer feels incomplete on its own" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Critique .
+ent:claim51 pred:about ent:story_mode .
+ent:claim51 pred:aspect ent:plot .
+ent:claim51 pred:sentiment ent:negative .
+ent:claim51 pred:evidence "it’s a rather boring 'This is all one big misunderstanding!' what-if scenario" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Critique .
+ent:claim52 pred:about ent:story_mode .
+ent:claim52 pred:aspect ent:narrative_satisfaction .
+ent:claim52 pred:sentiment ent:negative .
+ent:claim52 pred:evidence "I was left with a hollow feeling instead of an eagerness to dive into more Invincible" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Observation .
+ent:claim53 pred:about ent:arcade_mode .
+ent:claim53 pred:aspect ent:single-player_availability .
+ent:claim53 pred:evidence "Arcade mode is the only other way to play the game on your own" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Observation .
+ent:claim54 pred:about ent:arcade_mode .
+ent:claim54 pred:aspect ent:structure .
+ent:claim54 pred:evidence "offering a traditional ladder-style experience" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Critique .
+ent:claim55 pred:about ent:arcade_mode .
+ent:claim55 pred:aspect ent:presentation .
+ent:claim55 pred:sentiment ent:negative .
+ent:claim55 pred:evidence "the presentation here might be a bit too traditional" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Observation .
+ent:claim56 pred:about ent:arcade_mode .
+ent:claim56 pred:aspect ent:gameplay_loop .
+ent:claim56 pred:evidence "Fight a series of computer-controlled teams, attempt to earn a high score from the point system and rank up on the online leaderboard" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Critique .
+ent:claim57 pred:about ent:arcade_mode_cutscenes .
+ent:claim57 pred:aspect ent:animation .
+ent:claim57 pred:sentiment ent:negative .
+ent:claim57 pred:evidence "end by receiving a short, barely-animated 'cutscene' as a reward" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Critique .
+ent:claim58 pred:about ent:arcade_mode_cutscenes .
+ent:claim58 pred:aspect ent:interest .
+ent:claim58 pred:sentiment ent:negative .
+ent:claim58 pred:evidence "Those cutscenes don’t appear to be very interesting" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Critique .
+ent:claim59 pred:about ent:arcade_mode_cutscenes .
+ent:claim59 pred:aspect ent:character_lore .
+ent:claim59 pred:sentiment ent:negative .
+ent:claim59 pred:evidence "I can’t imagine such obvious statements will do much for Invincible fans coming to this game for character lore" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Observation .
+ent:claim60 pred:about ent:arcade_mode .
+ent:claim60 pred:aspect ent:missing_context .
+ent:claim60 pred:evidence "There’s no lead-in stories or custom between-fight interactions" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Critique .
+ent:claim61 pred:about ent:arcade_mode .
+ent:claim61 pred:aspect ent:comparative_depth .
+ent:claim61 pred:sentiment ent:negative .
+ent:claim61 pred:comparedTo ent:Street_Fighter .
+ent:claim61 pred:evidence "the whole affair feels lacking in comparison to a game like Street Fighter" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Critique .
+ent:claim62 pred:about ent:offline_content .
+ent:claim62 pred:aspect ent:casual_appeal .
+ent:claim62 pred:sentiment ent:negative .
+ent:claim62 pred:evidence "there’s so little for casual players to sink their teeth into offline" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Praise .
+ent:claim63 pred:about ent:presentation .
+ent:claim63 pred:aspect ent:overall_quality .
+ent:claim63 pred:sentiment ent:positive .
+ent:claim63 pred:evidence "the presentation that’ll draw many in is fantastic" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Praise .
+ent:claim64 pred:about ent:art_direction .
+ent:claim64 pred:aspect ent:visual_quality .
+ent:claim64 pred:sentiment ent:positive .
+ent:claim64 pred:evidence "The art direction is beautiful" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Praise .
+ent:claim65 pred:about ent:art_direction .
+ent:claim65 pred:aspect ent:comparison_to_show .
+ent:claim65 pred:sentiment ent:positive .
+ent:claim65 pred:comparedTo ent:Invincible_television_show .
+ent:claim65 pred:evidence "having a Spider-Verse-esque style that’s arguably more appealing than the show" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Praise .
+ent:claim66 pred:about ent:soundtrack .
+ent:claim66 pred:aspect ent:quality .
+ent:claim66 pred:sentiment ent:positive .
+ent:claim66 pred:evidence "The soundtrack is absolutely bumpin’" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:soundtrack .
+ent:claim67 pred:aspect ent:style .
+ent:claim67 pred:evidence "leaning towards energetic electronic beats while also flirting with lighter, melodic styles" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about ent:voice_acting .
+ent:claim68 pred:aspect ent:quality .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "Voice acting from both people who worked on the show and their stand-ins is excellent across the board" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Praise .
+ent:claim69 pred:about ent:Invincible_level_3_super .
+ent:claim69 pred:aspect ent:voice_line .
+ent:claim69 pred:sentiment ent:positive .
+ent:claim69 pred:evidence "I may never tire of hearing Aleks Le scream 'Just fucking die!!!' every time Invincible does a level 3 super" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Praise .
+ent:claim70 pred:about ent:personalized_voice_lines .
+ent:claim70 pred:aspect ent:coverage .
+ent:claim70 pred:sentiment ent:positive .
+ent:claim70 pred:evidence "Seemingly every possible combination of characters has personalized voice lines and banter with each other" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Praise .
+ent:claim71 pred:about ent:character_banter .
+ent:claim71 pred:aspect ent:world_interest .
+ent:claim71 pred:sentiment ent:positive .
+ent:claim71 pred:evidence "made me interested in the relationships and world of Invincible in the way the single-player modes themselves never did" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Observation .
+ent:claim72 pred:about ent:fighting_games .
+ent:claim72 pred:aspect ent:product_debate .
+ent:claim72 pred:evidence "the Fighting Game Community spent weeks analyzing if fighting games are good 'products'" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Observation .
+ent:claim73 pred:about ent:fighting_games .
+ent:claim73 pred:aspect ent:product_status .
+ent:claim73 pred:sentiment ent:negative .
+ent:claim73 pred:evidence "After much discussion on the topic, most people came to the same conclusion: 'Hell no. But, we like ‘em anyways'" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Observation .
+ent:claim74 pred:about ent:old-school_fighting_game_releases .
+ent:claim74 pred:aspect ent:market_fit .
+ent:claim74 pred:sentiment ent:negative .
+ent:claim74 pred:evidence "old-school fighting game releases just don’t cut it anymore, at least as full-price games" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Observation .
+ent:claim75 pred:about ent:fighting_game_value_proposition .
+ent:claim75 pred:aspect ent:content_requirement .
+ent:claim75 pred:evidence "Either offer enough content for the gradual onboarding to feel on par with any other video game" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Observation .
+ent:claim76 pred:about ent:fighting_game_value_proposition .
+ent:claim76 pred:aspect ent:pricing_requirement .
+ent:claim76 pred:evidence "or dramatically reduce the barrier of entry" .
+ent:article1 pred:claims ent:claim77 .
+ent:claim77 a ent:Critique .
+ent:claim77 pred:about ent:Invincible_VS .
+ent:claim77 pred:aspect ent:value_proposition .
+ent:claim77 pred:sentiment ent:negative .
+ent:claim77 pred:evidence "Invincible VS sits firmly in that decidedly un-creamy center" .
+ent:article1 pred:claims ent:claim78 .
+ent:claim78 a ent:Observation .
+ent:claim78 pred:about ent:Invincible_VS .
+ent:claim78 pred:aspect ent:price .
+ent:claim78 pred:evidence "being a slightly budget-priced game at $50" .
+ent:article1 pred:claims ent:claim79 .
+ent:claim79 a ent:Critique .
+ent:claim79 pred:about ent:Invincible_VS .
+ent:claim79 pred:aspect ent:single-player_content_volume .
+ent:claim79 pred:sentiment ent:negative .
+ent:claim79 pred:evidence "offering very little single-player content" .
+ent:article1 pred:claims ent:claim80 .
+ent:claim80 a ent:Critique .
+ent:claim80 pred:about ent:tutorial .
+ent:claim80 pred:aspect ent:onboarding .
+ent:claim80 pred:sentiment ent:negative .
+ent:claim80 pred:evidence "throwing players into the deep end after a tutorial that essentially just tells them what the buttons do" .
+ent:article1 pred:claims ent:claim81 .
+ent:claim81 a ent:Observation .
+ent:claim81 pred:about ent:fighting_game_buyers .
+ent:claim81 pred:aspect ent:play_preference .
+ent:claim81 pred:evidence "Most people who buy a fighting game stay offline" .
+ent:article1 pred:claims ent:claim82 .
+ent:claim82 a ent:Observation .
+ent:claim82 pred:about ent:offline_fighting_game_players .
+ent:claim82 pred:aspect ent:motivation .
+ent:claim82 pred:evidence "diving into every corner of its various single-player modes instead of dealing with the stress of having their ass beat in online matches" .
+ent:article1 pred:claims ent:claim83 .
+ent:claim83 a ent:Observation .
+ent:claim83 pred:about ent:Invincible_IP .
+ent:claim83 pred:aspect ent:audience_reach .
+ent:claim83 pred:evidence "the game’s licensed IP being a fairly wide-reaching and casual one" .
+ent:article1 pred:claims ent:claim84 .
+ent:claim84 a ent:Critique .
+ent:claim84 pred:about ent:Invincible_VS .
+ent:claim84 pred:aspect ent:casual_audience_support .
+ent:claim84 pred:sentiment ent:negative .
+ent:claim84 pred:evidence "I feel that it’s misguided to leave these players wanting" .
+ent:article1 pred:claims ent:claim85 .
+ent:claim85 a ent:Observation .
+ent:claim85 pred:about ent:Invincible_VS .
+ent:claim85 pred:aspect ent:cultural_exchange .
+ent:claim85 pred:evidence "the cultural exchange will likely be one-way" .
+ent:article1 pred:claims ent:claim86 .
+ent:claim86 a ent:Prediction .
+ent:claim86 pred:about ent:FGC_members .
+ent:claim86 pred:aspect ent:interest_in_Invincible_IP .
+ent:claim86 pred:sentiment ent:positive .
+ent:claim86 pred:evidence "I’m sure plenty of FGC members will be inspired to watch the Invincible show or start reading the comics" .
+ent:article1 pred:claims ent:claim87 .
+ent:claim87 a ent:Prediction .
+ent:claim87 pred:about ent:hardcore_Invincible_fans .
+ent:claim87 pred:aspect ent:conversion_to_fighting_game_players .
+ent:claim87 pred:sentiment ent:negative .
+ent:claim87 pred:evidence "I can’t imagine many hardcore Invincible fans will be converted into fighting game players" .
+ent:article1 pred:claims ent:claim88 .
+ent:claim88 a ent:Observation .
+ent:claim88 pred:about ent:Invincible_VS .
+ent:claim88 pred:aspect ent:audience_focus .
+ent:claim88 pred:evidence "Invincible VS is clearly a game by the FGC for the FGC" .
+ent:article1 pred:claims ent:claim89 .
+ent:claim89 a ent:MixedEvaluation .
+ent:claim89 pred:about ent:Invincible_VS .
+ent:claim89 pred:aspect ent:FGC_focus .
+ent:claim89 pred:sentiment ent:mixed .
+ent:claim89 pred:evidence "which results in a double-edged sword" .
+ent:article1 pred:claims ent:claim90 .
+ent:claim90 a ent:Praise .
+ent:claim90 pred:about ent:Invincible_VS .
+ent:claim90 pred:aspect ent:competition_tool .
+ent:claim90 pred:sentiment ent:positive .
+ent:claim90 pred:evidence "It serves as an incredibly fun and satisfying tool for competition" .
+ent:article1 pred:claims ent:claim91 .
+ent:claim91 a ent:Praise .
+ent:claim91 pred:about ent:Invincible_VS .
+ent:claim91 pred:aspect ent:modernization .
+ent:claim91 pred:sentiment ent:positive .
+ent:claim91 pred:evidence "featuring just enough of that modern fighting game sanding of edges to welcome in new players" .
+ent:article1 pred:claims ent:claim92 .
+ent:claim92 a ent:Praise .
+ent:claim92 pred:about ent:Invincible_VS .
+ent:claim92 pred:aspect ent:competitive_depth .
+ent:claim92 pred:sentiment ent:positive .
+ent:claim92 pred:evidence "offering plenty of depth through playing chicken with the combo meter" .
+ent:article1 pred:claims ent:claim93 .
+ent:claim93 a ent:Praise .
+ent:claim93 pred:about ent:defensive_systems .
+ent:claim93 pred:aspect ent:depth .
+ent:claim93 pred:sentiment ent:positive .
+ent:claim93 pred:evidence "a combo breaker-esque system of Heroic Strikes, Counter Tags, and Assist Breakers" .
+ent:article1 pred:claims ent:claim94 .
+ent:claim94 a ent:Critique .
+ent:claim94 pred:about ent:single-player_offerings .
+ent:claim94 pred:aspect ent:cause_of_weakness .
+ent:claim94 pred:sentiment ent:negative .
+ent:claim94 pred:reason ent:focus_on_tournament_players .
+ent:claim94 pred:evidence "this focus on creating a game for tournament players seems to be what has caused the single-player offerings to suffer" .
+ent:article1 pred:claims ent:claim95 .
+ent:claim95 a ent:Praise .
+ent:claim95 pred:about ent:presentation .
+ent:claim95 pred:aspect ent:flashiness .
+ent:claim95 pred:sentiment ent:positive .
+ent:claim95 pred:evidence "The presentation is brilliantly flashy the whole way through" .
+ent:article1 pred:claims ent:claim96 .
+ent:claim96 a ent:Critique .
+ent:claim96 pred:about ent:story_mode .
+ent:claim96 pred:aspect ent:quality .
+ent:claim96 pred:sentiment ent:negative .
+ent:claim96 pred:evidence "a mediocre 'episode' of the show" .
+ent:article1 pred:claims ent:claim97 .
+ent:claim97 a ent:Critique .
+ent:claim97 pred:about ent:arcade_mode_endings .
+ent:claim97 pred:aspect ent:quality .
+ent:claim97 pred:sentiment ent:negative .
+ent:claim97 pred:evidence "disappointing arcade mode endings" .
+ent:article1 pred:claims ent:claim98 .
+ent:claim98 a ent:Critique .
+ent:claim98 pred:about ent:casual_audience .
+ent:claim98 pred:aspect ent:remaining_activities .
+ent:claim98 pred:sentiment ent:negative .
+ent:claim98 pred:evidence "the casual audience is left with little to do in the game other than rematching the CPU in standard matches over and over" .
+ent:article1 pred:claims ent:claim99 .
+ent:claim99 a ent:Praise .
+ent:claim99 pred:about ent:Quarter_Up .
+ent:claim99 pred:aspect ent:reviewer_support .
+ent:claim99 pred:sentiment ent:positive .
+ent:claim99 pred:evidence "I’ve been rooting for Quarter Up and this game since its announcement" .
+ent:article1 pred:claims ent:claim100 .
+ent:claim100 a ent:Praise .
+ent:claim100 pred:about ent:tag_team_system .
+ent:claim100 pred:aspect ent:design_quality .
+ent:claim100 pred:sentiment ent:positive .
+ent:claim100 pred:evidence "its wonderfully thoughtful tag team system" .
+ent:article1 pred:claims ent:claim101 .
+ent:claim101 a ent:Prediction .
+ent:claim101 pred:about ent:Invincible_VS .
+ent:claim101 pred:aspect ent:competitive_scene .
+ent:claim101 pred:sentiment ent:positive .
+ent:claim101 pred:evidence "I’d love to see a dedicated competitive scene latch onto its wonderfully thoughtful tag team system for years to come" .
+ent:article1 pred:claims ent:claim102 .
+ent:claim102 a ent:Prediction .
+ent:claim102 pred:about ent:Invincible_VS .
+ent:claim102 pred:aspect ent:offline_audience_reception .
+ent:claim102 pred:sentiment ent:negative .
+ent:claim102 pred:evidence "I just can’t imagine that Invincible VS will stick the landing with many Offline Warriors" .

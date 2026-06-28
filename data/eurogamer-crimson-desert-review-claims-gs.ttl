@@ -1,0 +1,459 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review;
+    pred:reviewOf ent:Crimson_Desert;
+    pred:reviewer ent:Lewis_Gordon.
+ent:Crimson_Desert a ent:OpenWorldGame;
+    pred:developer ent:Pearl_Abyss;
+    pred:setInWorld ent:Pywel;
+    pred:hasRegion ent:Hernand, ent:marshes, ent:redwood_forests;
+    pred:hasLocation ent:floating_technological_sky_fortress, ent:quarry, ent:Sunset_Valley, ent:Scholastone, ent:cliffs;
+    pred:hasFaction ent:Greymanes, ent:Black_Bears;
+    pred:hasProtagonist ent:Kliff;
+    pred:hasPlayableCharacter ent:Kliff, ent:Damiane, ent:Oongka;
+    pred:hasEnemyType ent:bandit, ent:knights, ent:criminal;
+    pred:hasCreature ent:deer, ent:ducks, ent:rabbits, ent:ostriches, ent:trolls;
+    pred:hasPlant ent:wildflowers;
+    pred:hasWeatherFeature ent:wind;
+    pred:hasActivity ent:fetch_quests, ent:hunting_criminals, ent:reassembling_Greymane_comrades, ent:harvesting, ent:crafting, ent:player_housing, ent:base_management, ent:horse_taming, ent:armour_dyeing, ent:dragon_riding, ent:cooking;
+    pred:hasSystem ent:tutorials, ent:combat, ent:learning-by-observation_system, ent:resource_harvesting, ent:crafting, ent:lock-on_system, ent:camera_system, ent:story_chapters;
+    pred:hasStructure ent:sandbox;
+    pred:hasItem ent:cloak_of_feathers;
+    pred:hasMount ent:horse;
+    pred:hasLoadingScreenCount "3";
+    pred:loads ent:shaders;
+    pred:playerMode ent:SinglePlayer;
+    pred:progressionStyle ent:MMORPG-style_grind;
+    pred:estimatedDurationMinHours "50";
+    pred:estimatedDurationMaxHours "100";
+    pred:comparedTo ent:Candy_Crush, <https://game-kg.local/entity/Dragon's_Dogma>, ent:The_Witcher.
+ent:Pearl_Abyss a ent:Company;
+    pred:locatedIn ent:South_Korea;
+    pred:developerOf ent:Black_Desert_Online.
+ent:Black_Desert_Online pred:releasedBefore ent:Crimson_Desert;
+    a ent:MMORPG;
+    pred:releaseYear "2015".
+ent:Pywel a ent:GameWorld.
+ent:Hernand a ent:Region;
+    pred:regionOrder ent:first_major_area;
+    pred:hasInhabitant ent:peasants;
+    pred:hasIndustry ent:beekeeping, ent:husbandry, ent:fishing, ent:growing_vegetables.
+ent:Sunset_Valley a ent:Village;
+    pred:comparedTo ent:Rivendell.
+ent:Scholastone a ent:CentreOfLearning;
+    pred:locatedIn ent:mountains;
+    pred:comparedTo <https://game-kg.local/entity/Dr._Doolittle>, ent:Snow_White.
+ent:Greymanes a ent:Faction;
+    pred:hadConflictWith ent:Black_Bears.
+ent:Black_Bears a ent:Faction.
+ent:Kliff a ent:Character;
+    pred:voiceAccent ent:Scottish;
+    pred:memberOf ent:Greymanes;
+    pred:usesWeapon ent:melee_weapons, ent:shield;
+    pred:combatStyle ent:taekwondo;
+    pred:canUseAbility ent:Axiom_Force, ent:Force_Palm, ent:shield_bash, ent:special_moves, ent:kick, ent:air_attack, ent:blinding_light, ent:finishing_moves, ent:grapple_enemies, ent:throw_enemies, ent:throw_objects, ent:spinning_attacks, ent:evasive_roll, ent:pump_kick.
+ent:Damiane a ent:Character;
+    pred:characterClass ent:gunslinger;
+    pred:usesWeapon ent:flintlock.
+ent:Oongka a ent:Character;
+    pred:characterClass ent:bruiser;
+    pred:usesWeapon ent:axe.
+ent:Axiom_Force a ent:Ability;
+    pred:abilityType ent:grappling_hook;
+    pred:acquiredIn ent:early_game;
+    pred:similarTo ent:Ultra_Hand.
+ent:Force_Palm a ent:Ability;
+    pred:abilityType ent:physical_strike;
+    pred:acquiredIn ent:early_game.
+ent:Ultra_Hand a ent:Ability;
+    pred:appearsIn ent:Tears_of_the_Kingdom.
+ent:cloak_of_feathers a ent:Item;
+    pred:grantsTransformation ent:bird-like_creature.
+ent:horse a ent:Mount;
+    pred:canDo ent:drift;
+    pred:comparedTo ent:Mario_Kart.
+ent:cooking pred:comparedTo ent:Breath_of_the_Wild.
+ent:crafting pred:prerequisiteFor ent:gear_upgrades.
+ent:iron_ore pred:locatedIn ent:cliffs;
+    pred:requiredFor ent:crafting.
+ent:combat a ent:System;
+    pred:hasQuality ent:weighty;
+    pred:comparedTo ent:fighting_games, ent:Devil_May_Cry.
+ent:learning-by-observation_system a ent:System;
+    pred:learnsBy ent:observing_enemies;
+    pred:teaches ent:combat_moves, ent:food_ingredients, ent:character_names.
+ent:food_ingredients pred:learnedBy ent:hovering_in_shops.
+ent:character_names pred:learnedBy ent:speaking_with_characters.
+ent:reassembling_Greymane_comrades a ent:Goal;
+    pred:isGoalOf ent:Crimson_Desert;
+    pred:goalDescription "finding and reassembling his Greymane comrades".
+ent:world_of_Crimson_Desert a ent:MultiSpeciesWorld.
+ent:Pywel pred:hasWorldProperty ent:MultiSpeciesWorld.
+ent:article1 pred:claims ent:claim1.
+ent:claim1 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:overall_concept;
+    pred:comparedTo ent:Candy_Crush;
+    pred:evidence "it's a bit like prestige Candy Crush".
+ent:article1 pred:claims ent:claim2.
+ent:claim2 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:scope;
+    pred:evidence "A vast world and even vaster array of MMO-like activities mix with glittering fidelity".
+ent:article1 pred:claims ent:claim3.
+ent:claim3 a ent:Critique;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:characters;
+    pred:sentiment ent:negative;
+    pred:evidence "what good is it without much character".
+ent:article1 pred:claims ent:claim4.
+ent:claim4 a ent:Critique;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:texture;
+    pred:sentiment ent:negative;
+    pred:evidence "what good is it without much ... texture".
+ent:article1 pred:claims ent:claim5.
+ent:claim5 a ent:Critique;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:charm;
+    pred:sentiment ent:negative;
+    pred:evidence "what good is it without much ... charm".
+ent:article1 pred:claims ent:claim6.
+ent:claim6 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:size;
+    pred:evidence "Crimson Desert is big".
+ent:article1 pred:claims ent:claim7.
+ent:claim7 a ent:Observation;
+    pred:about ent:loading_screens;
+    pred:aspect ent:loading_sequence;
+    pred:evidence "this open world game requires not one but three loading screens".
+ent:article1 pred:claims ent:claim8.
+ent:claim8 a ent:Observation;
+    pred:about ent:loading_screen_1;
+    pred:aspect ent:function;
+    pred:evidence "The first is a simple bar loading shaders and the like".
+ent:article1 pred:claims ent:claim9.
+ent:claim9 a ent:Observation;
+    pred:about ent:loading_screen_2;
+    pred:aspect ent:presentation;
+    pred:evidence "The second whisks you away to a blocky realm with a twinkling star sitting on its horizon".
+ent:article1 pred:claims ent:claim10.
+ent:claim10 a ent:Observation;
+    pred:about ent:loading_screen_3;
+    pred:aspect ent:presentation;
+    pred:evidence "The third sees ... Kliff walking along a kind of geometric gangwalk towards a door of celestial white light".
+ent:article1 pred:claims ent:claim11.
+ent:claim11 a ent:Observation;
+    pred:about ent:Kliff_entering_Pywel;
+    pred:aspect ent:framing;
+    pred:comparedTo ent:heaven;
+    pred:evidence "his entry into it is framed as something more profound - like stepping into heaven".
+ent:article1 pred:claims ent:claim12.
+ent:claim12 a ent:Praise;
+    pred:about ent:Hernand;
+    pred:aspect ent:atmosphere;
+    pred:sentiment ent:positive;
+    pred:evidence "The game's first major area, Hernand, frequently feels heavenly".
+ent:article1 pred:claims ent:claim13.
+ent:claim13 a ent:Praise;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:world_atmosphere;
+    pred:sentiment ent:positive;
+    pred:evidence "the vibe is quintessentially lovely and inviting".
+ent:article1 pred:claims ent:claim14.
+ent:claim14 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:mechanics;
+    pred:evidence "Crimson Desert isn't just a game of picturesque prettiness but madcap mechanics".
+ent:article1 pred:claims ent:claim15.
+ent:claim15 a ent:Critique;
+    pred:about ent:opening_hours;
+    pred:aspect ent:pacing;
+    pred:sentiment ent:negative;
+    pred:reason ent:mass_of_mechanics;
+    pred:evidence "The opening hours are breakneck: the sheer mass of mechanics is chaotic and overwhelming".
+ent:article1 pred:claims ent:claim16.
+ent:claim16 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:quest_structure;
+    pred:evidence "Crimson Desert assumes a more familiar rhythm - namely, fetch quests and other rote tasks".
+ent:article1 pred:claims ent:claim17.
+ent:claim17 a ent:MixedEvaluation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:overall_experience;
+    pred:sentiment ent:mixed;
+    pred:evidence "an experience that feels distinctly modern, oscillating between whoop-inducing bombast and utter brain-smoothing banality".
+ent:article1 pred:claims ent:claim18.
+ent:claim18 a ent:Observation;
+    pred:about ent:Greymanes;
+    pred:aspect ent:status;
+    pred:evidence "Kliff and his ragtag faction of Greymanes have been disbanded after a bloodying encounter with ... the Black Bears".
+ent:article1 pred:claims ent:claim19.
+ent:claim19 a ent:Observation;
+    pred:about ent:Kliff;
+    pred:aspect ent:opening_state;
+    pred:evidence "Kliff awakes alone on a river bed having miraculously survived a sword straight through the abdomen".
+ent:article1 pred:claims ent:claim20.
+ent:claim20 a ent:Observation;
+    pred:about ent:Greymanes;
+    pred:aspect ent:dialogue;
+    pred:evidence "This disheveled group curse and swear".
+ent:article1 pred:claims ent:claim21.
+ent:claim21 a ent:Critique;
+    pred:about ent:Greymanes;
+    pred:aspect ent:characterization;
+    pred:sentiment ent:negative;
+    pred:evidence "Kliff and the other Greymanes never convince as actual people".
+ent:article1 pred:claims ent:claim22.
+ent:claim22 a ent:Critique;
+    pred:about ent:Kliff;
+    pred:aspect ent:characterization;
+    pred:sentiment ent:negative;
+    pred:comparedTo ent:vanilla_avatar;
+    pred:evidence "he is more vanilla avatar than vivid action hero".
+ent:article1 pred:claims ent:claim23.
+ent:claim23 a ent:Critique;
+    pred:about ent:camera_system;
+    pred:aspect ent:camera;
+    pred:sentiment ent:negative;
+    pred:evidence "pesky camera issues".
+ent:article1 pred:claims ent:claim24.
+ent:claim24 a ent:Critique;
+    pred:about ent:lock-on_system;
+    pred:aspect ent:combat_targeting;
+    pred:sentiment ent:negative;
+    pred:evidence "an erratic lock-on system".
+ent:article1 pred:claims ent:claim25.
+ent:claim25 a ent:Praise;
+    pred:about ent:combat;
+    pred:aspect ent:fun;
+    pred:sentiment ent:positive;
+    pred:evidence "These steely showdowns ... are terrific fun".
+ent:article1 pred:claims ent:claim26.
+ent:claim26 a ent:Observation;
+    pred:about ent:combat;
+    pred:aspect ent:feel;
+    pred:comparedTo ent:fighting_games;
+    pred:evidence "crackle with cadence of fighting games".
+ent:article1 pred:claims ent:claim27.
+ent:claim27 a ent:Praise;
+    pred:about ent:combat;
+    pred:aspect ent:impact;
+    pred:sentiment ent:positive;
+    pred:reason ent:judicious_hit-stops;
+    pred:evidence "Strikes land with weighty aplomb thanks to judicious hit-stops".
+ent:article1 pred:claims ent:claim28.
+ent:claim28 a ent:Observation;
+    pred:about ent:combat;
+    pred:aspect ent:comparison;
+    pred:comparedTo ent:Devil_May_Cry;
+    pred:evidence "it's like Devil May Cry with even more oomph".
+ent:article1 pred:claims ent:claim29.
+ent:claim29 a ent:Observation;
+    pred:about ent:spinning_attacks;
+    pred:aspect ent:comparison;
+    pred:comparedTo ent:Sonic_the_Hedgehog;
+    pred:evidence "turn Kliff into a Sonic the Hedgehog-style flurry of spinning attacks".
+ent:article1 pred:claims ent:claim30.
+ent:claim30 a ent:Critique;
+    pred:about ent:mechanical_complexity;
+    pred:aspect ent:systems;
+    pred:sentiment ent:negative;
+    pred:evidence "The mechanical complexity is dizzying".
+ent:article1 pred:claims ent:claim31.
+ent:claim31 a ent:Praise;
+    pred:about ent:learning-by-observation_system;
+    pred:aspect ent:information_delivery;
+    pred:sentiment ent:positive;
+    pred:evidence "one welcomingly elegant aspect of Crimson Desert's design is how Kliff ... partially learn combat moves by seeing other enemies doing them".
+ent:article1 pred:claims ent:claim32.
+ent:claim32 a ent:Praise;
+    pred:about ent:learning-by-observation_system;
+    pred:aspect ent:curiosity;
+    pred:sentiment ent:positive;
+    pred:evidence "It's also a neat way of encouraging curiosity".
+ent:article1 pred:claims ent:claim33.
+ent:claim33 a ent:Critique;
+    pred:about ent:systems;
+    pred:aspect ent:explanation_burden;
+    pred:sentiment ent:negative;
+    pred:evidence "Crimson Desert cannot help but sag under the weight of having to explain all these systems".
+ent:article1 pred:claims ent:claim34.
+ent:claim34 a ent:Observation;
+    pred:about ent:story;
+    pred:aspect ent:structure;
+    pred:evidence "The story, broken up into digestible chapters".
+ent:article1 pred:claims ent:claim35.
+ent:claim35 a ent:Praise;
+    pred:about ent:presentation;
+    pred:aspect ent:technical_performance;
+    pred:sentiment ent:positive;
+    pred:evidence "the ravishing presentation ... shines through even on my aged PC which merely meets the recommended specifications".
+ent:article1 pred:claims ent:claim36.
+ent:claim36 a ent:Observation;
+    pred:about ent:barmy_moment;
+    pred:aspect ent:example;
+    pred:evidence "I launched my horse off a gigantic ledge and upon landing, Kliff bounced high into the air".
+ent:article1 pred:claims ent:claim37.
+ent:claim37 a ent:MixedEvaluation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:game_design;
+    pred:sentiment ent:mixed;
+    pred:evidence "is its maximalist fever-dream approach to game design ... actually genius? Or is Crimson Desert one of the most shameless games I've ever played?".
+ent:article1 pred:claims ent:claim38.
+ent:claim38 a ent:Observation;
+    pred:about ent:Pearl_Abyss_design_approach;
+    pred:aspect ent:influences;
+    pred:evidence "Pearl Abyss seems to crib many unique mechanics from many of the most beloved action-RPGs of the past decade".
+ent:article1 pred:claims ent:claim39.
+ent:claim39 a ent:Critique;
+    pred:about ent:resource_harvesting;
+    pred:aspect ent:pacing;
+    pred:sentiment ent:negative;
+    pred:evidence "the painfully slow resource harvesting and crafting".
+ent:article1 pred:claims ent:claim40.
+ent:claim40 a ent:Critique;
+    pred:about ent:crafting;
+    pred:aspect ent:effect_on_RPG_flow;
+    pred:sentiment ent:negative;
+    pred:evidence "The need to craft distorts what could be a sharper role-playing action experience".
+ent:article1 pred:claims ent:claim41.
+ent:claim41 a ent:Observation;
+    pred:about ent:iron_ore_collection;
+    pred:aspect ent:player_activity;
+    pred:evidence "I'm scouring cliffs like a prospector, keeping a beady eye out for precious iron ore".
+ent:article1 pred:claims ent:claim42.
+ent:claim42 a ent:Critique;
+    pred:about ent:quest_design;
+    pred:aspect ent:structure;
+    pred:sentiment ent:negative;
+    pred:evidence "The game's cynical approach to the player's time also finds expression in its regressive quest design".
+ent:article1 pred:claims ent:claim43.
+ent:claim43 a ent:Observation;
+    pred:about ent:bandit-clearing_missions;
+    pred:aspect ent:structure;
+    pred:evidence "Some bandit-clearing missions require you to go to a specific spot - a quarry for example - and kill hundreds of enemies as a ticker in the bottom right corner tells you precisely what percentage you have left".
+ent:article1 pred:claims ent:claim44.
+ent:claim44 a ent:Critique;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:time_consumption;
+    pred:sentiment ent:negative;
+    pred:comparedTo ent:Candy_Crush;
+    pred:evidence "is this time-devouring monster of an open-world blockbuster actually just a prestige take on Candy Crush?".
+ent:article1 pred:claims ent:claim45.
+ent:claim45 a ent:Praise;
+    pred:about ent:Sunset_Valley;
+    pred:aspect ent:reveal;
+    pred:sentiment ent:positive;
+    pred:comparedTo ent:Rivendell;
+    pred:evidence "the tucked-away village of Sunset Valley which gave me Rivendell-reveal vibes".
+ent:article1 pred:claims ent:claim46.
+ent:claim46 a ent:Praise;
+    pred:about ent:Scholastone;
+    pred:aspect ent:setting;
+    pred:sentiment ent:positive;
+    pred:comparedTo <https://game-kg.local/entity/Dr._Doolittle>, ent:Snow_White;
+    pred:evidence "a centre of learning called Scholastone located high in the mountains where rabbits and ostriches run free".
+ent:article1 pred:claims ent:claim47.
+ent:claim47 a ent:Critique;
+    pred:about ent:side_activities;
+    pred:aspect ent:engagement;
+    pred:sentiment ent:negative;
+    pred:evidence "beyond major story beats, these activities are not especially engaging".
+ent:article1 pred:claims ent:claim48.
+ent:claim48 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:comparison;
+    pred:comparedTo <https://game-kg.local/entity/Dragon's_Dogma>;
+    pred:comparisonAspect <https://game-kg.local/entity/crystalline%2C_clockwork_experience>, ent:rules_and_systems, ent:fantasy_adventure;
+    pred:evidence "My mind invariably drifts towards the Dragon's Dogma games".
+ent:article1 pred:claims ent:claim49.
+ent:claim49 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:scope_of_activities;
+    pred:evidence "The developers at Pearl Abyss have attempted to summon a world of inexhaustible things to do".
+ent:article1 pred:claims ent:claim50.
+ent:claim50 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:player_mode_framing;
+    pred:evidence "This is the promise of a life-dominating MMORPG transposed to a glittering single-player experience".
+ent:article1 pred:claims ent:claim51.
+ent:claim51 a ent:Critique;
+    pred:about ent:tutorials;
+    pred:aspect ent:length_of_onboarding;
+    pred:sentiment ent:negative;
+    pred:evidence "Even past hour 15, I was still being fed tutorial screens".
+ent:article1 pred:claims ent:claim52.
+ent:claim52 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:commercial_framing;
+    pred:evidence "The game's audacious pitch feels like one laser-targeted at the current demands of the attention economy".
+ent:article1 pred:claims ent:claim53.
+ent:claim53 a ent:Praise;
+    pred:about ent:artistry;
+    pred:aspect ent:set-piece;
+    pred:sentiment ent:positive;
+    pred:evidence "the showdown in a swaying grass field in a secluded valley gleefully evokes classic martial arts cinema".
+ent:article1 pred:claims ent:claim54.
+ent:claim54 a ent:Praise;
+    pred:about ent:trolls;
+    pred:aspect ent:worldbuilding;
+    pred:sentiment ent:positive;
+    pred:evidence "I have a major soft spot for the towering trolls who gently potter about Crimson Desert's multi-species world".
+ent:article1 pred:claims ent:claim55.
+ent:claim55 a ent:Praise;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:technical_quality;
+    pred:sentiment ent:positive;
+    pred:evidence "Crimson Desert is a technically proficient game".
+ent:article1 pred:claims ent:claim56.
+ent:claim56 a ent:Praise;
+    pred:about ent:combat;
+    pred:aspect ent:combat_quality;
+    pred:sentiment ent:positive;
+    pred:evidence "killer combat".
+ent:article1 pred:claims ent:claim57.
+ent:claim57 a ent:Critique;
+    pred:about ent:characters_and_story;
+    pred:aspect ent:writing;
+    pred:sentiment ent:negative;
+    pred:evidence "its characters and story are fatally undercooked".
+ent:article1 pred:claims ent:claim58.
+ent:claim58 a ent:Critique;
+    pred:about ent:Pywel;
+    pred:aspect ent:distinctiveness;
+    pred:sentiment ent:negative;
+    pred:evidence "it lacks a certain distinctiveness".
+ent:article1 pred:claims ent:claim62.
+ent:claim62 a ent:Praise;
+    pred:about ent:Pywel;
+    pred:aspect ent:scale;
+    pred:sentiment ent:positive;
+    pred:evidence "Pywel's spectacular visual construction which impresses in its gigantic scale".
+ent:article1 pred:claims ent:claim63.
+ent:claim63 a ent:Praise;
+    pred:about ent:Pywel;
+    pred:aspect ent:gleaming_prettiness;
+    pred:sentiment ent:positive;
+    pred:evidence "Pywel's spectacular visual construction which impresses in its ... gleaming prettiness".
+ent:article1 pred:claims ent:claim59.
+ent:claim59 a ent:Observation;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:comparison;
+    pred:comparisonAspect ent:sense_of_place, ent:texture;
+    pred:comparedTo ent:The_Witcher;
+    pred:evidence "Think of The Witcher games".
+ent:article1 pred:claims ent:claim60.
+ent:claim60 a ent:Critique;
+    pred:about ent:Crimson_Desert;
+    pred:aspect ent:sensory_texture;
+    pred:sentiment ent:negative;
+    pred:comparedTo ent:cardboard;
+    pred:evidence "almost every dish has the faint taste of cardboard, and you have to eat it for what feels like forever".
+ent:article1 pred:claims ent:claim61.
+ent:claim61 a ent:Observation;
+    pred:about ent:review_copy;
+    pred:aspect ent:provenance;
+    pred:evidence "A copy of Crimson Desert was provided for this review by Pearl Abyss".

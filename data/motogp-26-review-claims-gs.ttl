@@ -1,0 +1,566 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:title "MotoGP 26 Review - Motor Racing In Style" .
+ent:article1 pred:subtitle "A steady ride that never quite hits top gear" .
+ent:article1 pred:reviewOf ent:MotoGP_26 .
+ent:article1 pred:reviewer ent:James_Clarkson .
+ent:article1 pred:publicationDate "2026-05-03" .
+ent:MotoGP_26 a ent:RacingGame .
+ent:MotoGP_26 a ent:SimulationRacingGame .
+ent:MotoGP_26 pred:seriesEntry ent:MotoGP_series .
+ent:MotoGP_26 pred:developer <https://game-kg.local/entity/Milestone_S.r.l.> .
+ent:MotoGP_26 pred:publisher <https://game-kg.local/entity/Milestone_S.r.l.> .
+ent:MotoGP_26 pred:releaseDate "2026-04-29" .
+ent:MotoGP_26 pred:platform ent:Nintendo_Switch .
+ent:MotoGP_26 pred:platform ent:Nintendo_Switch_2 .
+ent:MotoGP_26 pred:platform ent:PC .
+ent:MotoGP_26 pred:platform ent:PlayStation_5 .
+ent:MotoGP_26 pred:platform <https://game-kg.local/entity/Xbox_Series_X%7CS> .
+ent:MotoGP_26 pred:reviewedOn ent:Xbox_Series_X .
+ent:MotoGP_26 pred:genre ent:Racing .
+ent:MotoGP_26 pred:basedOn ent:MotoGP_championship .
+ent:MotoGP_26 pred:hasContent ent:official_MotoGP_teams .
+ent:MotoGP_26 pred:hasContent ent:official_MotoGP_riders .
+ent:MotoGP_26 pred:hasContent ent:official_MotoGP_circuits .
+ent:MotoGP_26 pred:hasMode ent:Career_mode .
+ent:MotoGP_26 pred:hasMode ent:My_Career .
+ent:MotoGP_26 pred:hasMode ent:online_mode .
+ent:MotoGP_26 pred:hasMode ent:Race_now .
+ent:MotoGP_26 pred:hasMode ent:time_trial .
+ent:MotoGP_26 pred:hasMode ent:split-screen .
+ent:MotoGP_26 pred:hasPlayStyle ent:Arcade .
+ent:MotoGP_26 pred:hasPlayStyle ent:Pro .
+ent:MotoGP_26 pred:hasSystem ent:handling_model .
+ent:MotoGP_26 pred:hasSystem ent:riding_assists .
+ent:MotoGP_26 pred:hasSystem ent:AI_difficulty_slider .
+ent:MotoGP_26 pred:hasSystem ent:adaptive_difficulty .
+ent:MotoGP_26 pred:hasSystem ent:control_remapping .
+ent:MotoGP_26 pred:hasSystem ent:authentic_presentation .
+ent:MotoGP_26 pred:hasSystem ent:progression .
+ent:MotoGP_26 pred:hasRidingElement ent:braking .
+ent:MotoGP_26 pred:hasRidingElement ent:lean_angles .
+ent:MotoGP_26 pred:hasRidingElement ent:throttle_control .
+ent:MotoGP_26 pred:hasTrackFeature ent:track_lights .
+ent:MotoGP_26 pred:hasTrackFeature ent:tighter_corners .
+ent:MotoGP_26 pred:hasTrackFeature ent:longer_straights .
+ent:MotoGP_26 pred:hasAudience ent:MotoGP_fans .
+ent:MotoGP_26 pred:hasAudience ent:newcomers .
+ent:MotoGP_26 pred:hasAudience ent:veterans .
+ent:MotoGP_26 pred:hasAudience ent:long-time_fans .
+ent:MotoGP_26 pred:hasAudience ent:simulation_racing_fans .
+ent:MotoGP_26 pred:hasAudience ent:motorcycle_fans .
+ent:MotoGP_26 pred:hasAudience ent:Motorheads .
+ent:MotoGP_26 pred:supportsOnlinePlayersUpTo "26" .
+ent:MotoGP_26 pred:lacksMode ent:team_manager_mode .
+ent:MotoGP_26 pred:lacksSystem ent:online_ranking .
+ent:MotoGP_26 pred:comparedTo ent:F1 .
+ent:James_Clarkson a ent:Person .
+ent:James_Clarkson pred:role ent:reviewer .
+<https://game-kg.local/entity/Milestone_S.r.l.> a ent:Company .
+<https://game-kg.local/entity/Milestone_S.r.l.> pred:developerOf ent:MotoGP_26 .
+<https://game-kg.local/entity/Milestone_S.r.l.> pred:publisherOf ent:MotoGP_26 .
+ent:MotoGP_series a ent:GameSeries .
+ent:MotoGP_series pred:hasEntry ent:MotoGP_26 .
+ent:MotoGP_series pred:seriesLength ent:long-running .
+ent:MotoGP_series pred:racingType ent:two-wheeled_racing .
+ent:MotoGP_championship a ent:MotorsportChampionship .
+ent:MotoGP_championship pred:hasTeams ent:official_MotoGP_teams .
+ent:MotoGP_championship pred:hasRiders ent:official_MotoGP_riders .
+ent:MotoGP_championship pred:hasCircuits ent:official_MotoGP_circuits .
+ent:official_MotoGP_teams a ent:TeamGroup .
+ent:official_MotoGP_riders a ent:RiderGroup .
+ent:official_MotoGP_circuits a ent:CircuitGroup .
+ent:Career_mode a ent:GameMode .
+ent:Career_mode pred:returnsIn ent:MotoGP_26 .
+ent:Career_mode pred:allowsActivity ent:climb_ranks .
+ent:Career_mode pred:allowsActivity ent:manage_team_across_seasons .
+ent:Career_mode pred:hasQuality ent:functional .
+ent:Career_mode pred:hasQuality ent:occasionally_engaging .
+ent:Career_mode pred:hasIssue ent:does_not_evolve_formula .
+ent:My_Career a ent:GameMode .
+ent:My_Career pred:allowsActivity ent:race_for_team .
+ent:My_Career pred:allowsActivity ent:affect_bike .
+ent:My_Career pred:allowsActivity ent:start_in_MotoG3 .
+ent:My_Career pred:allowsActivity ent:progress_to_MotoGP .
+ent:My_Career pred:becomesRepetitiveWith ent:same_tracks .
+ent:My_Career pred:becomesRepetitiveWith ent:same_AI .
+ent:online_mode a ent:GameMode .
+ent:online_mode pred:allowsActivity ent:host_lobby .
+ent:online_mode pred:allowsActivity ent:join_lobby .
+ent:online_mode pred:supportsOnlinePlayersUpTo "26" .
+ent:online_mode pred:lacksSystem ent:online_ranking .
+ent:Race_now a ent:GameMode .
+ent:Race_now pred:allowsActivity ent:single_track_race .
+ent:Race_now pred:allowsActivity ent:time_trial .
+ent:split-screen a ent:GameMode .
+ent:split-screen pred:includedIn ent:MotoGP_26 .
+ent:Arcade a ent:PlayStyle .
+ent:Arcade pred:intendedFor ent:new_players .
+ent:Arcade pred:hasFeature ent:assistance .
+ent:Arcade pred:hasFeature ent:guidance .
+ent:Pro a ent:PlayStyle .
+ent:Pro pred:intendedFor ent:experienced_players .
+ent:Pro pred:experienceType ent:Authentic .
+ent:Pro pred:lacksFeature ent:assistance .
+ent:Pro pred:lacksFeature ent:guidance .
+ent:riding_assists a ent:AccessibilityFeature .
+ent:riding_assists pred:canAssistWith ent:braking .
+ent:riding_assists pred:canAssistWith ent:steering .
+ent:riding_assists pred:canAssistWith ent:acceleration .
+ent:control_remapping a ent:AccessibilityFeature .
+ent:control_remapping pred:supportsAccessibilityFor ent:players_unable_to_hold_a_controller_fully .
+ent:AI_difficulty_slider a ent:DifficultyFeature .
+ent:AI_difficulty_slider pred:canAdjust ent:challenge .
+ent:adaptive_difficulty a ent:DifficultyFeature .
+ent:team_manager_mode a ent:GameMode .
+ent:team_manager_mode pred:similarToModeIn ent:F1 .
+ent:team_manager_mode pred:wouldAllowActivity ent:choose_racers .
+ent:team_manager_mode pred:wouldAllowActivity ent:manage_bike .
+ent:team_manager_mode pred:wouldAllowActivity <https://game-kg.local/entity/manage_R%26D> .
+ent:F1 a ent:RacingGameSeries .
+ent:F1 pred:hasMode ent:team_manager_mode .
+ent:MotoGP a ent:RacingClass .
+ent:MotoG3 a ent:RacingClass .
+ent:MotoG3 pred:careerPrecedes ent:MotoGP .
+ent:track_lights a ent:TrackFeature .
+ent:tighter_corners a ent:TrackFeature .
+ent:longer_straights a ent:TrackFeature .
+ent:braking a ent:RidingElement .
+ent:lean_angles a ent:RidingElement .
+ent:throttle_control a ent:RidingElement .
+ent:same_tracks a ent:TrackRepetition .
+ent:same_AI a ent:OpponentPattern .
+ent:online_ranking a ent:OnlineSystem .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:MixedEvaluation .
+ent:claim1 pred:about ent:MotoGP_26 .
+ent:claim1 pred:aspect ent:overall_experience .
+ent:claim1 pred:sentiment ent:mixed .
+ent:claim1 pred:evidence "A steady ride that never quite hits top gear" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about ent:MotoGP_26 .
+ent:claim2 pred:aspect ent:series_position .
+ent:claim2 pred:evidence "MotoGP 26 is the latest entry in Milestone's long-running two-wheeled racing series" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Observation .
+ent:claim3 pred:about ent:MotoGP_26 .
+ent:claim3 pred:aspect ent:license_content .
+ent:claim3 pred:evidence "bringing the official MotoGP championship with all the teams, riders, and circuits from the current season" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:MotoGP_26 .
+ent:claim4 pred:aspect ent:design_goal .
+ent:claim4 pred:evidence "Built to balance realism with accessibility" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Observation .
+ent:claim5 pred:about ent:MotoGP_26 .
+ent:claim5 pred:aspect ent:sport_simulation .
+ent:claim5 pred:evidence "it aims to capture the precision, speed, and strategy that define the sport" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Observation .
+ent:claim6 pred:about ent:MotoGP_26 .
+ent:claim6 pred:aspect ent:newcomer_accessibility .
+ent:claim6 pred:evidence "while still welcoming players who might be jumping on the bike for the first time" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Observation .
+ent:claim7 pred:about ent:Career_mode .
+ent:claim7 pred:aspect ent:returning_mode .
+ent:claim7 pred:evidence "With returning modes like Career" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:MotoGP_26 .
+ent:claim8 pred:aspect ent:series_evolution .
+ent:claim8 pred:evidence "positions itself as both a continuation of the series' foundations and a subtle step forward for fans of simulation racing" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:MixedEvaluation .
+ent:claim9 pred:about ent:MotoGP_26 .
+ent:claim9 pred:aspect ent:ambition .
+ent:claim9 pred:sentiment ent:mixed .
+ent:claim9 pred:evidence "MotoGP 26 feels like a confident lap that never quite pushes into pole position" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Praise .
+ent:claim10 pred:about ent:MotoGP_26 .
+ent:claim10 pred:aspect ent:technical_quality .
+ent:claim10 pred:sentiment ent:positive .
+ent:claim10 pred:evidence "It's slick, technically sound, and clearly built by a team that understands the sport" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Critique .
+ent:claim11 pred:about ent:MotoGP_26 .
+ent:claim11 pred:aspect ent:risk-taking .
+ent:claim11 pred:sentiment ent:negative .
+ent:claim11 pred:evidence "it also plays things a little too safe when it should be chasing the edge" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Praise .
+ent:claim12 pred:about ent:presentation .
+ent:claim12 pred:aspect ent:role_in_experience .
+ent:claim12 pred:sentiment ent:positive .
+ent:claim12 pred:evidence "the presentation does a lot of heavy lifting" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Praise .
+ent:claim13 pred:about ent:races .
+ent:claim13 pred:aspect ent:visual_quality .
+ent:claim13 pred:sentiment ent:positive .
+ent:claim13 pred:evidence "Races look fantastic on Xbox Series X" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:MotoGP_26 .
+ent:claim14 pred:aspect ent:vehicle_visuals .
+ent:claim14 pred:evidence "bikes glinting under track lights" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Praise .
+ent:claim15 pred:about ent:circuits .
+ent:claim15 pred:aspect ent:broadcast_authenticity .
+ent:claim15 pred:sentiment ent:positive .
+ent:claim15 pred:evidence "circuits carrying that authentic broadcast feel MotoGP fans expect" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Praise .
+ent:claim16 pred:about ent:MotoGP_26 .
+ent:claim16 pred:aspect ent:sense_of_speed .
+ent:claim16 pred:sentiment ent:positive .
+ent:claim16 pred:evidence "There's a tangible sense of speed here too" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:sense_of_speed .
+ent:claim17 pred:aspect ent:context .
+ent:claim17 pred:evidence "especially when you're threading through tighter corners or pushing hard on longer straights" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:MixedEvaluation .
+ent:claim18 pred:about ent:MotoGP_26 .
+ent:claim18 pred:aspect ent:visual_improvement .
+ent:claim18 pred:sentiment ent:mixed .
+ent:claim18 pred:evidence "It's not a night-and-day leap over previous entries, but it's polished enough to feel current" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Observation .
+ent:claim19 pred:about ent:riding .
+ent:claim19 pred:aspect ent:simulation-accessibility_balance .
+ent:claim19 pred:evidence "The riding itself is where MotoGP 26 continues to walk its familiar line between simulation and accessibility" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Praise .
+ent:claim20 pred:about ent:bikes .
+ent:claim20 pred:aspect ent:weight .
+ent:claim20 pred:sentiment ent:positive .
+ent:claim20 pred:evidence "There's a solid weight to the bikes" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Praise .
+ent:claim21 pred:about ent:riding_model .
+ent:claim21 pred:aspect ent:reward .
+ent:claim21 pred:sentiment ent:positive .
+ent:claim21 pred:evidence "managing braking, lean angles, and throttle control still feels rewarding when you nail a clean lap" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Praise .
+ent:claim22 pred:about ent:assists .
+ent:claim22 pred:aspect ent:newcomer_accessibility .
+ent:claim22 pred:sentiment ent:positive .
+ent:claim22 pred:evidence "assists make it approachable for newcomers" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Critique .
+ent:claim23 pred:about ent:handling_model .
+ent:claim23 pred:aspect ent:challenge .
+ent:claim23 pred:sentiment ent:negative .
+ent:claim23 pred:evidence "veterans might find the overall handling model a bit too forgiving in places" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:MixedEvaluation .
+ent:claim24 pred:about ent:riding .
+ent:claim24 pred:aspect ent:novelty .
+ent:claim24 pred:sentiment ent:mixed .
+ent:claim24 pred:evidence "It's enjoyable, but it rarely surprises you" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Observation .
+ent:claim25 pred:about ent:Career_mode .
+ent:claim25 pred:aspect ent:structure .
+ent:claim25 pred:evidence "Career mode returns with the expected structure, letting you climb the ranks and manage your team across seasons" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:MixedEvaluation .
+ent:claim26 pred:about ent:Career_mode .
+ent:claim26 pred:aspect ent:engagement .
+ent:claim26 pred:sentiment ent:mixed .
+ent:claim26 pred:evidence "It's functional and occasionally engaging, though it doesn't do much to evolve the formula" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Critique .
+ent:claim27 pred:about ent:off-track_elements .
+ent:claim27 pred:aspect ent:freshness .
+ent:claim27 pred:sentiment ent:negative .
+ent:claim27 pred:evidence "Off-track elements feel a bit routine at this point" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Critique .
+ent:claim28 pred:about ent:progression .
+ent:claim28 pred:aspect ent:long-term_hook .
+ent:claim28 pred:sentiment ent:negative .
+ent:claim28 pred:evidence "while progression is steady, it lacks that hook that keeps you thinking about your next race when you're not playing" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:My_Career .
+ent:claim29 pred:aspect ent:scope .
+ent:claim29 pred:evidence "you are only able to race for a team and affect your bike" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Observation .
+ent:claim30 pred:about ent:F1 .
+ent:claim30 pred:aspect ent:team_management_comparison .
+ent:claim30 pred:evidence "Many other sports games have a manage a team mode, like F1, they have had this for many years" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Critique .
+ent:claim31 pred:about ent:MotoGP_26 .
+ent:claim31 pred:aspect ent:missing_team_management .
+ent:claim31 pred:sentiment ent:negative .
+ent:claim31 pred:comparedTo ent:F1 .
+ent:claim31 pred:evidence "not having it in MotoGP 26 feels sort of in the past" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Observation .
+ent:claim32 pred:about ent:team_manager_mode .
+ent:claim32 pred:aspect ent:desired_features .
+ent:claim32 pred:evidence "It would have been so cool to be able to manage a team overall, choosing who is racing for you, managing the bike, and R&D" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Critique .
+ent:claim33 pred:about ent:MotoGP_26 .
+ent:claim33 pred:aspect ent:staying_power .
+ent:claim33 pred:sentiment ent:negative .
+ent:claim33 pred:reason ent:solo_career_mode .
+ent:claim33 pred:evidence "With only a solo career mode, MotoGP 26 might not have the staying power you'd hope" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:MixedEvaluation .
+ent:claim34 pred:about ent:My_Career .
+ent:claim34 pred:aspect ent:first_season .
+ent:claim34 pred:sentiment ent:mixed .
+ent:claim34 pred:evidence "My Career was quite fun for the first season" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Critique .
+ent:claim35 pred:about ent:My_Career .
+ent:claim35 pred:aspect ent:repetition .
+ent:claim35 pred:sentiment ent:negative .
+ent:claim35 pred:evidence "it just turns into racing the same tracks against the same AI" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Observation .
+ent:claim36 pred:about ent:AI_difficulty .
+ent:claim36 pred:aspect ent:adjustability .
+ent:claim36 pred:evidence "AI difficulty can be adjusted up or down to make the game more challenging and maybe spice up the season" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Critique .
+ent:claim37 pred:about ent:AI_difficulty .
+ent:claim37 pred:aspect ent:reliance .
+ent:claim37 pred:sentiment ent:negative .
+ent:claim37 pred:evidence "relying on difficulty alone shouldn't be the only factor" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Praise .
+ent:claim38 pred:about ent:My_Career .
+ent:claim38 pred:aspect ent:career_ladder .
+ent:claim38 pred:sentiment ent:positive .
+ent:claim38 pred:evidence "Something nice is being able to start in MotoG3 and make your way up to MotoGP" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Critique .
+ent:claim39 pred:about ent:My_Career .
+ent:claim39 pred:aspect ent:track_variety .
+ent:claim39 pred:sentiment ent:negative .
+ent:claim39 pred:evidence "Even then, though, you are still on the same courses" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:MixedEvaluation .
+ent:claim40 pred:about ent:online_racing .
+ent:claim40 pred:aspect ent:mode_quality .
+ent:claim40 pred:sentiment ent:mixed .
+ent:claim40 pred:evidence "Online Racing Has Speed, But Not Enough Stakes" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Critique .
+ent:claim41 pred:about ent:online_mode .
+ent:claim41 pred:aspect ent:depth .
+ent:claim41 pred:sentiment ent:negative .
+ent:claim41 pred:evidence "MotoGP 26 does have an online mode, but it is very basic" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:online_mode .
+ent:claim42 pred:aspect ent:lobby_options .
+ent:claim42 pred:evidence "You can either host a lobby or join someone else's" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Observation .
+ent:claim43 pred:about ent:online_mode .
+ent:claim43 pred:aspect ent:player_count .
+ent:claim43 pred:evidence "You and up to 25 other then race around the courses" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Critique .
+ent:claim44 pred:about ent:online_mode .
+ent:claim44 pred:aspect ent:ranking .
+ent:claim44 pred:sentiment ent:negative .
+ent:claim44 pred:evidence "There is no ranking at all" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Critique .
+ent:claim45 pred:about ent:online_races .
+ent:claim45 pred:aspect ent:stakes .
+ent:claim45 pred:sentiment ent:negative .
+ent:claim45 pred:evidence "without some sort of stakes, the races just become a demolition derby of sorts" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Observation .
+ent:claim46 pred:about ent:Race_now .
+ent:claim46 pred:aspect ent:mode_options .
+ent:claim46 pred:evidence "where you can do a single track or time trial" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Critique .
+ent:claim47 pred:about ent:Race_now .
+ent:claim47 pred:aspect ent:standardness .
+ent:claim47 pred:sentiment ent:negative .
+ent:claim47 pred:evidence "These are just standard in racing games" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Praise .
+ent:claim48 pred:about ent:split-screen .
+ent:claim48 pred:aspect ent:inclusion .
+ent:claim48 pred:sentiment ent:positive .
+ent:claim48 pred:evidence "Split-screen being included is something I was not expecting" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:split-screen .
+ent:claim49 pred:aspect ent:industry_trend .
+ent:claim49 pred:evidence "Seems nowadays many games stray away from split screen" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Observation .
+ent:claim50 pred:about ent:split-screen .
+ent:claim50 pred:aspect ent:audience_usefulness .
+ent:claim50 pred:evidence "It's not something I will take advantage of, but I can imagine some people out there would" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Critique .
+ent:claim51 pred:about ent:MotoGP_26 .
+ent:claim51 pred:aspect ent:innovation .
+ent:claim51 pred:sentiment ent:negative .
+ent:claim51 pred:evidence "Where things start to lose momentum is in the sense of innovation" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Critique .
+ent:claim52 pred:about ent:MotoGP_26 .
+ent:claim52 pred:aspect ent:boldness .
+ent:claim52 pred:sentiment ent:negative .
+ent:claim52 pred:evidence "MotoGP 26 doesn't make many bold moves" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Critique .
+ent:claim53 pred:about ent:modes .
+ent:claim53 pred:aspect ent:change .
+ent:claim53 pred:sentiment ent:negative .
+ent:claim53 pred:evidence "Modes feel largely unchanged" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:MixedEvaluation .
+ent:claim54 pred:about ent:MotoGP_26 .
+ent:claim54 pred:aspect ent:standout_quality .
+ent:claim54 pred:sentiment ent:mixed .
+ent:claim54 pred:evidence "while everything works, very little stands out" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:MixedEvaluation .
+ent:claim55 pred:about ent:MotoGP_26 .
+ent:claim55 pred:aspect ent:appeal_to_long-time_fans .
+ent:claim55 pred:sentiment ent:mixed .
+ent:claim55 pred:evidence "For long-time fans, it might come across as more of a refinement than a true step forward" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Observation .
+ent:claim56 pred:about ent:MotoGP_26 .
+ent:claim56 pred:aspect ent:play_styles .
+ent:claim56 pred:evidence "there is 2 ways to play. Arcade & Pro" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Praise .
+ent:claim57 pred:about ent:Arcade .
+ent:claim57 pred:aspect ent:new_player_friendliness .
+ent:claim57 pred:sentiment ent:positive .
+ent:claim57 pred:evidence "Arcade is, as you'd expect, the new player-friendly way to play" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Observation .
+ent:claim58 pred:about ent:Arcade .
+ent:claim58 pred:aspect ent:assistance .
+ent:claim58 pred:evidence "Giving you lots of assistance and guiding you to the degree that you want" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Observation .
+ent:claim59 pred:about ent:Pro .
+ent:claim59 pred:aspect ent:target_audience .
+ent:claim59 pred:evidence "Pro is for all the Motorheads out there, where MotoGP 26 isn't their first rodeo" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Observation .
+ent:claim60 pred:about ent:Pro .
+ent:claim60 pred:aspect ent:authenticity .
+ent:claim60 pred:evidence "This way of playing is the \\\"Authentic\\\" game experience, not holding your hand or helping in any way" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Observation .
+ent:claim61 pred:about ent:MotoGP_26 .
+ent:claim61 pred:aspect ent:difficulty_options .
+ent:claim61 pred:evidence "There is also an AI difficulty slider alongside an adaptive difficulty" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Observation .
+ent:claim62 pred:about ent:adaptive_difficulty .
+ent:claim62 pred:aspect ent:function .
+ent:claim62 pred:evidence "allow AI to do its thing and make your life a nightmare" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Observation .
+ent:claim63 pred:about ent:riding_aids .
+ent:claim63 pred:aspect ent:automation .
+ent:claim63 pred:evidence "being able to make it so the game brakes, steers, and accelerates for you" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Praise .
+ent:claim64 pred:about ent:control_remapping .
+ent:claim64 pred:aspect ent:inclusion .
+ent:claim64 pred:sentiment ent:positive .
+ent:claim64 pred:evidence "MotoGP 26 gives you the option to remap your controls" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Praise .
+ent:claim65 pred:about ent:control_remapping .
+ent:claim65 pred:aspect ent:accessibility .
+ent:claim65 pred:sentiment ent:positive .
+ent:claim65 pred:evidence "opens the game to people who may not be able to hold a controller fully" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Praise .
+ent:claim66 pred:about ent:control_remapping .
+ent:claim66 pred:aspect ent:audience_reach .
+ent:claim66 pred:sentiment ent:positive .
+ent:claim66 pred:evidence "means every motorcycle fan can play this" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:MixedEvaluation .
+ent:claim67 pred:about ent:MotoGP_26 .
+ent:claim67 pred:aspect ent:overall_verdict .
+ent:claim67 pred:sentiment ent:mixed .
+ent:claim67 pred:evidence "MotoGP 26 Crosses The Line Without Finding Another Gear" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about ent:core_racing .
+ent:claim68 pred:aspect ent:strength .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "the core racing is still strong enough to carry the experience" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Praise .
+ent:claim69 pred:about ent:MotoGP_26 .
+ent:claim69 pred:aspect ent:race_tension .
+ent:claim69 pred:sentiment ent:positive .
+ent:claim69 pred:evidence "When you're locked into a tight battle, pushing for position and hitting your marks corner after corner, MotoGP 26 delivers the kind of tension and satisfaction that keeps the series relevant" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Critique .
+ent:claim70 pred:about ent:MotoGP_26 .
+ent:claim70 pred:aspect ent:building_on_foundation .
+ent:claim70 pred:sentiment ent:negative .
+ent:claim70 pred:evidence "It just doesn't build much beyond that foundation" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Praise .
+ent:claim71 pred:about ent:MotoGP_26 .
+ent:claim71 pred:aspect ent:overall_quality .
+ent:claim71 pred:sentiment ent:positive .
+ent:claim71 pred:evidence "MotoGP 26 is a good racer" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Critique .
+ent:claim72 pred:about ent:MotoGP_26 .
+ent:claim72 pred:aspect ent:caution .
+ent:claim72 pred:sentiment ent:negative .
+ent:claim72 pred:evidence "plays it a bit too cautiously" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Praise .
+ent:claim73 pred:about ent:MotoGP_26 .
+ent:claim73 pred:aspect ent:presentation .
+ent:claim73 pred:sentiment ent:positive .
+ent:claim73 pred:evidence "It looks the part" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Praise .
+ent:claim74 pred:about ent:MotoGP_26 .
+ent:claim74 pred:aspect ent:handling .
+ent:claim74 pred:sentiment ent:positive .
+ent:claim74 pred:evidence "rides well" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Praise .
+ent:claim75 pred:about ent:MotoGP_26 .
+ent:claim75 pred:aspect ent:franchise_experience .
+ent:claim75 pred:sentiment ent:positive .
+ent:claim75 pred:evidence "offers a dependable MotoGP experience" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Critique .
+ent:claim76 pred:about ent:MotoGP_26 .
+ent:claim76 pred:aspect ent:distinctiveness .
+ent:claim76 pred:sentiment ent:negative .
+ent:claim76 pred:evidence "it doesn't quite find the extra gear needed to stand out in a crowded field" .

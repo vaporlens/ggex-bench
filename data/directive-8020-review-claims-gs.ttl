@@ -1,0 +1,626 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Directive_8020 .
+ent:article1 pred:reviewer ent:Mark_Delaney .
+ent:article1 pred:publicationDate "2026-05-11" .
+ent:article1 pred:publicationTime "7:00AM PDT" .
+ent:article1 pred:title "The Dark Pictures Anthology Has Never Been More Adrift | Directive 8020 Review" .
+ent:Mark_Delaney a ent:Person .
+ent:Directive_8020 a ent:HorrorGame .
+ent:Directive_8020 a ent:InteractiveDrama .
+ent:Directive_8020 a ent:ThirdPersonActionGame .
+ent:Directive_8020 a ent:OneOffTitle .
+ent:Directive_8020 pred:developer ent:Supermassive_Games .
+ent:Directive_8020 pred:partOfSeries ent:The_Dark_Pictures_Anthology .
+ent:Directive_8020 pred:seriesEntryNumber "5" .
+ent:Directive_8020 pred:setting ent:outer_space .
+ent:Directive_8020 pred:isFirstSeriesEntryWithSetting ent:outer_space .
+ent:Directive_8020 pred:hasPlanet ent:Tau_Ceti_f .
+ent:Directive_8020 pred:hasCreature ent:alien_organism .
+ent:Directive_8020 pred:hasEnemyType ent:shapeshifting_monster .
+ent:Directive_8020 pred:hasCharacterGroup ent:crew_of_heroes-to-be .
+ent:Directive_8020 pred:hasCharacterRole ent:commanding_officer .
+ent:Directive_8020 pred:hasGameplayElement ent:branching_gameplay .
+ent:Directive_8020 pred:hasGameplayElement ent:story_choices .
+ent:Directive_8020 pred:hasGameplayElement ent:quick-time_events .
+ent:Directive_8020 pred:hasGameplayElement ent:permadeath .
+ent:Directive_8020 pred:hasGameplayElement ent:environmental_puzzles .
+ent:Directive_8020 pred:hasGameplayElement ent:stealth_sequences .
+ent:Directive_8020 pred:hasGameplayElement ent:crouch-walking .
+ent:Directive_8020 pred:hasGameplayElement ent:cover_movement .
+ent:Directive_8020 pred:hasGameplayElement ent:button-mashing .
+ent:Directive_8020 pred:hasSystem ent:Turning_Points_system .
+ent:Directive_8020 pred:hasSystem ent:multiplayer_mechanics .
+ent:Directive_8020 pred:hasSystem ent:permadeath_system .
+ent:Directive_8020 pred:hasSystem ent:story_timeline .
+ent:Directive_8020 pred:hasPerspective ent:over-the-shoulder_third-person .
+ent:Directive_8020 pred:hasCollectible ent:secrets .
+ent:Directive_8020 pred:inspiredBy ent:Alien .
+ent:Directive_8020 pred:inspiredBy ent:The_Thing .
+ent:Directive_8020 pred:comparedTo ent:Role_Models .
+ent:Directive_8020 pred:comparedTo ent:The_Faculty .
+ent:Directive_8020 pred:comparedTo ent:Among_Us .
+ent:Directive_8020 pred:comparedTo ent:Forza .
+ent:Directive_8020 pred:comparedTo ent:latter-era_Telltale_games .
+ent:Directive_8020 pred:comparedTo ent:Until_Dawn .
+ent:Directive_8020 pred:hasReleaseChange ent:Halloween_window_delay .
+ent:The_Dark_Pictures_Anthology a ent:GameSeries .
+ent:The_Dark_Pictures_Anthology pred:genre ent:Horror .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:Directive_8020 .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:Man_of_Medan .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:Little_Hope .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:House_of_Ashes .
+ent:The_Dark_Pictures_Anthology pred:hasEntry ent:The_Devil_in_Me .
+ent:The_Dark_Pictures_Anthology pred:hasOffshoot ent:The_Quarry .
+ent:The_Dark_Pictures_Anthology pred:hasOffshoot ent:The_Casting_of_Frank_Stone .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:branching_gameplay .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:story_choices .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:quick-time_events .
+ent:The_Dark_Pictures_Anthology pred:hasFormula ent:permadeath .
+ent:The_Dark_Pictures_Anthology pred:formerlyUsed ent:fixed_camera_angles .
+ent:The_Dark_Pictures_Anthology pred:formerlyHadQuality ent:cinematic_flair .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:foundational_jank .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:aging_formula .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:technical_woes .
+ent:The_Dark_Pictures_Anthology pred:hasIssue ent:shoddy_voice_work .
+ent:The_Dark_Pictures_Anthology pred:plannedFutureInstallments ent:several_more_installments .
+ent:The_Dark_Pictures_Anthology pred:needs ent:modernity .
+ent:Supermassive_Games a ent:Company .
+ent:Supermassive_Games pred:developerOf ent:Directive_8020 .
+ent:Supermassive_Games pred:developerOf ent:Until_Dawn .
+ent:Supermassive_Games pred:developerOf ent:The_Quarry .
+ent:Supermassive_Games pred:developerOf ent:The_Casting_of_Frank_Stone .
+ent:Supermassive_Games pred:makes ent:movie-like_games .
+ent:Supermassive_Games pred:hasPastQuality ent:cinematic_flair .
+ent:Supermassive_Games pred:hasRecentTrend ent:moving_away_from_fixed_camera_angles .
+ent:Supermassive_Games pred:mayNeed ent:extra_development_time .
+ent:Until_Dawn a ent:Game .
+ent:Until_Dawn pred:releaseYear "2015" .
+ent:Until_Dawn pred:developer ent:Supermassive_Games .
+ent:Until_Dawn pred:hasPresentationStyle ent:fixed_camera_angles .
+ent:Until_Dawn pred:hasPresentationStyle ent:cinematic_touch .
+ent:Until_Dawn pred:setHighBarFor ent:The_Dark_Pictures_Anthology .
+ent:Man_of_Medan a ent:Game .
+ent:Man_of_Medan pred:storyFocus ent:cursed_shipwreck .
+ent:Little_Hope a ent:Game .
+ent:Little_Hope pred:storyFocus ent:New_England_witchcraft .
+ent:House_of_Ashes a ent:Game .
+ent:House_of_Ashes pred:storyFocus ent:monster-infested_caves .
+ent:The_Devil_in_Me a ent:Game .
+ent:The_Devil_in_Me pred:storyFocus <https://game-kg.local/entity/modern_slasher_inspired_by_H.H._Holmes> .
+ent:The_Quarry a ent:Game .
+ent:The_Casting_of_Frank_Stone a ent:Game .
+<https://game-kg.local/entity/H.H._Holmes> a ent:Person .
+ent:Tau_Ceti_f a ent:Planet .
+ent:Tau_Ceti_f pred:surveyedAs ent:potential_new_home_planet_for_humanity .
+ent:Tau_Ceti_f pred:intendedFor ent:humanity .
+ent:crew_of_heroes-to-be a ent:CharacterGroup .
+ent:crew_of_heroes-to-be pred:surveys ent:Tau_Ceti_f .
+ent:crew_of_heroes-to-be pred:strandedOn ent:Tau_Ceti_f .
+ent:alien_organism a ent:Creature .
+ent:alien_organism pred:canSteal ent:organic_likenesses .
+ent:alien_organism pred:canSteal ent:human_faces .
+ent:alien_organism pred:canSteal ent:human_bodies .
+ent:alien_organism pred:canKillAndReplace ent:characters .
+ent:shapeshifting_monster a ent:Enemy .
+ent:shapeshifting_monster pred:patrols ent:dangerous_hallways .
+ent:shapeshifting_monster pred:hasPathing ent:predictable_pathing .
+ent:shapeshifting_monster pred:steals <https://game-kg.local/entity/people's_likenesses> .
+ent:shapeshifting_monster pred:canCause ent:trust_tension .
+ent:Turning_Points_system a ent:System .
+ent:Turning_Points_system pred:letsPlayerExplore ent:unseen_story_branches .
+ent:Turning_Points_system pred:canRewindAfter ent:pivotal_outcome .
+ent:Turning_Points_system pred:uses ent:story_timeline .
+ent:Turning_Points_system pred:supports ent:completionists .
+ent:Turning_Points_system pred:supports ent:curious_players .
+ent:Turning_Points_system pred:supports ent:regret_correction .
+ent:Turning_Points_system pred:activatedBy ent:simple_button_press .
+ent:multiplayer_mechanics a ent:System .
+ent:multiplayer_mechanics pred:assignsPlayers ent:different_characters .
+ent:multiplayer_mechanics pred:requiresPlayersToNurture ent:assigned_characters .
+ent:multiplayer_mechanics pred:creates ent:conflict .
+ent:multiplayer_mechanics pred:supportsChoice ent:save_own_character .
+ent:multiplayer_mechanics pred:supports ent:self-serving_choices .
+ent:permadeath_system a ent:System .
+ent:permadeath_system pred:affectedBy ent:branching_choices .
+ent:permadeath_system pred:affectedBy ent:button-mashing_sequences .
+ent:permadeath_system pred:affectedBy ent:character_personality_shaping .
+ent:bioscanner_scene a ent:Scene .
+ent:bioscanner_scene pred:appearsIn ent:Directive_8020 .
+ent:bioscanner_scene pred:hasPurpose ent:prove_humanity .
+ent:bioscanner_scene pred:orderedBy ent:commanding_officer .
+ent:bioscanner_scene pred:comparedTo ent:The_Faculty .
+ent:bioscanner_scene pred:comparedTo ent:Among_Us .
+ent:bioscanner a ent:Device .
+ent:commanding_officer a ent:CharacterRole .
+ent:Alien a ent:Film .
+ent:Alien pred:genre ent:Horror .
+ent:Alien pred:influenced ent:countless_horror_stories .
+ent:The_Thing a ent:Film .
+ent:The_Thing pred:genre ent:Horror .
+ent:The_Thing pred:creator ent:John_Carpenter .
+ent:John_Carpenter a ent:Filmmaker .
+ent:Role_Models a ent:Film .
+ent:Role_Models pred:releaseYear "2008" .
+ent:Role_Models pred:genre ent:Comedy .
+ent:Role_Models pred:hasCharacter ent:Augie .
+ent:Role_Models pred:criticalStatus ent:underappreciated .
+ent:Augie a ent:Character .
+ent:Augie pred:appearsIn ent:Role_Models .
+ent:Augie pred:playedBy ent:Christopher_Mintz-Plasse .
+ent:Augie pred:characterTrait ent:exceedingly_nerdy .
+ent:Augie pred:says "I like the idea of it more than I actually like it" .
+ent:Christopher_Mintz-Plasse a ent:Actor .
+ent:Coca-Cola a ent:Product .
+ent:The_Faculty a ent:Film .
+ent:Among_Us a ent:Game .
+ent:Forza a ent:GameSeries .
+ent:latter-era_Telltale_games a ent:GameGroup .
+ent:latter-era_Telltale_games pred:hasIssue ent:chugging_engine .
+ent:latter-era_Telltale_games pred:hasCharm ent:writing .
+ent:latter-era_Telltale_games pred:hasCharm ent:player-driven_decisions .
+ent:latter-era_Telltale_games pred:hasIssue ent:aging_formula .
+ent:latter-era_Telltale_games pred:hasIssue ent:technical_woes .
+ent:fixed_camera_angles a ent:PresentationStyle .
+ent:fixed_camera_angles pred:mimic ent:feature_film_cinematic_touch .
+ent:fixed_camera_angles pred:canBe ent:clunky .
+ent:over-the-shoulder_third-person a ent:CameraPerspective .
+ent:environmental_puzzles a ent:GameplayElement .
+ent:environmental_puzzles pred:canBe ent:boringly_obvious .
+ent:environmental_puzzles pred:canBe ent:surprisingly_obtuse .
+ent:stealth_sequences a ent:GameplayElement .
+ent:stealth_sequences pred:require ent:crouch-walking .
+ent:stealth_sequences pred:useCover ent:waist-high_walls .
+ent:stealth_sequences pred:useRoute ent:air_ducts .
+ent:stealth_sequences pred:useRoute ent:stairwells .
+ent:waist-high_walls a ent:Cover .
+ent:air_ducts a ent:TraversalRoute .
+ent:stairwells a ent:TraversalRoute .
+ent:Halloween_window_delay a ent:ReleaseChange .
+ent:Halloween_window a ent:ReleaseWindow .
+ent:Halloween_window pred:betterFits ent:Directive_8020 .
+ent:technical_overhaul a ent:PotentialFutureChange .
+ent:modernity a ent:DesiredSeriesState .
+ent:Sorkin-style_walk-and-talk a ent:DialogueStagingStyle .
+ent:Sorkin-style_walk-and-talk pred:involves ent:walking_and_talking_at_the_same_time .
+ent:secrets a ent:Collectible .
+ent:generative_AI a ent:Technology .
+ent:one-true-path a ent:Playstyle .
+ent:reviewer pred:prefers ent:one-true-path .
+ent:reviewer pred:wouldTake ent:new_Dark_Pictures_game_every_year_forever .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Critique .
+ent:claim1 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim1 pred:aspect ent:current_state .
+ent:claim1 pred:sentiment ent:negative .
+ent:claim1 pred:evidence "The Dark Pictures Anthology Has Never Been More Adrift" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Praise .
+ent:claim2 pred:about ent:Directive_8020 .
+ent:claim2 pred:aspect ent:gameplay_innovation .
+ent:claim2 pred:sentiment ent:positive .
+ent:claim2 pred:evidence "innovates in one key gameplay area" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Critique .
+ent:claim3 pred:about ent:Directive_8020 .
+ent:claim3 pred:aspect ent:overall_quality .
+ent:claim3 pred:sentiment ent:negative .
+ent:claim3 pred:evidence "is otherwise one of the rougher entries in this anthology" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:reviewer_relationship_to_anthology .
+ent:claim4 pred:aspect ent:preference .
+ent:claim4 pred:comparedTo ent:Role_Models .
+ent:claim4 pred:evidence "I like the idea of this anthology more than I actually like playing its games" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Critique .
+ent:claim5 pred:about ent:Directive_8020 .
+ent:claim5 pred:aspect ent:performances .
+ent:claim5 pred:sentiment ent:negative .
+ent:claim5 pred:evidence "with its grating performances" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Critique .
+ent:claim6 pred:about ent:Directive_8020 .
+ent:claim6 pred:aspect ent:stealth_sequences .
+ent:claim6 pred:sentiment ent:negative .
+ent:claim6 pred:evidence "rote stealth sequences" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Critique .
+ent:claim7 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim7 pred:aspect ent:formula .
+ent:claim7 pred:sentiment ent:negative .
+ent:claim7 pred:evidence "signs of an aging formula" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:Directive_8020 .
+ent:claim8 pred:aspect ent:setting_shift .
+ent:claim8 pred:evidence "developer Supermassive Games takes us to outer space for the first time in the series" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Observation .
+ent:claim9 pred:about ent:previous_Dark_Pictures_stories .
+ent:claim9 pred:aspect ent:story_topics .
+ent:claim9 pred:evidence "Following stories focused on a cursed shipwreck, New England witchcraft, monster-infested caves, and a modern slasher inspired by H.H. Holmes" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Observation .
+ent:claim10 pred:about ent:Directive_8020 .
+ent:claim10 pred:aspect ent:genre_inspirations .
+ent:claim10 pred:comparedTo ent:Alien .
+ent:claim10 pred:comparedTo ent:The_Thing .
+ent:claim10 pred:evidence "the latest one-off title is heavily inspired by two giants of its genre: Alien and John Carpenter's The Thing" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Observation .
+ent:claim11 pred:about ent:Directive_8020 .
+ent:claim11 pred:aspect ent:premise .
+ent:claim11 pred:evidence "A crew of heroes-to-be surveys a potential new home planet for humanity, Tau Ceti f" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:Directive_8020 .
+ent:claim12 pred:aspect ent:inciting_disaster .
+ent:claim12 pred:evidence "before a disaster leaves them stranded on it with an alien organism" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:alien_organism .
+ent:claim13 pred:aspect ent:ability .
+ent:claim13 pred:evidence "an alien organism that can steal organic likenesses, such as human faces and bodies" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:Supermassive_Games_games .
+ent:claim14 pred:aspect ent:core_design .
+ent:claim14 pred:evidence "movie-like games designed around branching gameplay and story choices, stressful quick-time events, and the threat of permadeath" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:Until_Dawn .
+ent:claim15 pred:aspect ent:presentation .
+ent:claim15 pred:evidence "it presented them like movies, with fixed camera angles meant to mimic the cinematic touch of a feature film" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Observation .
+ent:claim16 pred:about ent:Supermassive_Games .
+ent:claim16 pred:aspect ent:presentation_shift .
+ent:claim16 pred:evidence "Supermassive has been moving away from that approach in recent projects" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:Directive_8020 .
+ent:claim17 pred:aspect ent:camera_perspective .
+ent:claim17 pred:evidence "Directive 8020 plays like an over-the-shoulder third-person action game" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Critique .
+ent:claim18 pred:about ent:Directive_8020 .
+ent:claim18 pred:aspect ent:perspective_change .
+ent:claim18 pred:sentiment ent:negative .
+ent:claim18 pred:evidence "This change is for the worse" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Critique .
+ent:claim19 pred:about ent:fixed_camera_removal .
+ent:claim19 pred:aspect ent:immersion_and_visual_interest .
+ent:claim19 pred:sentiment ent:negative .
+ent:claim19 pred:evidence "They're less immersive and less visually interesting" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Critique .
+ent:claim20 pred:about ent:Directive_8020 .
+ent:claim20 pred:aspect ent:formula_depth .
+ent:claim20 pred:sentiment ent:negative .
+ent:claim20 pred:evidence "what this more typical perspective highlights is just how shallow other parts of the formula can be" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:Directive_8020 .
+ent:claim21 pred:aspect ent:traditional_action_mechanics .
+ent:claim21 pred:evidence "Directive 8020 offers gameplay mechanics of a traditional, third-person action game" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Observation .
+ent:claim22 pred:about ent:Directive_8020 .
+ent:claim22 pred:aspect ent:environmental_puzzles .
+ent:claim22 pred:evidence "you'll solve environmental puzzles to navigate dangerous hallways patrolled by a shapeshifting monster" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Observation .
+ent:claim23 pred:about ent:stealth_sequences .
+ent:claim23 pred:aspect ent:structure .
+ent:claim23 pred:evidence "ask you to crouch-walk behind waist-high walls, moving from cover to air duct to stairwell" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Critique .
+ent:claim24 pred:about ent:monster_pathing .
+ent:claim24 pred:aspect ent:predictability .
+ent:claim24 pred:sentiment ent:negative .
+ent:claim24 pred:evidence "whenever the monster's predictable pathing turns them away from you" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Critique .
+ent:claim25 pred:about ent:environmental_puzzles_and_stealth .
+ent:claim25 pred:aspect ent:excitement .
+ent:claim25 pred:sentiment ent:negative .
+ent:claim25 pred:evidence "Neither of these elements feels all that exciting" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Critique .
+ent:claim26 pred:about ent:Directive_8020_puzzles .
+ent:claim26 pred:aspect ent:solutions .
+ent:claim26 pred:sentiment ent:negative .
+ent:claim26 pred:evidence "their solutions were either boringly obvious or surprisingly obtuse" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Critique .
+ent:claim27 pred:about ent:puzzles .
+ent:claim27 pred:aspect ent:pacing .
+ent:claim27 pred:sentiment ent:negative .
+ent:claim27 pred:evidence "including any puzzles hurt the pacing that I tend to prefer in a game mimicking Hollywood movies" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Critique .
+ent:claim28 pred:about ent:Directive_8020 .
+ent:claim28 pred:aspect ent:gameplay_fatigue .
+ent:claim28 pred:sentiment ent:negative .
+ent:claim28 pred:evidence "only served to grind me down even more" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Praise .
+ent:claim29 pred:about ent:Directive_8020_inspirations .
+ent:claim29 pred:aspect ent:surface_appeal .
+ent:claim29 pred:sentiment ent:positive .
+ent:claim29 pred:evidence "Supermassive's decision to draw from two hugely influential movies like Alien and The Thing is exciting" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Observation .
+ent:claim30 pred:about ent:Alien .
+ent:claim30 pred:aspect ent:influence .
+ent:claim30 pred:evidence "Alien has inspired countless other horror stories in the decades since it arrived" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Praise .
+ent:claim31 pred:about ent:The_Thing_inspiration .
+ent:claim31 pred:aspect ent:multiplayer_fit .
+ent:claim31 pred:sentiment ent:positive .
+ent:claim31 pred:evidence "The Thing suits Supermassive's multiplayer mechanics very well" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Observation .
+ent:claim32 pred:about ent:Directive_8020_multiplayer .
+ent:claim32 pred:aspect ent:character_assignment .
+ent:claim32 pred:evidence "players are assigned different characters to nurture over the course of the game" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Praise .
+ent:claim33 pred:about ent:Directive_8020_multiplayer_mechanic .
+ent:claim33 pred:aspect ent:fun_and_conflict .
+ent:claim33 pred:sentiment ent:positive .
+ent:claim33 pred:evidence "It's a fun mechanic that's made even better by the presence of a monster that steals people's likenesses" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Praise .
+ent:claim34 pred:about ent:Directive_8020 .
+ent:claim34 pred:aspect ent:trust_tension .
+ent:claim34 pred:sentiment ent:positive .
+ent:claim34 pred:evidence "Directive 8020 made me question who to trust at all, even when it came to my own character" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Praise .
+ent:claim35 pred:about ent:Directive_8020 .
+ent:claim35 pred:aspect ent:multiplayer_twist .
+ent:claim35 pred:sentiment ent:positive .
+ent:claim35 pred:evidence "does a pretty good job of delivering on this tense wrinkle to The Dark Pictures' usual multiplayer set-up" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Praise .
+ent:claim36 pred:about ent:central_monster_and_storyline .
+ent:claim36 pred:aspect ent:intrigue .
+ent:claim36 pred:sentiment ent:positive .
+ent:claim36 pred:evidence "the game's central monster and storyline are intriguing enough that I was invested in seeing where it went" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Praise .
+ent:claim37 pred:about ent:bioscanner_scene .
+ent:claim37 pred:aspect ent:scene_quality .
+ent:claim37 pred:sentiment ent:positive .
+ent:claim37 pred:evidence "I especially liked one scene in which the characters are ordered by their commanding officer to pass through a bioscanner" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Praise .
+ent:claim38 pred:about ent:bioscanner_scene .
+ent:claim38 pred:aspect ent:trope_execution .
+ent:claim38 pred:sentiment ent:positive .
+ent:claim38 pred:comparedTo ent:The_Faculty .
+ent:claim38 pred:comparedTo ent:Among_Us .
+ent:claim38 pred:evidence "it felt like a tropey but welcome--and even necessary--beat to hit" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Critique .
+ent:claim39 pred:about ent:Directive_8020 .
+ent:claim39 pred:aspect ent:series_issues .
+ent:claim39 pred:sentiment ent:negative .
+ent:claim39 pred:evidence "this moment and others were often hamstrung by issues that have hindered other games in the series" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:MixedEvaluation .
+ent:claim40 pred:about ent:Directive_8020_performances .
+ent:claim40 pred:aspect ent:quality_range .
+ent:claim40 pred:sentiment ent:mixed .
+ent:claim40 pred:evidence "some performances in Directive 8020 are fine or even good, others are distractingly bad" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Critique .
+ent:claim41 pred:about ent:one_Directive_8020_character .
+ent:claim41 pred:aspect ent:line_delivery .
+ent:claim41 pred:sentiment ent:negative .
+ent:claim41 pred:evidence "One character in particular has so many confusing line deliveries that I wondered if it was voiced by generative AI" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Critique .
+ent:claim42 pred:about ent:Directive_8020_characters .
+ent:claim42 pred:aspect ent:character_clarity .
+ent:claim42 pred:sentiment ent:negative .
+ent:claim42 pred:evidence "I lost my sense of who these characters are" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Critique .
+ent:claim43 pred:about ent:Directive_8020_editing .
+ent:claim43 pred:aspect ent:performance_splicing .
+ent:claim43 pred:sentiment ent:negative .
+ent:claim43 pred:evidence "different takes are sometimes jarringly spliced together" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Critique .
+ent:claim44 pred:about ent:Directive_8020_cutscenes .
+ent:claim44 pred:aspect ent:camera_movement .
+ent:claim44 pred:sentiment ent:negative .
+ent:claim44 pred:evidence "the camera often moves oddly slowly" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Critique .
+ent:claim45 pred:about ent:Directive_8020_cutscenes .
+ent:claim45 pred:aspect ent:cinematic_quality .
+ent:claim45 pred:sentiment ent:negative .
+ent:claim45 pred:evidence "shirks the past games' cinematic quality" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Observation .
+ent:claim46 pred:about ent:Directive_8020_cutscene_camera .
+ent:claim46 pred:aspect ent:possible_cause .
+ent:claim46 pred:evidence "something that feels either thoughtless, or is the result of some unseen technical requirement" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Critique .
+ent:claim47 pred:about ent:Directive_8020 .
+ent:claim47 pred:aspect ent:technical_limitations .
+ent:claim47 pred:sentiment ent:negative .
+ent:claim47 pred:evidence "There are other signs of technical limitations too" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Critique .
+ent:claim48 pred:about ent:Directive_8020_scene_blocking .
+ent:claim48 pred:aspect ent:walk-and-talk_absence .
+ent:claim48 pred:sentiment ent:negative .
+ent:claim48 pred:evidence "There was no reason for them not to walk and talk at the same time, Sorkin-style" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Critique .
+ent:claim49 pred:about ent:Directive_8020_scene_blocking .
+ent:claim49 pred:aspect ent:uncanny_feeling .
+ent:claim49 pred:sentiment ent:negative .
+ent:claim49 pred:evidence "it felt like the game just couldn't make that happen for some vague under-the-hood reason that leaves it all feeling a bit uncanny" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Praise .
+ent:claim50 pred:about ent:Turning_Points_system .
+ent:claim50 pred:aspect ent:innovation .
+ent:claim50 pred:sentiment ent:positive .
+ent:claim50 pred:evidence "Directive 8020 does offer one really cool innovation for these games" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about ent:Turning_Points_system .
+ent:claim51 pred:aspect ent:branch_exploration .
+ent:claim51 pred:evidence "lets you more easily explore unseen branches of the story" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Observation .
+ent:claim52 pred:about ent:Turning_Points_system .
+ent:claim52 pred:aspect ent:rewind_and_timeline_navigation .
+ent:claim52 pred:evidence "letting you rewind as soon as a pivotal outcome has occurred, or later, by opening to the story's timeline" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Observation .
+ent:claim53 pred:about ent:reviewer_playstyle .
+ent:claim53 pred:aspect ent:branch_preference .
+ent:claim53 pred:evidence "I'm the type to prefer to see only my version of events, ignoring other branches as fiction that effectively doesn't exist" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Praise .
+ent:claim54 pred:about ent:Turning_Points_system .
+ent:claim54 pred:aspect ent:secret_collection .
+ent:claim54 pred:sentiment ent:positive .
+ent:claim54 pred:evidence "anyone collecting the game's many secrets can more easily jump around and get what they need without much hassle" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Observation .
+ent:claim55 pred:about ent:Turning_Points_system .
+ent:claim55 pred:aspect ent:regret_correction .
+ent:claim55 pred:evidence "it also lets you fix what you might regret" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Praise .
+ent:claim56 pred:about ent:Turning_Points_system .
+ent:claim56 pred:aspect ent:implementation .
+ent:claim56 pred:sentiment ent:positive .
+ent:claim56 pred:evidence "they did a good job of implementing it" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Praise .
+ent:claim57 pred:about ent:Turning_Points_system .
+ent:claim57 pred:aspect ent:rewind_speed .
+ent:claim57 pred:sentiment ent:positive .
+ent:claim57 pred:comparedTo ent:Forza .
+ent:claim57 pred:evidence "letting you rewind quickly and with a simple button press akin to racing in Forza" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Critique .
+ent:claim58 pred:about ent:Turning_Points_system .
+ent:claim58 pred:aspect ent:story_quality_impact .
+ent:claim58 pred:sentiment ent:negative .
+ent:claim58 pred:evidence "That doesn't make Directive 8020 a better story" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Critique .
+ent:claim59 pred:about ent:Turning_Points_system .
+ent:claim59 pred:aspect ent:performance_exposure .
+ent:claim59 pred:sentiment ent:negative .
+ent:claim59 pred:evidence "it only subjects you to more of the poor performances" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Praise .
+ent:claim60 pred:about ent:Turning_Points_system .
+ent:claim60 pred:aspect ent:story_malleability .
+ent:claim60 pred:sentiment ent:positive .
+ent:claim60 pred:evidence "it does make it a more malleable story for completionists or the exceedingly curious" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Observation .
+ent:claim61 pred:about ent:Directive_8020 .
+ent:claim61 pred:aspect ent:release_timing .
+ent:claim61 pred:evidence "After a delay took the game out of its more-fitting Halloween window" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Critique .
+ent:claim62 pred:about ent:Directive_8020 .
+ent:claim62 pred:aspect ent:polish .
+ent:claim62 pred:sentiment ent:negative .
+ent:claim62 pred:evidence "it's disappointing to feel like this one is still grinding down its gears to get to the finish line" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Critique .
+ent:claim63 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim63 pred:aspect ent:recurring_jank .
+ent:claim63 pred:sentiment ent:negative .
+ent:claim63 pred:evidence "it gets more apparent with each new one that doesn't overhaul the game's foundational jank" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Observation .
+ent:claim64 pred:about ent:Directive_8020 .
+ent:claim64 pred:aspect ent:comparison .
+ent:claim64 pred:comparedTo ent:latter-era_Telltale_games .
+ent:claim64 pred:evidence "It reminds me of the latter-era Telltale games" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Critique .
+ent:claim65 pred:about ent:latter-era_Telltale_games .
+ent:claim65 pred:aspect ent:technical_and_formula_limitations .
+ent:claim65 pred:sentiment ent:negative .
+ent:claim65 pred:evidence "the engine was really chugging and the games' charms ... were held back by an aging formula, technical woes, or both" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Observation .
+ent:claim66 pred:about ent:future_Dark_Pictures_installment .
+ent:claim66 pred:aspect ent:possible_overhaul .
+ent:claim66 pred:evidence "I've wondered if some future installment of The Dark Pictures will unveil a dramatic technical overhaul" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:technical_overhaul .
+ent:claim67 pred:aspect ent:desired_outcome .
+ent:claim67 pred:evidence "allowing Supermassive to get back to the more interesting, more cinematic version of itself" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Observation .
+ent:claim68 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim68 pred:aspect ent:project_status .
+ent:claim68 pred:evidence "The Dark Pictures, as a broad project, feels like it's at a crossroads with Directive 8020" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Observation .
+ent:claim69 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim69 pred:aspect ent:future_plans .
+ent:claim69 pred:evidence "With plans to do several more installments" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Critique .
+ent:claim70 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim70 pred:aspect ent:diminishing_returns .
+ent:claim70 pred:sentiment ent:negative .
+ent:claim70 pred:evidence "the inherent flaws are giving way to diminishing returns" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Observation .
+ent:claim71 pred:about ent:reviewer_interest_in_series .
+ent:claim71 pred:aspect ent:continued_appetite .
+ent:claim71 pred:evidence "I'd take a new one of these games every year, forever, and I still feel that way" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Critique .
+ent:claim72 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim72 pred:aspect ent:series_hang-ups .
+ent:claim72 pred:sentiment ent:negative .
+ent:claim72 pred:evidence "I've hit my limit on forgiving some of the series' increasingly obvious hang-ups" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Critique .
+ent:claim73 pred:about ent:Supermassive_Games .
+ent:claim73 pred:aspect ent:cinematic_flair_rejection .
+ent:claim73 pred:sentiment ent:negative .
+ent:claim73 pred:evidence "The conscious rejection of Supermassive's past cinematic flair confuses me" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Critique .
+ent:claim74 pred:about ent:Directive_8020_voice_work .
+ent:claim74 pred:aspect ent:execution_barrier .
+ent:claim74 pred:sentiment ent:negative .
+ent:claim74 pred:evidence "the shoddy voice work creates a barrier between the game's intent and its execution" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Recommendation .
+ent:claim75 pred:about ent:Supermassive_Games .
+ent:claim75 pred:aspect ent:development_time .
+ent:claim75 pred:evidence "If Supermassive needs to take some extra time off to bring this series into modernity, I'd happily sit out a while" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Observation .
+ent:claim76 pred:about ent:The_Dark_Pictures_Anthology .
+ent:claim76 pred:aspect ent:aspirational_benchmark .
+ent:claim76 pred:comparedTo ent:Until_Dawn .
+ent:claim76 pred:evidence "in the hopes that The Dark Pictures can eventually get the studio back to that high bar set by Until Dawn over a decade ago" .

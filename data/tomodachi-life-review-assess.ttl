@@ -1,0 +1,331 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:article1 pred:reviewer ent:Alana_Hagues .
+ent:article1 pred:publicationDate "2026-04-15" .
+ent:article1 pred:publicationTime "14:00" .
+ent:article1 pred:versionReviewed ent:European .
+ent:article1 pred:platformInHeadline ent:Switch .
+ent:article1 pred:headline "Tomodachi Life: Living the Dream Review (Switch)" .
+ent:article1 pred:dek "Do you feel like talking about Life?" .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> a ent:Game .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:publisher ent:Nintendo .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:platform ent:Switch .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:platform ent:Switch_1 .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:platform ent:Switch_2 .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:series ent:Tomodachi .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:shortName ent:Living_the_Dream .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:sequelTo ent:Tomodachi_Life .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:comparedTo ent:The_Sims .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSetting ent:player_island .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasCharacterType ent:Mii .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Mii_creator .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:voice_filters .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Mii_autonomy .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:happiness .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:wishes .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Wishing_Fountain .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Troubles .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:Build_Mode .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:touchscreen_functionality .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:in-game_lexicon .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:relationships .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasSystem ent:online_restrictions .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasMode ent:short-session_play .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasTone ent:simplistic .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasTone ent:absurdist .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasTone ent:Nintendo-esque .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_Miis .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:populating_an_island .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:unlocking_stores .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:unlocking_buildings .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:placing_decorations .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:feeding_Miis .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:giving_Miis_clothes .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:giving_Miis_gifts .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:petting_Miis .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:moving_Miis_to_locations .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:solving_Troubles .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:playing_minigames .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:bowling .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity <https://game-kg.local/entity/What's_Missing%3F> .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:drawing_Mii_faces .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_structures .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_interiors .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_exteriors .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_food .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_books .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:designing_video_games .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:creating_custom_pathways .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:romances .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:marriages .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasActivity ent:relationship_repair .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:non-binary_gender_option .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:choice_of_pronouns .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:no_clothing_restrictions .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasFeature ent:no_gender_restrictions_on_relationships .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasPerformanceTarget "30fps" .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:maxMiiCount "70" .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasRepeatedEvent ent:spring_bear_ride .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasRepeatedEvent ent:hiccup_rut .
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasOnlineRestriction ent:Mii_sharing_restriction .
+ent:Tomodachi_Life a ent:Game .
+ent:Tomodachi_Life pred:platform <https://game-kg.local/entity/3DS> .
+ent:Tomodachi_Life pred:releasedBefore <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:Tomodachi_Life pred:maxMiiCount "100" .
+ent:Tomodachi a ent:GameSeries .
+ent:Living_the_Dream pred:sameAs <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:European a ent:GameVersion .
+ent:Alana_Hagues a ent:Person .
+ent:Alana_Hagues pred:authored ent:article1 .
+ent:Nintendo a ent:Company .
+ent:The_Sims a ent:GameSeries .
+ent:Switch a ent:Console .
+ent:Switch_1 a ent:Console .
+ent:Switch_2 a ent:Console .
+ent:Switch_2 pred:hasFeature ent:Mouse_Mode .
+<https://game-kg.local/entity/3DS> a ent:Console .
+ent:player_island a ent:GameLocation .
+ent:player_island pred:inhabitedBy ent:Mii .
+ent:player_island pred:canExpand ent:true .
+ent:player_island pred:hasDecorations ent:true .
+ent:player_island pred:hasBuilding ent:stores .
+ent:player_island pred:hasBuilding ent:local_restaurant .
+ent:player_island pred:hasResidence ent:Mii_houses .
+ent:player_island pred:hasObject ent:trees .
+ent:player_island pred:hasObject ent:vending_machines .
+ent:player_island pred:hasObject ent:tables .
+ent:Mii a ent:Avatar .
+ent:Mii pred:canBeBasedOn ent:self .
+ent:Mii pred:canBeBasedOn ent:real-life_family_member .
+ent:Mii pred:canBeBasedOn ent:friend .
+ent:Mii pred:canBeBasedOn ent:celebrity .
+ent:Mii pred:canBeBasedOn ent:TV_character .
+ent:Mii pred:canBeBasedOn ent:media_character .
+ent:Mii pred:canHave ent:voice .
+ent:Mii pred:canHave ent:clothes .
+ent:Mii pred:canHave ent:food_preferences .
+ent:Mii pred:canHave ent:relationships .
+ent:Mii pred:canHave ent:dreams .
+ent:Mii pred:canHave ent:Troubles .
+ent:Mii pred:canHave ent:happiness .
+ent:Mii pred:canHave ent:gifts .
+ent:Mii pred:canHave ent:gender .
+ent:Mii pred:canHave ent:pronouns .
+ent:Mii pred:canBe <https://game-kg.local/entity/aro%2Face> .
+ent:Mii pred:canLiveTogether ent:true .
+ent:Mii_creator a ent:System .
+ent:Mii_creator pred:hasOptionCount ent:hundreds_of_options .
+ent:Mii_creator pred:supports ent:drawing_on_character_face .
+ent:Mii_creator pred:usedFor ent:creating_own_Mii .
+ent:voice_filters a ent:System .
+ent:voice_filters pred:affect ent:Mii_voices .
+ent:voice_filters pred:canMakeVoiceSoundLike ent:question-like_speech .
+ent:voice_filters pred:canMakeVoiceSoundLike ent:high-pitched_speech .
+ent:Mii_autonomy a ent:System .
+ent:Mii_autonomy pred:allows ent:Miis_walking_around_island .
+ent:Mii_autonomy pred:allows ent:Miis_talking_to_other_Miis .
+ent:happiness a ent:System .
+ent:happiness pred:grants ent:wishes .
+ent:wishes a ent:Currency .
+ent:wishes pred:spentAt ent:Wishing_Fountain .
+ent:Wishing_Fountain a ent:System .
+ent:Wishing_Fountain pred:usesCurrency ent:wishes .
+ent:Troubles a ent:System .
+ent:Troubles pred:indicatedBy ent:bubble_above_head .
+ent:Troubles pred:solvedBy ent:talking_to_Miis .
+ent:Build_Mode a ent:System .
+ent:Build_Mode pred:supports ent:decorating_island .
+ent:Build_Mode pred:supports ent:redecorating_island .
+ent:Build_Mode pred:supports ent:rearranging_island .
+ent:Build_Mode pred:uses ent:decorations .
+ent:touchscreen_functionality a ent:System .
+ent:touchscreen_functionality pred:supports ent:creation_tools .
+ent:touchscreen_functionality pred:supports ent:petting_Miis .
+ent:touchscreen_functionality pred:supports ent:using_in-game_keyboard .
+ent:touchscreen_functionality pred:doesNotSupport ent:picking_up_Miis .
+ent:touchscreen_functionality pred:doesNotSupport ent:decorating_island_in_Build_Mode .
+ent:touchscreen_functionality pred:doesNotSupport ent:most_menus .
+ent:Switch_2_version a ent:GameVersion .
+ent:Switch_2_version pred:versionOf <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> .
+ent:Switch_2_version pred:hasEnhancement ent:resolution_boost .
+ent:Switch_2_version pred:runsAt "30fps" .
+ent:Switch_2_version pred:lacksFeature ent:Mouse_Mode_implementation .
+ent:relationships a ent:System .
+ent:relationships pred:includes ent:friendships .
+ent:relationships pred:includes ent:dating .
+ent:relationships pred:includes ent:romances .
+ent:relationships pred:includes ent:marriages .
+ent:relationships pred:includes ent:squabbles .
+ent:relationships pred:canBeRepaired ent:true .
+ent:relationships pred:hasNoGenderRestrictions ent:true .
+ent:online_restrictions a ent:System .
+ent:online_restrictions pred:restrict ent:sharing_Miis .
+ent:Mii_sharing_restriction a ent:OnlineRestriction .
+ent:Mii_houses a ent:Residence .
+ent:Mii_houses pred:canHave ent:interiors .
+ent:Mii_houses pred:canHave ent:exteriors .
+ent:stores a ent:BuildingCategory .
+ent:local_restaurant a ent:GameLocation .
+ent:local_restaurant pred:locatedOn ent:player_island .
+ent:food_shop a ent:Shop .
+ent:food_shop pred:sells ent:food_items .
+ent:clothes_shop a ent:Shop .
+ent:clothes_shop pred:sells ent:clothes .
+ent:clothes_shop pred:usesCurrency ent:money .
+ent:food_items a ent:ItemCategory .
+ent:clothes a ent:ItemCategory .
+ent:gifts a ent:ItemCategory .
+ent:money a ent:Currency .
+ent:bowling a ent:Minigame .
+<https://game-kg.local/entity/What's_Missing%3F> a ent:Minigame .
+ent:Treasure a ent:ItemType .
+ent:Treasure pred:canBeGivenTo ent:Mii .
+ent:Mii_preferences a ent:PreferenceSystem .
+ent:Mii_preferences pred:discoveredBy ent:trial-and-error .
+ent:trial-and-error a ent:DiscoveryMethod .
+ent:seance_dream a ent:Dream .
+ent:seance_dream pred:hasParticipant ent:rabbits .
+ent:seance_dream pred:hasParticipant ent:coral .
+ent:seance_dream pred:hasParticipant ent:shells .
+ent:spring_ride_dream a ent:Dream .
+ent:spring_ride_dream pred:locatedIn ent:safari_parks .
+ent:chocolate-chip_cake_avalanche_dream a ent:Dream .
+ent:chocolate-chip_cake_avalanche_dream pred:hasObject ent:chocolate-chip_cakes .
+ent:chocolate-chip_cake_avalanche_dream pred:designQuality ent:poorly_designed_by_reviewer .
+ent:spring_bear_ride a ent:RepeatedEvent .
+ent:spring_bear_ride pred:hasBackdrop ent:realistic_photo_of_a_lion .
+ent:spring_bear_ride pred:observedCountMin "5" .
+ent:hiccup_rut a ent:RepeatedEvent .
+ent:realistic_photo_of_a_lion a ent:Backdrop .
+ent:TomodachiShare a ent:CommunityResource .
+ent:TomodachiShare pred:provides ent:Mii_design_inspiration .
+ent:Vivi a ent:Character .
+ent:Vivi pred:appearsIn ent:Final_Fantasy_IX .
+ent:Dante a ent:Character .
+ent:Dante pred:appearsIn ent:Devil_May_Cry .
+ent:DMC pred:sameAs ent:Devil_May_Cry .
+ent:Guts a ent:Character .
+ent:Guts pred:appearsIn ent:Berserk .
+ent:Tom_Nook a ent:Character .
+ent:Tom_Nook pred:appearsIn ent:Animal_Crossing .
+ent:Vincent_Valentine a ent:Character .
+ent:Vincent_Valentine pred:appearsIn ent:Final_Fantasy_VII .
+ent:Moomintroll a ent:Character .
+ent:Moomintroll pred:sleepsNextTo ent:strange_purple_Eiffel_Tower .
+ent:strange_purple_Eiffel_Tower a ent:CustomStructure .
+ent:Miles a ent:cat .
+ent:Miles pred:hasEyeQuality ent:gormless .
+ent:Miles pred:hasMarking ent:weird_stripes .
+ent:Zach a ent:Person .
+ent:Zach pred:relationshipToReviewer ent:partner .
+ent:Zach pred:relationshipToReviewer ent:IRL_husband .
+<https://game-kg.local/entity/Zach's_Mii> a ent:Mii .
+<https://game-kg.local/entity/Zach's_Mii> pred:basedOn ent:Zach .
+ent:Lydia a ent:Character .
+<https://game-kg.local/entity/reviewer's_Mii> a ent:Mii .
+<https://game-kg.local/entity/reviewer's_Mii> pred:basedOn ent:Alana_Hagues .
+<https://game-kg.local/entity/reviewer's_cat_Mii> a ent:Mii .
+<https://game-kg.local/entity/reviewer's_cat_Mii> pred:basedOn ent:Miles .
+<https://game-kg.local/entity/reviewer's_cat_Treasure> a ent:Treasure .
+<https://game-kg.local/entity/reviewer's_cat_Treasure> pred:basedOn ent:Miles .
+ent:death a ent:LexiconWord .
+ent:silver-haired_man a ent:ConversationTopic .
+ent:fried_spring_rolls a ent:Food .
+ent:milkshake a ent:Food .
+ent:Final_Fantasy_IX a ent:Game .
+ent:Final_Fantasy_VII a ent:Game .
+ent:Devil_May_Cry a ent:GameSeries .
+ent:Berserk a ent:MediaSeries .
+ent:Animal_Crossing a ent:GameSeries .
+ent:Nathan_Fielder_show a ent:TVShow .
+
+ent:sitcom a ent:TVGenre .
+ent:Tomodachi_fans a ent:PlayerType .
+ent:creative_players a ent:PlayerType .
+ent:players_seeking_absurdist_humor a ent:PlayerType .
+ent:players_seeking_a_creative_tonic a ent:PlayerType .
+ent:players_seeking_deep_life_simulation a ent:PlayerType .
+ent:players_demanding_long-term_gameplay_variety a ent:PlayerType .
+ent:players_wanting_seamless_online_sharing a ent:PlayerType .
+
+# Facet Assessments Link
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream> pred:hasAssessment <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_OverallAssessment>,
+    <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_WorldPresentationAssessment>,
+    <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_NarrativeCharacterAssessment>,
+    <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_CombatAssessment>,
+    <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_SystemsOnboardingAssessment>,
+    <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_ActivitiesProgressionAssessment>,
+    <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_PerformanceAssessment>,
+    <https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_RecommendationAssessment> .
+
+# 1. Overall Experience Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_OverallAssessment> a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:absurdist_humor, ent:incredible_creativity, ent:laughs_in_abundance, ent:big_strides_in_relationships, ent:plethora_of_miis_as_tonic ;
+    pred:negative ent:familiar_and_repetitive_structure, ent:limited_long_term_novelty, ent:weary_rhythms_and_boredom, ent:limited_variety_of_decorations, ent:tedious_preference_discovery, ent:weirdly_limited_touchscreen, ent:solitary_feeling_due_to_online_restrictions, ent:low_frame_rate_surprises ;
+    pred:mixedQuality ent:short_session_play, ent:watching_goldfish_analogy, ent:online_sharing_restrictions ;
+    pred:comparedTo ent:Tomodachi_Life, ent:The_Sims ;
+    pred:summary "Tomodachi Life: Living the Dream is an incredibly strange, hilarious, and creative experience from Nintendo, serving as a surfactant for personal comfort through the plethora of Miis. It boasts substantial strides in relationships and absurd humor that brings laughs in abundance. However, it suffers from a familiar structure whose novelty wears off after 10 hours, a wearisome and repetitive game loop, tedious trial-and-error preferences, weirdly limited touchscreen controls, and solitary online restrictions." .
+
+# 2. World and Presentation Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_WorldPresentationAssessment> a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:great_visuals_on_switch, ent:sitcom-like_presentation, ent:uncontrollable_giggles_from_voices, ent:absurdly_detailed_mii_creator, ent:hilarious_bizarre_dreams, ent:high-pitched_and_question-like_speech ;
+    pred:comparedTo ent:Nathan_Fielder_show, ent:sitcom ;
+    pred:summary "The presentation is vibrant and absurdly funny, with great visuals on both Switch 1 and Switch 2, sitcom-like scenarios playing out, and highly amusing character voice synthesis. Messing around with voice filters, such as making Miis sound high-pitched or talk in questions, creates uncontrollable giggles, complemented by bizarre and hilarious dream sequences like seances with rabbits or chocolate-chip cake avalanches." .
+
+# 3. Narrative and Characters Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_NarrativeCharacterAssessment> a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:absurdly_funny_interactions, ent:emergent_character_scenarios, ent:big_strides_in_relationships, ent:gender_and_relationship_inclusivity, ent:non-binary_and_pronoun_options, ent:no_clothing_restrictions, ent:repairable_relationships, ent:dramatic_friendships_and_dating ;
+    pred:observation ent:cross-media_interactions, ent:aro-ace_miis_living_together, ent:marriage_outcomes, ent:ridiculous_squabbles ;
+    pred:summary "Narrative and character dynamics are a highlight, representing a massive stride forward in inclusivity and emergent storytelling. Relationships are highly customizable and free, offering a non-binary gender option, pronoun selection, no clothing restrictions, and no gender restrictions on relationships (even supporting aro/ace Miis living together). Emergent scenarios are incredibly hilarious and dramatic, where custom characters like Dante and Guts converse about a 'silver-haired man' and relationships can flourish, squabble over ridiculous things, or be repaired with encouragement." .
+
+# 4. Combat Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_CombatAssessment> a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:direct_manipulation, ent:picking_up_miis, ent:interacting_with_miis, ent:petting_miis ;
+    pred:positive ent:peaceful_experience, ent:interactive_mii_manipulation, ent:fun_direct_controls ;
+    pred:summary "Tomodachi Life: Living the Dream is a completely peaceful, non-violent social simulation with no traditional combat. Instead of fighting enemies, the moment-to-moment interactions are entirely focused on playing with and caring for your island's residents. This includes picking up and moving Miis to different locations, petting them on the head, or dragging them around to interact with the environment, which serves as a cozy and delightful alternative to active combat." .
+
+# 5. Systems and Onboarding Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_SystemsOnboardingAssessment> a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:Mii_creator, ent:happiness_and_wishes, ent:trial-and-error_preference_discovery, ent:touchscreen_functionality ;
+    pred:positive ent:absurdly_detailed_mii_creator, ent:hundreds_of_mii_options, ent:easy-to-understand_progression, ent:simple_happiness_and_wishes_loop, ent:easy_touchscreen_for_creation_and_petting ;
+    pred:negative ent:tedious_preference_discovery, ent:trial-and-error_guesswork, ent:weirdly_limited_touchscreen, ent:touchscreen_unsupported_in_menus_and_build_mode ;
+    pred:summary "The gameplay systems and onboarding present a mixed bag. The character creation is a triumph, featuring an absurdly detailed Mii creator with hundreds of options and easy drawing tools. The core loop of raising Mii happiness to earn wishes is clear and intuitive. However, the trial-and-error method required to discover Mii preferences (like Guts's food preferences) is tedious and blank-faced, and the touchscreen implementation is weirdly limited, leaving menus, Build Mode, and Mii-picking completely unsupported." .
+
+# 6. Activities Progression and Quest Design Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_ActivitiesProgressionAssessment> a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:Troubles_system, ent:Build_Mode, ent:minigames, ent:island_expansion_progression, ent:unlocking_stores_and_buildings ;
+    pred:positive ent:simple_and_accessible_build_mode, ent:unlocking_sparks_motivation, ent:fun_short-session_activities, ent:humorous_minigames, ent:satisfying_island_growth ;
+    pred:negative ent:limited_variety_of_decorations, ent:repetitive_island_chores, ent:meaningless_feeling_loop, ent:repetitive_hiccup_and_spring_bear_events, ent:hit-and-miss_romance_matching ;
+    pred:summary "Activities and progression offer a satisfying initial experience that eventually succumbs to repetition. Redecorating and rearranging the island in Build Mode is simple and fun, and unlocking new buildings or stores sparks genuine motivation to expand the island. However, the progression loop gets tedious over time, with repetitive events (like watching residents get stuck in a hiccup rut or ride a spring bear repeatedly) and hit-and-miss romance targeting making the activities feel meaningless after about 10 hours." .
+
+# 7. Technical Performance Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_PerformanceAssessment> a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:mixed ;
+    pred:platform ent:Switch_1, ent:Switch_2 ;
+    pred:positive ent:looks_great_on_both_switches, ent:resolution_boost_on_switch_2 ;
+    pred:negative ent:low_thirty_fps_framerate, ent:frame_drops_in_falling_dream_sequences, ent:lack_of_mouse_mode_on_switch_2 ;
+    pred:summary "Technical performance is mixed, with visual improvements offset by surprising frame rate limits and control omissions. While the game looks great on both Switch platforms—benefiting from a resolution boost on Switch 2—it is surprising and jarring that it runs at only 30fps. Additionally, the game suffers from frame drops during high-octane falling dream sequences and entirely lacks Mouse Mode support on Switch 2." .
+
+# 8. Recommendation Assessment
+<https://game-kg.local/entity/Tomodachi_Life%3A_Living_the_Dream_RecommendationAssessment> a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:mixed ;
+    pred:recommendedFor ent:Tomodachi_fans, ent:creative_players, ent:players_seeking_absurdist_humor, ent:players_seeking_a_creative_tonic ;
+    pred:notRecommendedFor ent:players_seeking_deep_life_simulation, ent:players_demanding_long-term_gameplay_variety, ent:players_wanting_seamless_online_sharing ;
+    pred:summary "The game is a mixed recommendation. It is highly recommended for dedicated Tomodachi fans who will feel like they are living the dream, creative players who love designing custom structures and Miis, and anyone seeking a lighthearted, absurd tonic for a pick-me-up. It is not recommended for players seeking a deep, long-term life simulation like The Sims, or those who get easily bored of repetitive gameplay loops and solitary online restrictions." .

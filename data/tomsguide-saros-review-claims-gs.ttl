@@ -1,0 +1,843 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Saros .
+ent:article1 pred:reviewer ent:Rory_Mellon .
+ent:article1 pred:publicationDate "2026-04-24" .
+ent:article1 pred:title "Saros is everything I wanted from a Returnal sequel - and it fixes its predecessor's biggest problems" .
+ent:Saros a ent:ActionShooter .
+ent:Saros a ent:ThirdPersonActionRoguelite .
+ent:Saros pred:developer ent:Housemarque .
+ent:Saros pred:platform ent:PS5 .
+ent:Saros pred:platform ent:PS5_Pro .
+ent:Saros pred:reviewedOn ent:PS5_Pro .
+ent:Saros pred:releaseDate "2026-04-30" .
+ent:Saros pred:priceUSD "69" .
+ent:Saros pred:priceGBP "69" .
+ent:Saros pred:priceAUD "124" .
+ent:Saros pred:genre ent:Action-shooter .
+ent:Saros pred:exclusiveTo ent:PS5 .
+ent:Saros pred:hasEdition ent:Saros_Deluxe_Edition .
+ent:Saros pred:spiritualPredecessor ent:Returnal .
+ent:Saros pred:similarTo ent:Returnal .
+ent:Saros pred:similarTo ent:Hades_2 .
+ent:Saros pred:similarTo ent:Dead_Cells .
+ent:Saros pred:comparedTo ent:Returnal .
+ent:Saros pred:comparedTo ent:Hades .
+ent:Saros pred:comparedTo ent:Dead_Cells .
+ent:Saros pred:hasProtagonist ent:Arjun_Devraj .
+ent:Saros pred:hasPlayableCharacter ent:Arjun_Devraj .
+ent:Saros pred:setOnPlanet ent:Carcosa .
+ent:Saros pred:hasCompany ent:Solatri_corporation .
+ent:Saros pred:hasHomeBase ent:Passage_base .
+ent:Saros pred:hasCrew <https://game-kg.local/entity/Arjun's_crew> .
+ent:Saros pred:hasEnemyType ent:multi-colored-projectile-spewing_enemies .
+ent:Saros pred:hasEnemyType ent:hostile_threats .
+ent:Saros pred:hasWorldElement ent:colonists .
+ent:Saros pred:hasNarrativeElement ent:audio_logs .
+ent:Saros pred:hasNarrativeElement ent:text_files .
+ent:Saros pred:hasSystem ent:procedurally_generated_levels .
+ent:Saros pred:hasSystem ent:permanent_upgrade_system .
+ent:Saros pred:hasSystem ent:difficulty_modifiers .
+ent:Saros pred:hasSystem ent:one-time_revive .
+ent:Saros pred:hasSystem ent:bubble_shield .
+ent:Saros pred:hasSystem ent:Power_Weapon .
+ent:Saros pred:hasSystem ent:alternative_fire_modes .
+ent:Saros pred:hasSystem ent:adaptive_trigger_fire_mode_switching .
+ent:Saros pred:hasSystem ent:haptic_feedback .
+ent:Saros pred:hasSystem ent:randomized_audio_logs .
+ent:Saros pred:hasSystem ent:teleporting_to_base .
+ent:Saros pred:hasActivity ent:combat .
+ent:Saros pred:hasActivity ent:platforming .
+ent:Saros pred:hasActivity ent:boss_battles .
+ent:Saros pred:hasActivity ent:collecting_weapons .
+ent:Saros pred:hasActivity ent:collecting_upgrades .
+ent:Saros pred:hasActivity ent:collecting_items .
+ent:Saros pred:hasActivity ent:spending_currency .
+ent:Saros pred:hasActivity ent:unlocking_permanent_upgrades .
+ent:Saros pred:hasActivity ent:customizing_difficulty .
+ent:Saros pred:hasActivity ent:catching_up_with_crew .
+ent:Saros pred:hasActivity ent:revisiting_biomes .
+ent:Saros pred:hasItem ent:weapons .
+ent:Saros pred:hasItem ent:upgrade_items .
+ent:Saros pred:hasItem ent:collectable_items .
+ent:Saros pred:hasWeaponType ent:pistols .
+ent:Saros pred:hasWeaponType ent:assault_rifles .
+ent:Saros pred:hasWeaponType ent:shotgun .
+ent:Saros pred:hasUpgrade ent:armor_improvement .
+ent:Saros pred:hasUpgrade ent:starting_runs_with_key_items .
+ent:Saros pred:hasUpgrade ent:instant_revive .
+ent:Saros pred:hasVisualElement ent:neon_projectiles .
+ent:Saros pred:hasVisualElement ent:imposing_enemy_designs .
+ent:Saros pred:hasVisualElement ent:dark_sci-fi_locales .
+ent:Saros pred:hasVisualElement ent:sparks .
+ent:Saros pred:hasVisualElement ent:multi-colored_bullets .
+ent:Saros pred:hasVisualElement ent:luminescent_orbs .
+ent:Saros pred:hasAreaType ent:optional_challenge_areas .
+ent:Saros pred:hasAreaType ent:enemy-filled_arena .
+ent:Saros pred:hasObstacle ent:traps .
+ent:Saros pred:hasObstacle ent:enemies .
+ent:Saros pred:hasPerformanceTarget <https://game-kg.local/entity/60_fps> .
+ent:Saros pred:averageRunDurationMinMinutes "20" .
+ent:Saros pred:averageRunDurationMaxMinutes "30" .
+ent:Saros pred:hasRunOutcome ent:death .
+ent:Saros pred:hasRunOutcome ent:teleporting_back_to_base .
+ent:Saros pred:hasRunStartLocation ent:home_base .
+ent:Saros pred:retainsFrom ent:Returnal_best_bits .
+ent:Saros pred:retainsFrom ent:Returnal_frenetic_bullet-hell_shooter_gameplay .
+ent:Saros pred:retainsFrom ent:Returnal_mysterious_sci-fi_world .
+ent:Saros pred:retainsFrom ent:Returnal_cryptic_story .
+ent:Saros pred:retainsFrom ent:Returnal_intimidating_boss_battles .
+ent:Saros pred:smoothsDown ent:Returnal_rough_edges .
+ent:Saros pred:recommendedFor ent:PS5_console_owners .
+ent:Saros pred:recommendedFor ent:roguelite_fans .
+ent:Saros pred:recommendedFor ent:fast-paced_demanding_combat_fans .
+ent:Saros pred:recommendedFor ent:dark_science_fiction_setting_fans .
+ent:Saros pred:isMoreApproachableFor ent:new_players .
+ent:Saros pred:offersMoreFor ent:veteran_players .
+ent:Saros_Deluxe_Edition a ent:GameEdition .
+ent:Saros_Deluxe_Edition pred:priceUSD "79" .
+ent:Saros_Deluxe_Edition pred:availableOn ent:PS_Store .
+ent:Saros_Deluxe_Edition pred:includes ent:extra_cosmetics .
+ent:Housemarque a ent:Company .
+ent:Housemarque pred:locatedIn ent:Finland .
+ent:Housemarque pred:developerOf ent:Saros .
+ent:Housemarque pred:developerOf ent:Returnal .
+ent:Housemarque pred:developerOf ent:Dead_Nation .
+ent:Housemarque pred:developerOf ent:Resogun .
+ent:Housemarque pred:developerOf ent:Nex_Machina .
+ent:Housemarque pred:knownFor ent:arcade-style_twin-stick_shooters .
+ent:Housemarque pred:hasSignatureStyle ent:frenetic_bullet-hell_gameplay .
+ent:Returnal a ent:Roguelite .
+ent:Returnal pred:developer ent:Housemarque .
+ent:Returnal pred:platform ent:PS5 .
+ent:Returnal pred:spiritualSuccessor ent:Saros .
+ent:Returnal pred:hasGameplayStyle ent:frenetic_bullet-hell_shooter_gameplay .
+ent:Returnal pred:hasSetting ent:mysterious_sci-fi_world .
+ent:Returnal pred:hasStoryStyle ent:cryptic_story .
+ent:Returnal pred:hasActivity ent:boss_battles .
+ent:Returnal pred:usesController ent:DualSense .
+ent:Returnal pred:runDurationOverMinutes "90" .
+ent:Returnal pred:hasPainPoint ent:loss_of_items_and_upgrades_on_death .
+ent:Returnal pred:describedAs ent:heart-pounding_roguelite .
+ent:Returnal pred:labeledByReviewerAs "the best reason to own a PS5 right now" .
+ent:Returnal pred:labelGivenYearsBeforeArticle "5" .
+ent:Returnal pred:consideredOneOf ent:PS5_finest_games .
+ent:Returnal pred:hasRoughEdges ent:true .
+ent:Returnal pred:hasPunishingNature ent:true .
+ent:Returnal pred:hasBestBitsRetainedBy ent:Saros .
+ent:Returnal_best_bits a ent:GameElements .
+ent:Returnal_frenetic_bullet-hell_shooter_gameplay a ent:GameplayStyle .
+ent:Returnal_mysterious_sci-fi_world a ent:SettingStyle .
+ent:Returnal_cryptic_story a ent:StoryStyle .
+ent:Returnal_intimidating_boss_battles a ent:BossBattleStyle .
+ent:Returnal_rough_edges a ent:DesignIssue .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> a ent:Game .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> pred:platform ent:PS5 .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> pred:isConsoleExclusive ent:true .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> pred:bolsteredLibrary ent:PS5_library .
+ent:Astro_Bot a ent:Game .
+ent:Astro_Bot pred:platform ent:PS5 .
+ent:Astro_Bot pred:isConsoleExclusive ent:true .
+ent:Astro_Bot pred:bolsteredLibrary ent:PS5_library .
+ent:Hades a ent:ActionRoguelite .
+ent:Hades_2 a ent:ActionRoguelite .
+ent:Dead_Cells a ent:ActionRoguelite .
+ent:Dead_Nation a ent:Game .
+ent:Dead_Nation pred:hasStyle ent:arcade-style_twin-stick_shooter .
+ent:Resogun a ent:Game .
+ent:Resogun pred:hasStyle ent:arcade-style_twin-stick_shooter .
+ent:Nex_Machina a ent:Game .
+ent:Nex_Machina pred:hasStyle ent:arcade-style_twin-stick_shooter .
+ent:PS5 a ent:Console .
+ent:PS5_Pro a ent:Console .
+ent:DualSense a ent:Controller .
+ent:PS_Store a ent:DigitalStore .
+ent:Amazon a ent:Retailer .
+ent:PS5_library a ent:GameLibrary .
+ent:PS5_console_owners a ent:Audience .
+ent:roguelite_fans a ent:Audience .
+ent:fast-paced_demanding_combat_fans a ent:Audience .
+ent:dark_science_fiction_setting_fans a ent:Audience .
+ent:veteran_players a ent:Audience .
+ent:new_players a ent:Audience .
+ent:lore_fanatics a ent:Audience .
+ent:Arjun_Devraj a ent:Character .
+ent:Arjun_Devraj pred:portrayedBy ent:Rahul_Kohli .
+ent:Arjun_Devraj pred:voicedBy ent:Rahul_Kohli .
+ent:Arjun_Devraj pred:modeledBy ent:Rahul_Kohli .
+ent:Arjun_Devraj pred:role ent:enforcer .
+ent:Arjun_Devraj pred:roleDescription ent:company_soldier .
+ent:Arjun_Devraj pred:worksFor ent:Solatri_corporation .
+ent:Arjun_Devraj pred:dispatchedTo ent:Carcosa .
+ent:Arjun_Devraj pred:mission ent:discover_fate_of_colonists .
+ent:Arjun_Devraj pred:canUseAbility ent:bubble_shield .
+ent:Arjun_Devraj pred:canUseWeapon ent:Power_Weapon .
+ent:Arjun_Devraj pred:canUseWeapon ent:melee_attack .
+ent:Arjun_Devraj pred:canUseWeapon ent:ultimate_weapon .
+ent:Arjun_Devraj pred:canSprint ent:true .
+ent:Arjun_Devraj pred:canJump ent:true .
+ent:Arjun_Devraj pred:canDash ent:true .
+ent:Arjun_Devraj pred:canPhaseThrough ent:projectiles .
+ent:Arjun_Devraj pred:canBeAugmentedBy ent:upgrades .
+ent:Arjun_Devraj pred:defaultMeleeAction ent:punch .
+ent:Rahul_Kohli a ent:Actor .
+ent:Rahul_Kohli pred:appearsIn ent:The_Haunting_of_Hill_House .
+ent:Carcosa a ent:AlienWorld .
+ent:Carcosa a ent:Planet .
+ent:Carcosa pred:hasProperty ent:constantly-shifting .
+ent:Carcosa pred:hasProperty ent:mysterious .
+ent:Carcosa pred:hasDepths ent:true .
+ent:Carcosa pred:hasThreat ent:hostile_threats .
+ent:Carcosa pred:hasInhabitant ent:colonists .
+ent:Carcosa pred:hasPsychologicalEffects ent:true .
+ent:Solatri_corporation a ent:Corporation .
+ent:Solatri_corporation pred:employs ent:Arjun_Devraj .
+ent:colonists a ent:Group .
+ent:colonists pred:sentTo ent:Carcosa .
+ent:colonists pred:status ent:missing .
+ent:colonists pred:disappearedAfter ent:landing .
+ent:Passage_base a ent:HomeBase .
+ent:Passage_base pred:usedFor ent:spending_currency .
+ent:Passage_base pred:usedFor ent:unlocking_permanent_upgrades .
+ent:Passage_base pred:usedFor ent:crew_conversations .
+ent:Passage_base pred:canBeReturnedToBy ent:teleporting .
+ent:procedurally_generated_levels a ent:System .
+ent:procedurally_generated_levels pred:contains ent:static_combat_arenas .
+ent:procedurally_generated_levels pred:contains ent:platforming_sections .
+ent:procedurally_generated_levels pred:randomizes ent:weapons .
+ent:procedurally_generated_levels pred:randomizes ent:upgrades .
+ent:procedurally_generated_levels pred:randomizes ent:collectible_items .
+ent:procedurally_generated_levels pred:randomizes ent:audio_logs .
+ent:procedurally_generated_levels pred:canContain ent:fresh_traps .
+ent:procedurally_generated_levels pred:canContain ent:fresh_enemies .
+ent:bubble_shield a ent:Ability .
+ent:bubble_shield pred:isNewAbility ent:true .
+ent:bubble_shield pred:partOf ent:arsenal .
+ent:bubble_shield pred:blocks ent:incoming_attacks .
+ent:bubble_shield pred:absorbs ent:projectiles .
+ent:bubble_shield pred:convertsProjectilesInto ent:Power_Weapon_fuel .
+ent:bubble_shield pred:usesSameButtonAs ent:melee_attack .
+ent:bubble_shield pred:activationCanBeDelayedBy ent:melee_attack .
+ent:Power_Weapon a ent:Weapon .
+ent:Power_Weapon pred:describedAs ent:formidable .
+ent:Power_Weapon pred:requiresFuel ent:Power_Weapon_fuel .
+ent:Power_Weapon pred:canFire ent:explosive_rocket .
+ent:ultimate_weapon a ent:Weapon .
+ent:ultimate_weapon pred:poweredUpBy ent:bubble_shield .
+ent:ultimate_weapon pred:canFire ent:explosive_rocket .
+ent:explosive_rocket a ent:Projectile .
+ent:adaptive_trigger_fire_mode_switching a ent:ControlSystem .
+ent:adaptive_trigger_fire_mode_switching pred:usesControllerFeature ent:adaptive_triggers .
+ent:adaptive_trigger_fire_mode_switching pred:usesInput ent:left_trigger .
+ent:adaptive_trigger_fire_mode_switching pred:halfPressActivates ent:alternative_fire_mode .
+ent:adaptive_trigger_fire_mode_switching pred:fullPressActivates ent:Power_Weapon .
+ent:haptic_feedback a ent:ControllerFeature .
+ent:adaptive_triggers a ent:ControllerFeature .
+ent:left_trigger a ent:ControllerInput .
+ent:alternative_fire_mode pred:notActivatedBy ent:button_press .
+ent:difficulty_modifiers a ent:System .
+ent:difficulty_modifiers pred:unlockedAt ent:midpoint .
+ent:difficulty_modifiers pred:canIncreaseDifficulty ent:true .
+ent:difficulty_modifiers pred:canDecreaseDifficulty ent:true .
+ent:difficulty_modifiers pred:includes ent:decreased_damage .
+ent:difficulty_modifiers pred:includes ent:disabled_one-time_revive .
+ent:decreased_damage a ent:DifficultyModifier .
+ent:disabled_one-time_revive a ent:DifficultyModifier .
+ent:hard_modifiers a ent:DifficultyModifierSet .
+ent:hard_modifiers pred:hasQuality ent:brutal .
+ent:easier_modifiers a ent:DifficultyModifierSet .
+ent:combat a ent:System .
+ent:combat pred:hasStyle ent:bullet-hell_shooter .
+ent:combat pred:requires ent:sprinting .
+ent:combat pred:requires ent:jumping .
+ent:combat pred:requires ent:dashing .
+ent:combat pred:requires ent:flow_state .
+ent:combat pred:hasRhythm ent:epic .
+ent:combat pred:punishes ent:standing_still .
+ent:combat pred:involves ent:anticipating_enemy_attacks .
+ent:combat pred:involves ent:maneuvering_around_battlefield .
+ent:combat pred:involves ent:popping_shield_at_perfect_moment .
+ent:combat pred:involves ent:outrunning_projectiles .
+ent:combat pred:hasScenario ent:enemy-filled_arena .
+ent:combat pred:hasScenario ent:optional_challenge_areas .
+ent:optional_challenge_areas a ent:AreaType .
+ent:optional_challenge_areas pred:contains ent:many_enemies .
+ent:enemy-filled_arena a ent:CombatArena .
+ent:boss_who_turns_player_to_dust a ent:Boss .
+ent:boss_who_turns_player_to_dust pred:encounteredIn ent:first_few_minutes .
+ent:boss_who_turns_player_to_dust pred:defeatsPlayerIn ent:matter_of_seconds .
+ent:boss_who_turns_player_to_dust pred:intendedOutcome ent:player_loss .
+ent:first_biome a ent:Biome .
+ent:first_biome pred:beatenInRunsByReviewer "2" .
+ent:audio_logs a ent:NarrativeElement .
+ent:audio_logs pred:hasTone ent:ominous .
+ent:audio_logs pred:canBeRemainingAfter ent:biome_completion .
+ent:text_files a ent:NarrativeElement .
+ent:currency a ent:Resource .
+ent:currency pred:collectedDuring ent:last_run .
+ent:currency pred:spentAt ent:Passage_base .
+ent:currency pred:usedFor ent:permanent_upgrades .
+ent:one-time_revive a ent:Upgrade .
+ent:one-time_revive pred:availablePerRunCount "1" .
+ent:one-time_revive pred:disabledBy ent:disabled_one-time_revive .
+ent:Returnal_death_penalty pred:forces ent:fresh_run_from_near_scratch .
+ent:Saros_run a ent:Run .
+ent:Saros_run pred:canConcludeInMinutesMin "20" .
+ent:Saros_run pred:canConcludeInMinutesMax "30" .
+ent:Saros_run pred:canEndBy ent:death .
+ent:Saros_run pred:canEndBy ent:teleporting_back_to_base .
+ent:stable_framerate pred:vitalFor ent:Saros .
+ent:DualSense_controller_use_in_Saros a ent:ControllerImplementation .
+ent:DualSense_controller_use_in_Saros pred:comparedFavorablyTo ent:Returnal .
+ent:DualSense_controller_use_in_Saros pred:bestSince ent:Returnal .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Praise .
+ent:claim1 pred:about ent:Saros .
+ent:claim1 pred:aspect ent:relationship_to_Returnal .
+ent:claim1 pred:sentiment ent:positive .
+ent:claim1 pred:evidence "Saros is everything I wanted from a Returnal sequel" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Praise .
+ent:claim2 pred:about ent:Saros .
+ent:claim2 pred:aspect ent:improvements_over_predecessor .
+ent:claim2 pred:sentiment ent:positive .
+ent:claim2 pred:evidence "it fixes its predecessor's biggest problems" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Praise .
+ent:claim3 pred:about ent:Returnal .
+ent:claim3 pred:aspect ent:PS5_value .
+ent:claim3 pred:sentiment ent:positive .
+ent:claim3 pred:evidence "the best reason to own a PS5 right now" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Praise .
+ent:claim4 pred:about ent:Returnal .
+ent:claim4 pred:aspect ent:PS5_library_standing .
+ent:claim4 pred:sentiment ent:positive .
+ent:claim4 pred:evidence "Housemarque's heart-pounding rogue-lite remains one of the console's finest games" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Praise .
+ent:claim5 pred:about ent:Saros .
+ent:claim5 pred:aspect ent:sequel_ambition .
+ent:claim5 pred:sentiment ent:positive .
+ent:claim5 pred:evidence "this follow-up goes further" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Observation .
+ent:claim6 pred:about ent:Saros .
+ent:claim6 pred:aspect ent:retained_Returnal_elements .
+ent:claim6 pred:evidence "It retains all of Returnal's best bits" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Praise .
+ent:claim7 pred:about ent:Saros .
+ent:claim7 pred:aspect ent:rough_edge_smoothing .
+ent:claim7 pred:sentiment ent:positive .
+ent:claim7 pred:evidence "makes a real effort to sand down rough edges" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:Saros .
+ent:claim8 pred:aspect ent:difficulty .
+ent:claim8 pred:comparedTo ent:Returnal .
+ent:claim8 pred:evidence "It's not that Saros is any less demanding than Returnal" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Praise .
+ent:claim9 pred:about ent:Saros .
+ent:claim9 pred:aspect ent:player_empowerment .
+ent:claim9 pred:sentiment ent:positive .
+ent:claim9 pred:evidence "Housemarque wants to empower players to overcome its biggest challenges" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Praise .
+ent:claim10 pred:about ent:permanent_upgrade_system .
+ent:claim10 pred:aspect ent:progression .
+ent:claim10 pred:sentiment ent:positive .
+ent:claim10 pred:evidence "Saros offers a permanent upgrade system so even when you fall, you come back stronger" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Praise .
+ent:claim11 pred:about ent:Saros .
+ent:claim11 pred:aspect ent:challenge_readability .
+ent:claim11 pred:sentiment ent:positive .
+ent:claim11 pred:evidence "No obstacle feels insurmountable" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Praise .
+ent:claim12 pred:about ent:Saros .
+ent:claim12 pred:aspect ent:narrative_presentation .
+ent:claim12 pred:sentiment ent:positive .
+ent:claim12 pred:evidence "it adds a more cinematic quality to its core narrative" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Praise .
+ent:claim13 pred:about ent:Saros .
+ent:claim13 pred:aspect ent:lore_depth .
+ent:claim13 pred:sentiment ent:positive .
+ent:claim13 pred:evidence "giving lore-fantatics plenty of morsels to chew on" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Praise .
+ent:claim14 pred:about ent:Saros .
+ent:claim14 pred:aspect ent:PS5_Pro_showcase .
+ent:claim14 pred:sentiment ent:positive .
+ent:claim14 pred:evidence "it's also a stunning PS5 Pro showcase" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Praise .
+ent:claim15 pred:about ent:DualSense_controller_use_in_Saros .
+ent:claim15 pred:aspect ent:controller_use .
+ent:claim15 pred:sentiment ent:positive .
+ent:claim15 pred:evidence "with the best use of the DualSense controller since... well, since Returnal" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Recommendation .
+ent:claim16 pred:about ent:Saros .
+ent:claim16 pred:aspect ent:PS5_ownership .
+ent:claim16 pred:sentiment ent:positive .
+ent:claim16 pred:evidence "a PS5 exclusive that every console owner needs to play" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:Saros .
+ent:claim17 pred:aspect ent:game_structure .
+ent:claim17 pred:evidence "Saros is a third-person action rogue-lite" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:Saros .
+ent:claim18 pred:aspect ent:player_role .
+ent:claim18 pred:evidence "you play a company soldier exploring a constantly-shifting alien world" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Observation .
+ent:claim19 pred:about ent:Saros .
+ent:claim19 pred:aspect ent:run_variation .
+ent:claim19 pred:evidence "Each run is different, with remixed levels and randomized weapons, upgrades and collectible items" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Recommendation .
+ent:claim20 pred:about ent:Saros .
+ent:claim20 pred:aspect ent:audience .
+ent:claim20 pred:sentiment ent:positive .
+ent:claim20 pred:evidence "Rogue-lite fans will definitely enjoy Saros" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Recommendation .
+ent:claim21 pred:about ent:Saros .
+ent:claim21 pred:aspect ent:combat_and_setting_audience .
+ent:claim21 pred:sentiment ent:positive .
+ent:claim21 pred:evidence "it's a must-play for anybody who loves fast-paced, demanding combat or has a passion for dark science fiction settings" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Observation .
+ent:claim22 pred:about ent:Saros .
+ent:claim22 pred:aspect ent:similarity_to_Returnal .
+ent:claim22 pred:comparedTo ent:Returnal .
+ent:claim22 pred:evidence "Naturally, Saros most closely resembles Returnal" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Observation .
+ent:claim23 pred:about ent:Saros .
+ent:claim23 pred:aspect ent:roguelite_influences .
+ent:claim23 pred:comparedTo ent:Hades_2 .
+ent:claim23 pred:comparedTo ent:Dead_Cells .
+ent:claim23 pred:evidence "it also takes several elements from popular action rogue-lite games such as Hades 2 and Dead Cells" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:Saros_opening .
+ent:claim24 pred:aspect ent:similarity_to_Returnal .
+ent:claim24 pred:comparedTo ent:Returnal .
+ent:claim24 pred:evidence "Like Returnal, you're thrown straight into the action with little context" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Observation .
+ent:claim25 pred:about ent:Saros_opening .
+ent:claim25 pred:aspect ent:scripted_loss .
+ent:claim25 pred:evidence "Within moments, you're staring down a boss who turns you to dust in a matter of seconds. Don't worry, you're supposed to lose" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Observation .
+ent:claim26 pred:about ent:Arjun_Devraj .
+ent:claim26 pred:aspect ent:casting .
+ent:claim26 pred:evidence "Arjun Devraj (voiced/modeled by ... Rahul Kohli)" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Observation .
+ent:claim27 pred:about ent:Arjun_Devraj .
+ent:claim27 pred:aspect ent:mission .
+ent:claim27 pred:evidence "dispatched to the mysterious planet of Carcosa to discover what happened to a group of colonists" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Observation .
+ent:claim28 pred:about ent:colonists .
+ent:claim28 pred:aspect ent:status .
+ent:claim28 pred:evidence "disappeared shortly after landing and haven't been heard from since" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:narrative .
+ent:claim29 pred:aspect ent:delivery .
+ent:claim29 pred:evidence "The narrative unfolds primarily through ominous audio logs and text files" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Praise .
+ent:claim30 pred:about ent:crew_conversations .
+ent:claim30 pred:aspect ent:worldbuilding .
+ent:claim30 pred:sentiment ent:positive .
+ent:claim30 pred:evidence "you can catch up with your crew, which fleshes out Saros' world" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Praise .
+ent:claim31 pred:about ent:crew_conversations .
+ent:claim31 pred:aspect ent:psychological_insight .
+ent:claim31 pred:sentiment ent:positive .
+ent:claim31 pred:evidence "gives you insight into the psychological effects of the planet" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Praise .
+ent:claim32 pred:about ent:story_delivery .
+ent:claim32 pred:aspect ent:combat_focus .
+ent:claim32 pred:sentiment ent:positive .
+ent:claim32 pred:evidence "a smart way of dishing out story beats without taking the focus off Saros' fast-paced combat" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Critique .
+ent:claim33 pred:about ent:randomized_audio_logs .
+ent:claim33 pred:aspect ent:story_collection .
+ent:claim33 pred:sentiment ent:negative .
+ent:claim33 pred:evidence "I wish Saros' audio logs weren't randomized across its procedurally generated levels" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Critique .
+ent:claim34 pred:about ent:randomized_audio_logs .
+ent:claim34 pred:aspect ent:biome_revisiting .
+ent:claim34 pred:sentiment ent:negative .
+ent:claim34 pred:evidence "having to continually revisit it in the hopes of finding the remaining logs ... was unsatisfying" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Observation .
+ent:claim35 pred:about ent:combat .
+ent:claim35 pred:aspect ent:style .
+ent:claim35 pred:evidence "Saros plays like a classic bullet-hell shooter" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Praise .
+ent:claim36 pred:about ent:Saros .
+ent:claim36 pred:aspect ent:production_values .
+ent:claim36 pred:sentiment ent:positive .
+ent:claim36 pred:evidence "with the production values cranked up several notches" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Observation .
+ent:claim37 pred:about ent:combat .
+ent:claim37 pred:aspect ent:movement_requirement .
+ent:claim37 pred:evidence "you'll need to sprint, jump and dash constantly" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Observation .
+ent:claim38 pred:about ent:combat .
+ent:claim38 pred:aspect ent:stationary_punishment .
+ent:claim38 pred:evidence "Stay stationary for long, and you're toast" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Praise .
+ent:claim39 pred:about ent:bubble_shield .
+ent:claim39 pred:aspect ent:power .
+ent:claim39 pred:sentiment ent:positive .
+ent:claim39 pred:evidence "a new bubble shield ability, which is an extremely powerful addition to your arsenal" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Observation .
+ent:claim40 pred:about ent:bubble_shield .
+ent:claim40 pred:aspect ent:function .
+ent:claim40 pred:evidence "It not only blocks incoming attacks, but can absorb projectiles" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Observation .
+ent:claim41 pred:about ent:bubble_shield .
+ent:claim41 pred:aspect ent:resource_conversion .
+ent:claim41 pred:evidence "converting them into fuel for your formidable Power Weapon" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Praise .
+ent:claim42 pred:about ent:combat .
+ent:claim42 pred:aspect ent:rhythm .
+ent:claim42 pred:sentiment ent:positive .
+ent:claim42 pred:evidence "all part of Saros' epic combat rhythm" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Observation .
+ent:claim43 pred:about ent:combat .
+ent:claim43 pred:aspect ent:flow_state .
+ent:claim43 pred:evidence "success in Saros often comes down to achieving a flow state" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Praise .
+ent:claim44 pred:about ent:combat .
+ent:claim44 pred:aspect ent:player_mastery .
+ent:claim44 pred:sentiment ent:positive .
+ent:claim44 pred:evidence "you'll start anticipating enemy attacks before they land, and gracefully maneuver around the battlefield" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Critique .
+ent:claim45 pred:about ent:shield_controls .
+ent:claim45 pred:aspect ent:button_mapping .
+ent:claim45 pred:sentiment ent:negative .
+ent:claim45 pred:evidence "the shield is tied to the same button as your melee attack" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Critique .
+ent:claim46 pred:about ent:shield_controls .
+ent:claim46 pred:aspect ent:input_delay .
+ent:claim46 pred:sentiment ent:negative .
+ent:claim46 pred:evidence "This results in a split-second delay when deploying it" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Critique .
+ent:claim47 pred:about ent:shield_controls .
+ent:claim47 pred:aspect ent:cheap_hits .
+ent:claim47 pred:sentiment ent:negative .
+ent:claim47 pred:evidence "can lead to taking cheap, unavoidable hits" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Observation .
+ent:claim48 pred:about ent:Saros .
+ent:claim48 pred:aspect ent:roguelite_structure .
+ent:claim48 pred:evidence "Like its predecessor, Saros is a rogue-lite" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:procedurally_generated_levels .
+ent:claim49 pred:aspect ent:composition .
+ent:claim49 pred:evidence "randomised levels that mix-and-match static combat arenas and platforming sections" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Observation .
+ent:claim50 pred:about ent:procedurally_generated_levels .
+ent:claim50 pred:aspect ent:variation .
+ent:claim50 pred:evidence "even a room you've visited numerous times can become a new challenge with the addition of fresh traps or enemies" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about ent:runs .
+ent:claim51 pred:aspect ent:loot_variation .
+ent:claim51 pred:evidence "On each run, you'll find different weapons, upgrade items and collectables" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Praise .
+ent:claim52 pred:about ent:runs .
+ent:claim52 pred:aspect ent:uniqueness .
+ent:claim52 pred:sentiment ent:positive .
+ent:claim52 pred:evidence "each trip into the depths of Carcosa feels unique" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Observation .
+ent:claim53 pred:about ent:Saros .
+ent:claim53 pred:aspect ent:adaptation_requirement .
+ent:claim53 pred:evidence "You can't rely on a favorite weapon or an overpowered ability" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Praise .
+ent:claim54 pred:about ent:Saros .
+ent:claim54 pred:aspect ent:on-the-fly_strategy .
+ent:claim54 pred:sentiment ent:positive .
+ent:claim54 pred:evidence "This necessitates strategizing on the fly" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Observation .
+ent:claim55 pred:about ent:shotgun_boss_fight .
+ent:claim55 pred:aspect ent:forced_playstyle_change .
+ent:claim55 pred:evidence "I had to face a tough boss with a shotgun. I was forced to get in my foe's face" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Observation .
+ent:claim56 pred:about ent:Saros .
+ent:claim56 pred:aspect ent:death_design .
+ent:claim56 pred:evidence "death isn't failure; it's an opportunity to get stronger" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Praise .
+ent:claim57 pred:about ent:instant_revive .
+ent:claim57 pred:aspect ent:second_chance .
+ent:claim57 pred:sentiment ent:positive .
+ent:claim57 pred:evidence "one instant revive per run, offering a second chance every time" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Observation .
+ent:claim58 pred:about ent:permanent_upgrade_system .
+ent:claim58 pred:aspect ent:currency_spending .
+ent:claim58 pred:evidence "you can spend currency collected on your last run to unlock permanent upgrades" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Observation .
+ent:claim59 pred:about ent:permanent_upgrades .
+ent:claim59 pred:aspect ent:examples .
+ent:claim59 pred:evidence "range from basics like improving your armor to starting runs with key items" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Critique .
+ent:claim60 pred:about ent:Returnal .
+ent:claim60 pred:aspect ent:death_penalty .
+ent:claim60 pred:sentiment ent:negative .
+ent:claim60 pred:evidence "players were stripped of basically all items/upgrades upon death, and forced to start a fresh run from near scratch" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Observation .
+ent:claim61 pred:about ent:Returnal_death_penalty .
+ent:claim61 pred:aspect ent:player_reception .
+ent:claim61 pred:evidence "was a major pain point for some players" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Praise .
+ent:claim62 pred:about ent:Saros .
+ent:claim62 pred:aspect ent:accessibility_cues .
+ent:claim62 pred:sentiment ent:positive .
+ent:claim62 pred:comparedTo ent:Hades .
+ent:claim62 pred:comparedTo ent:Dead_Cells .
+ent:claim62 pred:evidence "Saros taking cues from more accessible rogue-lites like Hades and Dead Cells will be some comfort" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Praise .
+ent:claim63 pred:about ent:Saros .
+ent:claim63 pred:aspect ent:defeat_progression .
+ent:claim63 pred:sentiment ent:positive .
+ent:claim63 pred:evidence "even in defeat, there's an element of victory" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Observation .
+ent:claim64 pred:about ent:Saros .
+ent:claim64 pred:aspect ent:difficulty .
+ent:claim64 pred:evidence "This isn't to say Saros is an easy game, quite the opposite" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Observation .
+ent:claim65 pred:about ent:Saros .
+ent:claim65 pred:aspect ent:early_game_difficulty .
+ent:claim65 pred:evidence "Housemarque has ramped up the early game difficulty" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Observation .
+ent:claim66 pred:about ent:Saros .
+ent:claim66 pred:aspect ent:expected_deaths .
+ent:claim66 pred:evidence "The developers expect players to die frequently" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Praise .
+ent:claim67 pred:about ent:difficulty_modifiers .
+ent:claim67 pred:aspect ent:punishing_options .
+ent:claim67 pred:sentiment ent:positive .
+ent:claim67 pred:evidence "players craving Returnal's more punishing nature aren't neglected either" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Observation .
+ent:claim68 pred:about ent:difficulty_modifiers .
+ent:claim68 pred:aspect ent:hard_modifiers .
+ent:claim68 pred:evidence "make runs even harder by enabling a series of quite brutal modifiers" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Observation .
+ent:claim69 pred:about ent:difficulty_modifiers .
+ent:claim69 pred:aspect ent:easier_modifiers .
+ent:claim69 pred:evidence "you can go the other way and switch on modifiers that make things easier" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Praise .
+ent:claim70 pred:about ent:difficulty_modifiers .
+ent:claim70 pred:aspect ent:customization .
+ent:claim70 pred:sentiment ent:positive .
+ent:claim70 pred:evidence "letting you customize your difficulty" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Praise .
+ent:claim71 pred:about ent:run_duration .
+ent:claim71 pred:aspect ent:reduction .
+ent:claim71 pred:sentiment ent:positive .
+ent:claim71 pred:evidence "the average run completion time has been dramatically reduced" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Critique .
+ent:claim72 pred:about ent:Returnal .
+ent:claim72 pred:aspect ent:run_duration .
+ent:claim72 pred:sentiment ent:negative .
+ent:claim72 pred:evidence "In Returnal, a deep run could take north of 90 minutes" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Observation .
+ent:claim73 pred:about ent:Saros .
+ent:claim73 pred:aspect ent:run_duration .
+ent:claim73 pred:evidence "In Saros, runs will naturally conclude in around 20-30 minutes" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Praise .
+ent:claim74 pred:about ent:Saros .
+ent:claim74 pred:aspect ent:bite-sized_play .
+ent:claim74 pred:sentiment ent:positive .
+ent:claim74 pred:evidence "This allows Saros to be enjoyed in more bite-sized chunks" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Praise .
+ent:claim75 pred:about ent:Saros .
+ent:claim75 pred:aspect ent:one_more_run_appeal .
+ent:claim75 pred:sentiment ent:positive .
+ent:claim75 pred:evidence "convinced me to keep playing just a little longer for 'one more run' several times" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Praise .
+ent:claim76 pred:about ent:Saros .
+ent:claim76 pred:aspect ent:visuals .
+ent:claim76 pred:sentiment ent:positive .
+ent:claim76 pred:evidence "Saros is one gorgeous-looking game" .
+ent:article1 pred:claims ent:claim77 .
+ent:claim77 a ent:Observation .
+ent:claim77 pred:about ent:visuals .
+ent:claim77 pred:aspect ent:limited_downtime .
+ent:claim77 pred:evidence "you don't often get the chance to stop and drink in the impressive visuals" .
+ent:article1 pred:claims ent:claim78 .
+ent:claim78 a ent:Praise .
+ent:claim78 pred:about ent:visual_style .
+ent:claim78 pred:aspect ent:art_direction .
+ent:claim78 pred:sentiment ent:positive .
+ent:claim78 pred:evidence "the mixture of neon projectiles, imposing enemy designs, and dark sci-fi locales is immediately striking" .
+ent:article1 pred:claims ent:claim79 .
+ent:claim79 a ent:Praise .
+ent:claim79 pred:about ent:Saros .
+ent:claim79 pred:aspect ent:framerate_stability .
+ent:claim79 pred:sentiment ent:positive .
+ent:claim79 pred:evidence "the 60 fps never drops" .
+ent:article1 pred:claims ent:claim80 .
+ent:claim80 a ent:Praise .
+ent:claim80 pred:about ent:Saros .
+ent:claim80 pred:aspect ent:performance_in_intense_battles .
+ent:claim80 pred:sentiment ent:positive .
+ent:claim80 pred:evidence "Even in the most intense battles ... I never noticed a hiccup" .
+ent:article1 pred:claims ent:claim81 .
+ent:claim81 a ent:Observation .
+ent:claim81 pred:about ent:Saros .
+ent:claim81 pred:aspect ent:stable_framerate_importance .
+ent:claim81 pred:evidence "Saros is a game where a stable framerate is vital" .
+ent:article1 pred:claims ent:claim82 .
+ent:claim82 a ent:Praise .
+ent:claim82 pred:about ent:Saros .
+ent:claim82 pred:aspect ent:feel .
+ent:claim82 pred:sentiment ent:positive .
+ent:claim82 pred:evidence "Saros also feels fantastic thanks to its novel use of the PS5 DualSense controller" .
+ent:article1 pred:claims ent:claim83 .
+ent:claim83 a ent:Praise .
+ent:claim83 pred:about ent:haptic_feedback .
+ent:claim83 pred:aspect ent:implementation .
+ent:claim83 pred:sentiment ent:positive .
+ent:claim83 pred:evidence "The pad's haptic feedback is used to great effect" .
+ent:article1 pred:claims ent:claim84 .
+ent:claim84 a ent:Praise .
+ent:claim84 pred:about ent:adaptive_triggers .
+ent:claim84 pred:aspect ent:implementation .
+ent:claim84 pred:sentiment ent:positive .
+ent:claim84 pred:evidence "the remarkably clever implementation of the adaptive triggers that once again steals the show" .
+ent:article1 pred:claims ent:claim85 .
+ent:claim85 a ent:Observation .
+ent:claim85 pred:about ent:weapons .
+ent:claim85 pred:aspect ent:alternative_fire_modes .
+ent:claim85 pred:evidence "Every weapon, from pistols to assault rifles, offers an alternative fire mode" .
+ent:article1 pred:claims ent:claim86 .
+ent:claim86 a ent:Observation .
+ent:claim86 pred:about ent:adaptive_trigger_fire_mode_switching .
+ent:claim86 pred:aspect ent:half_trigger_press .
+ent:claim86 pred:evidence "you switch fire modes by pressing the left trigger down halfway" .
+ent:article1 pred:claims ent:claim87 .
+ent:claim87 a ent:Observation .
+ent:claim87 pred:about ent:adaptive_trigger_fire_mode_switching .
+ent:claim87 pred:aspect ent:full_trigger_press .
+ent:claim87 pred:evidence "Press it down fully, and you'll activate your Power Weapon" .
+ent:article1 pred:claims ent:claim88 .
+ent:claim88 a ent:Praise .
+ent:claim88 pred:about ent:adaptive_trigger_fire_mode_switching .
+ent:claim88 pred:aspect ent:quality .
+ent:claim88 pred:sentiment ent:positive .
+ent:claim88 pred:evidence "It was a great system in Returnal, and it's no less exceptional here" .
+ent:article1 pred:claims ent:claim89 .
+ent:claim89 a ent:Praise .
+ent:claim89 pred:about ent:weapon_controls .
+ent:claim89 pred:aspect ent:control_feel .
+ent:claim89 pred:sentiment ent:positive .
+ent:claim89 pred:evidence "You always feel in complete control of your weapons" .
+ent:article1 pred:claims ent:claim90 .
+ent:claim90 a ent:Praise .
+ent:claim90 pred:about ent:adaptive_trigger_fire_mode_switching .
+ent:claim90 pred:aspect ent:input_efficiency .
+ent:claim90 pred:sentiment ent:positive .
+ent:claim90 pred:evidence "without even needing to lift your finger off the trigger" .
+ent:article1 pred:claims ent:claim91 .
+ent:claim91 a ent:Recommendation .
+ent:claim91 pred:about ent:adaptive_trigger_fire_mode_switching .
+ent:claim91 pred:aspect ent:industry_adoption .
+ent:claim91 pred:sentiment ent:positive .
+ent:claim91 pred:evidence "I wish more games used it" .
+ent:article1 pred:claims ent:claim92 .
+ent:claim92 a ent:Praise .
+ent:claim92 pred:about ent:Saros .
+ent:claim92 pred:aspect ent:Returnal_follow-up .
+ent:claim92 pred:sentiment ent:positive .
+ent:claim92 pred:evidence "Saros is everything I wanted out of a follow-up to Returnal" .
+ent:article1 pred:claims ent:claim93 .
+ent:claim93 a ent:Praise .
+ent:claim93 pred:about ent:Saros .
+ent:claim93 pred:aspect ent:balance_for_veterans_and_newcomers .
+ent:claim93 pred:sentiment ent:positive .
+ent:claim93 pred:evidence "It strikes the perfect balance between offering veteran players more ... while also being more approachable for new players" .
+ent:article1 pred:claims ent:claim94 .
+ent:claim94 a ent:Praise .
+ent:claim94 pred:about ent:combat .
+ent:claim94 pred:aspect ent:best_moments .
+ent:claim94 pred:sentiment ent:positive .
+ent:claim94 pred:evidence "The game is at its very best when you're dashing across an enemy-filled arena" .
+ent:article1 pred:claims ent:claim95 .
+ent:claim95 a ent:Praise .
+ent:claim95 pred:about ent:shield_and_Power_Weapon_loop .
+ent:claim95 pred:aspect ent:combat_satisfaction .
+ent:claim95 pred:sentiment ent:positive .
+ent:claim95 pred:evidence "popping your shield at the perfect moment so you can power up your ultimate weapon and fire back an explosive rocket" .
+ent:article1 pred:claims ent:claim96 .
+ent:claim96 a ent:Praise .
+ent:claim96 pred:about ent:Saros .
+ent:claim96 pred:aspect ent:failure_motivation .
+ent:claim96 pred:sentiment ent:positive .
+ent:claim96 pred:evidence "my first instinct was always to dive back into the fray as quickly as possible" .
+ent:article1 pred:claims ent:claim97 .
+ent:claim97 a ent:Praise .
+ent:claim97 pred:about ent:permanent_upgrades .
+ent:claim97 pred:aspect ent:comeback_loop .
+ent:claim97 pred:sentiment ent:positive .
+ent:claim97 pred:evidence "with a few new upgrades unlocked, to turn the tables" .

@@ -1,0 +1,29 @@
+{
+  "name": "ggex-bench",
+  "version": "0.1.0",
+  "description": "ggex-bench: knowledge graph extraction benchmark for game review text.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "benchmark": "bun src/benchmark.ts",
+    "benchmark:multipass": "bun src/benchmark-multipass.ts",
+    "download-article-texts": "bun src/download-article-texts.ts",
+    "generate-report": "bun src/generate-report.ts",
+    "rejudge": "bun src/rejudge.ts",
+    "summarize-results": "bun src/summarize-results.ts",
+    "calculate-extraction-costs": "bun src/calculate-extraction-costs.ts",
+    "wipe-judging": "bun src/wipe-judging.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@openrouter/ai-sdk-provider": "^2.9.0",
+    "ai": "^6.0.175",
+    "n3": "^2.0.3",
+    "patchright": "^1.59.4",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}

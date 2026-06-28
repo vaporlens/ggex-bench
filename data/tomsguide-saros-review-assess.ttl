@@ -1,0 +1,409 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Saros .
+ent:article1 pred:reviewer ent:Rory_Mellon .
+ent:article1 pred:publicationDate "2026-04-24" .
+ent:article1 pred:title "Saros is everything I wanted from a Returnal sequel - and it fixes its predecessor's biggest problems" .
+ent:Saros a ent:ActionShooter .
+ent:Saros a ent:ThirdPersonActionRoguelite .
+ent:Saros pred:developer ent:Housemarque .
+ent:Saros pred:platform ent:PS5 .
+ent:Saros pred:platform ent:PS5_Pro .
+ent:Saros pred:reviewedOn ent:PS5_Pro .
+ent:Saros pred:releaseDate "2026-04-30" .
+ent:Saros pred:priceUSD "69" .
+ent:Saros pred:priceGBP "69" .
+ent:Saros pred:priceAUD "124" .
+ent:Saros pred:genre ent:Action-shooter .
+ent:Saros pred:exclusiveTo ent:PS5 .
+ent:Saros pred:hasEdition ent:Saros_Deluxe_Edition .
+ent:Saros pred:spiritualPredecessor ent:Returnal .
+ent:Saros pred:similarTo ent:Returnal .
+ent:Saros pred:similarTo ent:Hades_2 .
+ent:Saros pred:similarTo ent:Dead_Cells .
+ent:Saros pred:comparedTo ent:Returnal .
+ent:Saros pred:comparedTo ent:Hades .
+ent:Saros pred:comparedTo ent:Dead_Cells .
+ent:Saros pred:hasProtagonist ent:Arjun_Devraj .
+ent:Saros pred:hasPlayableCharacter ent:Arjun_Devraj .
+ent:Saros pred:setOnPlanet ent:Carcosa .
+ent:Saros pred:hasCompany ent:Solatri_corporation .
+ent:Saros pred:hasHomeBase ent:Passage_base .
+ent:Saros pred:hasCrew <https://game-kg.local/entity/Arjun's_crew> .
+ent:Saros pred:hasEnemyType ent:multi-colored-projectile-spewing_enemies .
+ent:Saros pred:hasEnemyType ent:hostile_threats .
+ent:Saros pred:hasWorldElement ent:colonists .
+ent:Saros pred:hasNarrativeElement ent:audio_logs .
+ent:Saros pred:hasNarrativeElement ent:text_files .
+ent:Saros pred:hasSystem ent:procedurally_generated_levels .
+ent:Saros pred:hasSystem ent:permanent_upgrade_system .
+ent:Saros pred:hasSystem ent:difficulty_modifiers .
+ent:Saros pred:hasSystem ent:one-time_revive .
+ent:Saros pred:hasSystem ent:bubble_shield .
+ent:Saros pred:hasSystem ent:Power_Weapon .
+ent:Saros pred:hasSystem ent:alternative_fire_modes .
+ent:Saros pred:hasSystem ent:adaptive_trigger_fire_mode_switching .
+ent:Saros pred:hasSystem ent:haptic_feedback .
+ent:Saros pred:hasSystem ent:randomized_audio_logs .
+ent:Saros pred:hasSystem ent:teleporting_to_base .
+ent:Saros pred:hasActivity ent:combat .
+ent:Saros pred:hasActivity ent:platforming .
+ent:Saros pred:hasActivity ent:boss_battles .
+ent:Saros pred:hasActivity ent:collecting_weapons .
+ent:Saros pred:hasActivity ent:collecting_upgrades .
+ent:Saros pred:hasActivity ent:collecting_items .
+ent:Saros pred:hasActivity ent:spending_currency .
+ent:Saros pred:hasActivity ent:unlocking_permanent_upgrades .
+ent:Saros pred:hasActivity ent:customizing_difficulty .
+ent:Saros pred:hasActivity ent:catching_up_with_crew .
+ent:Saros pred:hasActivity ent:revisiting_biomes .
+ent:Saros pred:hasItem ent:weapons .
+ent:Saros pred:hasItem ent:upgrade_items .
+ent:Saros pred:hasItem ent:collectable_items .
+ent:Saros pred:hasWeaponType ent:pistols .
+ent:Saros pred:hasWeaponType ent:assault_rifles .
+ent:Saros pred:hasWeaponType ent:shotgun .
+ent:Saros pred:hasUpgrade ent:armor_improvement .
+ent:Saros pred:hasUpgrade ent:starting_runs_with_key_items .
+ent:Saros pred:hasUpgrade ent:instant_revive .
+ent:Saros pred:hasVisualElement ent:neon_projectiles .
+ent:Saros pred:hasVisualElement ent:imposing_enemy_designs .
+ent:Saros pred:hasVisualElement ent:dark_sci-fi_locales .
+ent:Saros pred:hasVisualElement ent:sparks .
+ent:Saros pred:hasVisualElement ent:multi-colored_bullets .
+ent:Saros pred:hasVisualElement ent:luminescent_orbs .
+ent:Saros pred:hasAreaType ent:optional_challenge_areas .
+ent:Saros pred:hasAreaType ent:enemy-filled_arena .
+ent:Saros pred:hasObstacle ent:traps .
+ent:Saros pred:hasObstacle ent:enemies .
+ent:Saros pred:hasPerformanceTarget <https://game-kg.local/entity/60_fps> .
+ent:Saros pred:averageRunDurationMinMinutes "20" .
+ent:Saros pred:averageRunDurationMaxMinutes "30" .
+ent:Saros pred:hasRunOutcome ent:death .
+ent:Saros pred:hasRunOutcome ent:teleporting_back_to_base .
+ent:Saros pred:hasRunStartLocation ent:home_base .
+ent:Saros pred:retainsFrom ent:Returnal_best_bits .
+ent:Saros pred:retainsFrom ent:Returnal_frenetic_bullet-hell_shooter_gameplay .
+ent:Saros pred:retainsFrom ent:Returnal_mysterious_sci-fi_world .
+ent:Saros pred:retainsFrom ent:Returnal_cryptic_story .
+ent:Saros pred:retainsFrom ent:Returnal_intimidating_boss_battles .
+ent:Saros pred:smoothsDown ent:Returnal_rough_edges .
+ent:Saros pred:recommendedFor ent:PS5_console_owners .
+ent:Saros pred:recommendedFor ent:roguelite_fans .
+ent:Saros pred:recommendedFor ent:fast-paced_demanding_combat_fans .
+ent:Saros pred:recommendedFor ent:dark_science_fiction_setting_fans .
+ent:Saros pred:isMoreApproachableFor ent:new_players .
+ent:Saros pred:offersMoreFor ent:veteran_players .
+ent:Saros_Deluxe_Edition a ent:GameEdition .
+ent:Saros_Deluxe_Edition pred:priceUSD "79" .
+ent:Saros_Deluxe_Edition pred:availableOn ent:PS_Store .
+ent:Saros_Deluxe_Edition pred:includes ent:extra_cosmetics .
+ent:Housemarque a ent:Company .
+ent:Housemarque pred:locatedIn ent:Finland .
+ent:Housemarque pred:developerOf ent:Saros .
+ent:Housemarque pred:developerOf ent:Returnal .
+ent:Housemarque pred:developerOf ent:Dead_Nation .
+ent:Housemarque pred:developerOf ent:Resogun .
+ent:Housemarque pred:developerOf ent:Nex_Machina .
+ent:Housemarque pred:knownFor ent:arcade-style_twin-stick_shooters .
+ent:Housemarque pred:hasSignatureStyle ent:frenetic_bullet-hell_gameplay .
+ent:Returnal a ent:Roguelite .
+ent:Returnal pred:developer ent:Housemarque .
+ent:Returnal pred:platform ent:PS5 .
+ent:Returnal pred:spiritualSuccessor ent:Saros .
+ent:Returnal pred:hasGameplayStyle ent:frenetic_bullet-hell_shooter_gameplay .
+ent:Returnal pred:hasSetting ent:mysterious_sci-fi_world .
+ent:Returnal pred:hasStoryStyle ent:cryptic_story .
+ent:Returnal pred:hasActivity ent:boss_battles .
+ent:Returnal pred:usesController ent:DualSense .
+ent:Returnal pred:runDurationOverMinutes "90" .
+ent:Returnal pred:hasPainPoint ent:loss_of_items_and_upgrades_on_death .
+ent:Returnal pred:describedAs ent:heart-pounding_roguelite .
+ent:Returnal pred:labeledByReviewerAs "the best reason to own a PS5 right now" .
+ent:Returnal pred:labelGivenYearsBeforeArticle "5" .
+ent:Returnal pred:consideredOneOf ent:PS5_finest_games .
+ent:Returnal pred:hasRoughEdges ent:true .
+ent:Returnal pred:hasPunishingNature ent:true .
+ent:Returnal pred:hasBestBitsRetainedBy ent:Saros .
+ent:Returnal_best_bits a ent:GameElements .
+ent:Returnal_frenetic_bullet-hell_shooter_gameplay a ent:GameplayStyle .
+ent:Returnal_mysterious_sci-fi_world a ent:SettingStyle .
+ent:Returnal_cryptic_story a ent:StoryStyle .
+ent:Returnal_intimidating_boss_battles a ent:BossBattleStyle .
+ent:Returnal_rough_edges a ent:DesignIssue .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> a ent:Game .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> pred:platform ent:PS5 .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> pred:isConsoleExclusive ent:true .
+<https://game-kg.local/entity/Marvel's_Spider-Man_2> pred:bolsteredLibrary ent:PS5_library .
+ent:Astro_Bot a ent:Game .
+ent:Astro_Bot pred:platform ent:PS5 .
+ent:Astro_Bot pred:isConsoleExclusive ent:true .
+ent:Astro_Bot pred:bolsteredLibrary ent:PS5_library .
+ent:Hades a ent:ActionRoguelite .
+ent:Hades_2 a ent:ActionRoguelite .
+ent:Dead_Cells a ent:ActionRoguelite .
+ent:Dead_Nation a ent:Game .
+ent:Dead_Nation pred:hasStyle ent:arcade-style_twin-stick_shooter .
+ent:Resogun a ent:Game .
+ent:Resogun pred:hasStyle ent:arcade-style_twin-stick_shooter .
+ent:Nex_Machina a ent:Game .
+ent:Nex_Machina pred:hasStyle ent:arcade-style_twin-stick_shooter .
+ent:PS5 a ent:Console .
+ent:PS5_Pro a ent:Console .
+ent:DualSense a ent:Controller .
+ent:PS_Store a ent:DigitalStore .
+ent:Amazon a ent:Retailer .
+ent:PS5_library a ent:GameLibrary .
+ent:PS5_console_owners a ent:Audience .
+ent:roguelite_fans a ent:Audience .
+ent:fast-paced_demanding_combat_fans a ent:Audience .
+ent:dark_science_fiction_setting_fans a ent:Audience .
+ent:veteran_players a ent:Audience .
+ent:new_players a ent:Audience .
+ent:lore_fanatics a ent:Audience .
+ent:Arjun_Devraj a ent:Character .
+ent:Arjun_Devraj pred:portrayedBy ent:Rahul_Kohli .
+ent:Arjun_Devraj pred:voicedBy ent:Rahul_Kohli .
+ent:Arjun_Devraj pred:modeledBy ent:Rahul_Kohli .
+ent:Arjun_Devraj pred:role ent:enforcer .
+ent:Arjun_Devraj pred:roleDescription ent:company_soldier .
+ent:Arjun_Devraj pred:worksFor ent:Solatri_corporation .
+ent:Arjun_Devraj pred:dispatchedTo ent:Carcosa .
+ent:Arjun_Devraj pred:mission ent:discover_fate_of_colonists .
+ent:Arjun_Devraj pred:canUseAbility ent:bubble_shield .
+ent:Arjun_Devraj pred:canUseWeapon ent:Power_Weapon .
+ent:Arjun_Devraj pred:canUseWeapon ent:melee_attack .
+ent:Arjun_Devraj pred:canUseWeapon ent:ultimate_weapon .
+ent:Arjun_Devraj pred:canSprint ent:true .
+ent:Arjun_Devraj pred:canJump ent:true .
+ent:Arjun_Devraj pred:canDash ent:true .
+ent:Arjun_Devraj pred:canPhaseThrough ent:projectiles .
+ent:Arjun_Devraj pred:canBeAugmentedBy ent:upgrades .
+ent:Arjun_Devraj pred:defaultMeleeAction ent:punch .
+ent:Rahul_Kohli a ent:Actor .
+ent:Rahul_Kohli pred:appearsIn ent:The_Haunting_of_Hill_House .
+ent:Carcosa a ent:AlienWorld .
+ent:Carcosa a ent:Planet .
+ent:Carcosa pred:hasProperty ent:constantly-shifting .
+ent:Carcosa pred:hasProperty ent:mysterious .
+ent:Carcosa pred:hasDepths ent:true .
+ent:Carcosa pred:hasThreat ent:hostile_threats .
+ent:Carcosa pred:hasInhabitant ent:colonists .
+ent:Carcosa pred:hasPsychologicalEffects ent:true .
+ent:Solatri_corporation a ent:Corporation .
+ent:Solatri_corporation pred:employs ent:Arjun_Devraj .
+ent:colonists a ent:Group .
+ent:colonists pred:sentTo ent:Carcosa .
+ent:colonists pred:status ent:missing .
+ent:colonists pred:disappearedAfter ent:landing .
+ent:Passage_base a ent:HomeBase .
+ent:Passage_base pred:usedFor ent:spending_currency .
+ent:Passage_base pred:usedFor ent:unlocking_permanent_upgrades .
+ent:Passage_base pred:usedFor ent:crew_conversations .
+ent:Passage_base pred:canBeReturnedToBy ent:teleporting .
+ent:procedurally_generated_levels a ent:System .
+ent:procedurally_generated_levels pred:contains ent:static_combat_arenas .
+ent:procedurally_generated_levels pred:contains ent:platforming_sections .
+ent:procedurally_generated_levels pred:randomizes ent:weapons .
+ent:procedurally_generated_levels pred:randomizes ent:upgrades .
+ent:procedurally_generated_levels pred:randomizes ent:collectible_items .
+ent:procedurally_generated_levels pred:randomizes ent:audio_logs .
+ent:procedurally_generated_levels pred:canContain ent:fresh_traps .
+ent:procedurally_generated_levels pred:canContain ent:fresh_enemies .
+ent:bubble_shield a ent:Ability .
+ent:bubble_shield pred:isNewAbility ent:true .
+ent:bubble_shield pred:partOf ent:arsenal .
+ent:bubble_shield pred:blocks ent:incoming_attacks .
+ent:bubble_shield pred:absorbs ent:projectiles .
+ent:bubble_shield pred:convertsProjectilesInto ent:Power_Weapon_fuel .
+ent:bubble_shield pred:usesSameButtonAs ent:melee_attack .
+ent:bubble_shield pred:activationCanBeDelayedBy ent:melee_attack .
+ent:Power_Weapon a ent:Weapon .
+ent:Power_Weapon pred:describedAs ent:formidable .
+ent:Power_Weapon pred:requiresFuel ent:Power_Weapon_fuel .
+ent:Power_Weapon pred:canFire ent:explosive_rocket .
+ent:ultimate_weapon a ent:Weapon .
+ent:ultimate_weapon pred:poweredUpBy ent:bubble_shield .
+ent:ultimate_weapon pred:canFire ent:explosive_rocket .
+ent:explosive_rocket a ent:Projectile .
+ent:adaptive_trigger_fire_mode_switching a ent:ControlSystem .
+ent:adaptive_trigger_fire_mode_switching pred:usesControllerFeature ent:adaptive_triggers .
+ent:adaptive_trigger_fire_mode_switching pred:usesInput ent:left_trigger .
+ent:adaptive_trigger_fire_mode_switching pred:halfPressActivates ent:alternative_fire_mode .
+ent:adaptive_trigger_fire_mode_switching pred:fullPressActivates ent:Power_Weapon .
+ent:haptic_feedback a ent:ControllerFeature .
+ent:adaptive_triggers a ent:ControllerFeature .
+ent:left_trigger a ent:ControllerInput .
+ent:alternative_fire_mode pred:notActivatedBy ent:button_press .
+ent:difficulty_modifiers a ent:System .
+ent:difficulty_modifiers pred:unlockedAt ent:midpoint .
+ent:difficulty_modifiers pred:canIncreaseDifficulty ent:true .
+ent:difficulty_modifiers pred:canDecreaseDifficulty ent:true .
+ent:difficulty_modifiers pred:includes ent:decreased_damage .
+ent:difficulty_modifiers pred:includes ent:disabled_one-time_revive .
+ent:decreased_damage a ent:DifficultyModifier .
+ent:disabled_one-time_revive a ent:DifficultyModifier .
+ent:hard_modifiers a ent:DifficultyModifierSet .
+ent:hard_modifiers pred:hasQuality ent:brutal .
+ent:easier_modifiers a ent:DifficultyModifierSet .
+ent:combat a ent:System .
+ent:combat pred:hasStyle ent:bullet-hell_shooter .
+ent:combat pred:requires ent:sprinting .
+ent:combat pred:requires ent:jumping .
+ent:combat pred:requires ent:dashing .
+ent:combat pred:requires ent:flow_state .
+ent:combat pred:hasRhythm ent:epic .
+ent:combat pred:punishes ent:standing_still .
+ent:combat pred:involves ent:anticipating_enemy_attacks .
+ent:combat pred:involves ent:maneuvering_around_battlefield .
+ent:combat pred:involves ent:popping_shield_at_perfect_moment .
+ent:combat pred:involves ent:outrunning_projectiles .
+ent:combat pred:hasScenario ent:enemy-filled_arena .
+ent:combat pred:hasScenario ent:optional_challenge_areas .
+ent:optional_challenge_areas a ent:AreaType .
+ent:optional_challenge_areas pred:contains ent:many_enemies .
+ent:enemy-filled_arena a ent:CombatArena .
+ent:boss_who_turns_player_to_dust a ent:Boss .
+ent:boss_who_turns_player_to_dust pred:encounteredIn ent:first_few_minutes .
+ent:boss_who_turns_player_to_dust pred:defeatsPlayerIn ent:matter_of_seconds .
+ent:boss_who_turns_player_to_dust pred:intendedOutcome ent:player_loss .
+ent:first_biome a ent:Biome .
+ent:first_biome pred:beatenInRunsByReviewer "2" .
+ent:audio_logs a ent:NarrativeElement .
+ent:audio_logs pred:hasTone ent:ominous .
+ent:audio_logs pred:canBeRemainingAfter ent:biome_completion .
+ent:text_files a ent:NarrativeElement .
+ent:currency a ent:Resource .
+ent:currency pred:collectedDuring ent:last_run .
+ent:currency pred:spentAt ent:Passage_base .
+ent:currency pred:usedFor ent:permanent_upgrades .
+ent:one-time_revive a ent:Upgrade .
+ent:one-time_revive pred:availablePerRunCount "1" .
+ent:one-time_revive pred:disabledBy ent:disabled_one-time_revive .
+ent:Returnal_death_penalty pred:forces ent:fresh_run_from_near_scratch .
+ent:Saros_run a ent:Run .
+ent:Saros_run pred:canConcludeInMinutesMin "20" .
+ent:Saros_run pred:canConcludeInMinutesMax "30" .
+ent:Saros_run pred:canEndBy ent:death .
+ent:Saros_run pred:canEndBy ent:teleporting_back_to_base .
+ent:stable_framerate pred:vitalFor ent:Saros .
+ent:DualSense_controller_use_in_Saros a ent:ControllerImplementation .
+ent:DualSense_controller_use_in_Saros pred:comparedFavorablyTo ent:Returnal .
+ent:DualSense_controller_use_in_Saros pred:bestSince ent:Returnal .
+
+ent:Saros pred:hasAssessment ent:Saros_OverallAssessment ,
+                            ent:Saros_WorldPresentationAssessment ,
+                            ent:Saros_NarrativeCharacterAssessment ,
+                            ent:Saros_CombatAssessment ,
+                            ent:Saros_SystemsOnboardingAssessment ,
+                            ent:Saros_ActivitiesProgressionAssessment ,
+                            ent:Saros_PerformanceAssessment ,
+                            ent:Saros_RecommendationAssessment .
+
+ent:Saros_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:everything_wanted_from_sequel ,
+                  ent:sands_down_rough_edges ,
+                  ent:empowers_players ,
+                  ent:perfect_balance_for_veterans_and_newcomers ,
+                  ent:defeat_as_victory_progression ;
+    pred:comparedTo ent:Returnal ,
+                    ent:Hades ,
+                    ent:Dead_Cells ,
+                    ent:Hades_2 ;
+    pred:summary """Saros is an exceptional spiritual sequel to Returnal that retains its predecessor's best qualities while sanding down its rough edges. By incorporating a rewarding permanent upgrade progression loop inspired by Hades and Dead Cells, the game successfully balances hardcore challenge for veterans with approachability for newcomers.""" .
+
+ent:Saros_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:feature ent:dark_sci-fi_setting ,
+                 ent:constantly_shifting_alien_world ;
+    pred:positive ent:gorgeous_impressive_visuals ,
+                  ent:striking_art_direction ,
+                  ent:striking_dark_sci-fi_locales ,
+                  ent:neon_projectiles_visuals ;
+    pred:comparedTo ent:Returnal ;
+    pred:summary """The presentation of Saros is visually spectacular, offering striking art direction that combines glowing neon projectiles, dark science fiction locales, and imposing enemy designs into a gorgeous aesthetic, though the fast-paced gameplay leaves players with little downtime to drink it all in.""" .
+
+ent:Saros_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:mixed ;
+    pred:positive ent:cinematic_quality ,
+                  ent:crew_conversations_worldbuilding ,
+                  ent:psychological_insights ;
+    pred:negative ent:randomized_audio_logs_progression ,
+                  ent:unsatisfying_story_hunting ;
+    pred:observation ent:Rahul_Kohli_as_Arjun_Devraj ,
+                     ent:ominous_audio_logs_and_text_files ,
+                     ent:missing_colonists_mystery ;
+    pred:summary """The narrative adds a welcome cinematic quality delivered through ominous audio logs, text files, and engaging crew conversations that flesh out the world and offer psychological insight. However, randomizing audio logs across procedurally generated levels is frustrating, forcing unsatisfying backtracking to piece together missing lore.""" .
+
+ent:Saros_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:bullet-hell_combat ,
+                 ent:bubble_shield_ability ,
+                 ent:melee_attack ,
+                 ent:ultimate_weapon ,
+                 ent:Power_Weapon ;
+    pred:positive ent:epic_combat_rhythm ,
+                  ent:addictive_flow_state ,
+                  ent:powerful_bubble_shield ,
+                  ent:empowering_shield_and_power_weapon_loop ;
+    pred:negative ent:shared_shield_melee_button ,
+                  ent:split-second_shield_delay ,
+                  ent:cheap_unavoidable_hits ;
+    pred:comparedTo ent:Returnal ;
+    pred:summary """Combat is a fast-paced, heart-pounding bullet-hell experience that thrives on player flow state and an epic combat rhythm. The new bubble shield is a powerful addition that absorbs bullets to fuel ultimate weapons, though tying the shield and melee attack to the same button introduces a split-second delay leading to occasional cheap hits.""" .
+
+ent:Saros_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:adaptive_trigger_fire_mode_switching ,
+                 ent:haptic_feedback ,
+                 ent:left_trigger_half_press ;
+    pred:positive ent:exceptional_adaptive_trigger_switching ,
+                  ent:haptic_feedback_effect ,
+                  ent:complete_weapon_control ,
+                  ent:smooth_dual_sense_controller_integration ;
+    pred:comparedTo ent:Returnal ;
+    pred:summary """The onboarding and control systems are outstanding, boasting some of the best uses of the DualSense controller since Returnal. Switching weapon fire modes via a half-trigger press on the left trigger while fully pressing for power weapons is an exceptionally responsive, clever control mechanic.""" .
+
+ent:Saros_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:permanent_upgrade_progression ,
+                 ent:procedurally_generated_runs ,
+                 ent:difficulty_customization_modifiers ,
+                 ent:instant_revive_upgrade ;
+    pred:positive ent:forgiving_permanent_upgrades ,
+                  ent:shorter_run_times ,
+                  ent:addictive_one_more_run_loop ,
+                  ent:customizable_difficulty_modifiers ;
+    pred:negative ent:demanding_early_game_difficulty ;
+    pred:comparedTo ent:Returnal ,
+                    ent:Hades ,
+                    ent:Dead_Cells ;
+    pred:summary """Progression is heavily improved over Returnal's punishing design, featuring an engaging permanent upgrade system and customizable difficulty modifiers that ensure defeat still feels like progress. Shorter, 20-30 minute run times make the game highly approachable and addictive, encourage 'one more run' loops, and sand down the predecessor's rough edges.""" .
+
+ent:Saros_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:platform ent:PS5_Pro ,
+                  ent:PS5 ;
+    pred:positive ent:rock-solid_60_fps ,
+                  ent:flawless_performance_without_hiccups ;
+    pred:summary """Performance is flawless and serves as a stunning showcase for the PS5 Pro. Despite high-intensity combat filled with neon projectiles, explosive sparks, and hordes of enemies, the game maintains a rock-solid, vital 60 fps without a single hiccup.""" .
+
+ent:Saros_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:PS5_console_owners ,
+                        ent:roguelite_fans ,
+                        ent:fast-paced_demanding_combat_fans ,
+                        ent:dark_science_fiction_setting_fans ;
+    pred:comparedTo ent:Returnal ;
+    pred:summary """Saros is an absolute must-play PS5 exclusive that comes with a stellar recommendation. It is highly recommended for all PS5 console owners, rogue-lite fans, enthusiasts of demanding combat, and anyone who loves dark science fiction settings.""" .

@@ -1,0 +1,764 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:MOTORSLICE .
+ent:article1 pred:reviewer ent:Eustace .
+ent:article1 pred:publicationDate "2026-05-04" .
+ent:article1 pred:publicationTime "11:00 AM EDT" .
+ent:article1 pred:title "MOTORSLICE Review" .
+ent:article1 pred:publishedAt ent:Niche_Gamer .
+ent:article1 pred:hasEthicsPolicyReference "true" .
+ent:MOTORSLICE a ent:Game .
+ent:MOTORSLICE a <https://game-kg.local/entity/3DPlatformer> .
+ent:MOTORSLICE pred:developer ent:Regular_Studio .
+ent:MOTORSLICE pred:publisher ent:Top_Hat_Studios .
+ent:MOTORSLICE pred:reviewCodeProvider ent:Top_Hat_Studios .
+ent:MOTORSLICE pred:platform ent:Windows_PC .
+ent:MOTORSLICE pred:reviewedOn ent:PC .
+ent:MOTORSLICE pred:availableVia ent:Steam .
+ent:MOTORSLICE pred:engine ent:Unreal_Engine_5 .
+ent:MOTORSLICE pred:alternateSpellingInArticle ent:MOTROSLICE .
+ent:MOTORSLICE pred:hasProtagonist ent:P .
+ent:MOTORSLICE pred:hasCharacter ent:G .
+ent:MOTORSLICE pred:hasCharacter ent:Orbie .
+ent:MOTORSLICE pred:hasSetting ent:deserted_megastructure .
+ent:MOTORSLICE pred:hasStructure ent:central_pillar .
+ent:MOTORSLICE pred:hasEnemyType ent:construction_machinery .
+ent:MOTORSLICE pred:hasEnemyType ent:steamroller .
+ent:MOTORSLICE pred:hasEnemyType ent:excavator .
+ent:MOTORSLICE pred:hasBossType ent:giant_Caterpillar_machines .
+ent:MOTORSLICE pred:hasGameplayElement ent:parkour .
+ent:MOTORSLICE pred:hasGameplayElement ent:chainsaw_combat .
+ent:MOTORSLICE pred:hasGameplayElement ent:platforming .
+ent:MOTORSLICE pred:hasGameplayElement ent:boss_platforming_puzzles .
+ent:MOTORSLICE pred:hasGameplayElement ent:orb_collection .
+ent:MOTORSLICE pred:hasGameplayElement ent:parrying .
+ent:MOTORSLICE pred:hasGameplayElement ent:chainsaw_riding .
+ent:MOTORSLICE pred:hasMechanic ent:wall-running .
+ent:MOTORSLICE pred:hasMechanic ent:rolling .
+ent:MOTORSLICE pred:hasMechanic ent:climbing .
+ent:MOTORSLICE pred:hasMechanic ent:swinging_bars .
+ent:MOTORSLICE pred:hasMechanic ent:square_poles .
+ent:MOTORSLICE pred:hasMechanic ent:traps .
+ent:MOTORSLICE pred:hasMechanic ent:fans .
+ent:MOTORSLICE pred:hasSystem ent:context-sensitive_controls .
+ent:MOTORSLICE pred:hasSystem ent:checkpoint_system .
+ent:MOTORSLICE pred:hasSystem ent:chapter_mechanics .
+ent:MOTORSLICE pred:hasSystem ent:orb_bonus_system .
+ent:MOTORSLICE pred:hasSystem ent:companion_drone .
+ent:MOTORSLICE pred:hasHintSystem ent:in-game_hints .
+ent:MOTORSLICE pred:hasRouteType ent:shorter_route .
+ent:MOTORSLICE pred:hasRouteType ent:scenic_route .
+ent:MOTORSLICE pred:hasChapterCount "8" .
+ent:MOTORSLICE pred:estimatedDurationMinHours "5" .
+ent:MOTORSLICE pred:estimatedDurationMaxHours "8" .
+ent:MOTORSLICE pred:soundtrackTrackCount "3" .
+ent:MOTORSLICE pred:visualStyle ent:brutalist .
+ent:MOTORSLICE pred:visualStyle ent:dusty .
+ent:MOTORSLICE pred:describedAs ent:dusty_package .
+ent:MOTORSLICE pred:uiStyle ent:minimalist .
+ent:MOTORSLICE pred:hasColorPalette ent:minimalist_color_palette .
+ent:MOTORSLICE pred:artMaterial ent:rebar .
+ent:MOTORSLICE pred:artMaterial ent:cement .
+ent:MOTORSLICE pred:artMaterial ent:dust .
+ent:MOTORSLICE pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge> .
+ent:MOTORSLICE pred:comparedTo ent:Prince_of_Persia .
+ent:MOTORSLICE pred:comparedTo ent:Sands_of_Time_trilogy .
+ent:MOTORSLICE pred:comparedTo <https://game-kg.local/entity/Wile_E._Coyote> .
+ent:MOTORSLICE pred:comparedTo ent:Lakitu .
+ent:MOTORSLICE pred:comparedTo ent:Super_Mario_64 .
+ent:MOTORSLICE pred:comparedTo ent:DeWalt_jobsite_speaker .
+ent:MOTORSLICE pred:comparedTo ent:Sands_of_Time .
+ent:MOTORSLICE pred:inspiredBy <https://game-kg.local/entity/3D_Prince_of_Persia_games> .
+ent:Regular_Studio a ent:Company .
+ent:Regular_Studio pred:locatedIn ent:Brazil .
+ent:Brazil a ent:Country .
+ent:Brazil pred:producedGame ent:Mullet_Madjack .
+ent:Brazil pred:producedGame ent:Chroma_Squad .
+ent:Brazil pred:producedGame ent:Dandara .
+ent:Top_Hat_Studios a ent:Company .
+ent:Top_Hat_Studios pred:providedReviewCodeFor ent:MOTORSLICE .
+ent:Niche_Gamer a ent:Publication .
+ent:Niche_Gamer pred:hasReviewEthicsPolicy "true" .
+ent:P a ent:Character .
+ent:P pred:role ent:protagonist .
+ent:P pred:characterDescription ent:melancholic_anime_girl .
+ent:P pred:characterDescription ent:cute_anime_girl .
+ent:P pred:characterDescription ent:OC_waifu .
+ent:P pred:usesWeapon ent:chainsaw .
+ent:P pred:hasCompanion ent:Orbie .
+ent:P pred:contractedBy ent:G .
+ent:P pred:canTake ent:selfies .
+ent:P pred:canPerform ent:wall-running .
+ent:P pred:canPerform ent:rolling .
+ent:P pred:canPerform ent:climbing .
+ent:P pred:canPerform ent:parrying .
+ent:P pred:canPerform ent:chainsaw_riding .
+ent:G a ent:Character .
+ent:G pred:role ent:handler .
+ent:G pred:characterDescription ent:enigmatic .
+ent:G pred:owns ent:observation_orb .
+ent:G pred:communicationWithP ent:cut_off .
+ent:Orbie a ent:Character .
+ent:Orbie a ent:CompanionDrone .
+ent:Orbie pred:characterDescription ent:annoying .
+ent:Orbie pred:formerly ent:observation_orb .
+ent:Orbie pred:communicatesWith ent:beeps_and_boops .
+ent:Orbie pred:hasPhysicalPresence ent:game_world .
+ent:Orbie pred:similarTo ent:Lakitu .
+ent:Orbie pred:canGetStuckIn ent:game_world .
+ent:Orbie pred:canKnockPlayerOff ent:ledge .
+ent:Orbie pred:canBeHitByPlayer ent:true .
+ent:Orbie pred:canCauseVisualEffect ent:cracked_camera .
+ent:Orbie pred:responseSelectableByPlayer "true" .
+ent:Orbie pred:responsesUnderstoodByP "false" .
+ent:deserted_megastructure a ent:Setting .
+ent:deserted_megastructure pred:visualStyle ent:brutalist .
+ent:deserted_megastructure pred:hasScale ent:city-sized .
+ent:deserted_megastructure pred:describedAs ent:sandy_giant .
+ent:deserted_megastructure pred:describedAs ent:cement_behemoth .
+ent:deserted_megastructure pred:hasFeature ent:open_spaces .
+ent:deserted_megastructure pred:hasFeature ent:closed_spaces .
+ent:deserted_megastructure pred:hasFeature ent:shadows .
+ent:deserted_megastructure pred:hasFeature ent:traps .
+ent:deserted_megastructure pred:hasFeature ent:bottomless_pits .
+ent:deserted_megastructure pred:hasFeature ent:central_pillar .
+ent:deserted_megastructure pred:madeOf ent:rebar .
+ent:deserted_megastructure pred:madeOf ent:cement .
+ent:deserted_megastructure pred:coveredIn ent:dust .
+ent:deserted_megastructure pred:hasPlatform ent:lamp_posts .
+ent:deserted_megastructure pred:hasPlatform ent:metal_girders .
+ent:central_pillar a ent:Location .
+ent:central_pillar pred:role ent:crossroads .
+ent:central_pillar pred:locatedIn ent:superstructure .
+ent:central_pillar pred:shows ent:explored_areas .
+ent:central_pillar pred:shows ent:boss_husks .
+ent:central_pillar_walkway a ent:Walkway .
+ent:central_pillar_walkway pred:locatedAt ent:central_pillar .
+ent:central_pillar_walkway pred:hasRails "false" .
+ent:central_pillar_walkway pred:lacks ent:OSHA_oversight .
+ent:central_pillar_walkway pred:hasRoute ent:scenic_route .
+ent:central_pillar_walkway pred:saferTraversalMethod ent:chainsaw_riding .
+ent:parkour a ent:GameplayElement .
+ent:parkour pred:includes ent:wall-running .
+ent:parkour pred:includes ent:rolling .
+ent:parkour pred:includes ent:climbing .
+ent:parkour pred:includes ent:hanging_from_a_bar .
+ent:parkour pred:includes ent:holding_on_to_a_ledge .
+ent:parkour pred:includes ent:climbing_a_girder .
+ent:parkour pred:comparedTo ent:Prince_of_Persia .
+ent:parkour pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge> .
+ent:chainsaw_combat a ent:GameplayElement .
+ent:chainsaw_combat pred:includes ent:single-slice_enemy_kills .
+ent:chainsaw_combat pred:includes ent:deflecting_flying_saw_blades .
+ent:chainsaw_combat pred:includes ent:parrying .
+ent:chainsaw_combat pred:includes ent:sneaking_behind_enemies .
+ent:bosses a ent:EnemyType .
+ent:bosses pred:canBeParried "true" .
+ent:bosses pred:requireClimbingForSignificantDamage "true" .
+ent:bosses pred:haveSafeHideyHoles "true" .
+ent:bosses pred:progressionStyle ent:trial_and_error .
+ent:boss_platforming_puzzles a ent:GameplayElement .
+ent:boss_platforming_puzzles pred:requires ent:climbing_bosses .
+ent:boss_platforming_puzzles pred:requires ent:slicing_highlighted_sections .
+ent:boss_platforming_puzzles pred:target ent:giant_Caterpillar_machines .
+ent:orbs a ent:Collectible .
+ent:orbs pred:provide ent:situational_bonus .
+ent:orbs pred:canBeLaunchedInto ent:enemy .
+ent:orbs pred:launchCondition ent:player_positioned_between_orb_and_enemy .
+ent:orbs pred:resetOn ent:player_death .
+ent:orbs pred:canBeBankedAt ent:designated_checkpoint .
+ent:orbs pred:areOptional "true" .
+ent:orbs pred:foundIn ent:most_sections .
+ent:orbs pred:scatteredAround ent:level .
+ent:soundtrack a ent:AudioFeature .
+ent:soundtrack pred:genre <https://game-kg.local/entity/atmospheric_Drum_n'_Bass> .
+ent:soundtrack pred:trackCount "3" .
+ent:checkpoint_system a ent:System .
+ent:checkpoint_system pred:checkpointFrequency ent:plentiful .
+ent:checkpoint_system pred:maxProgressLoss ent:one_minute .
+ent:checkpoint_system pred:mistakeSeverity ent:not_too_severe .
+ent:context-sensitive_controls a ent:ControlSystem .
+ent:context-sensitive_controls pred:usesSameButtonForDifferentActions "true" .
+ent:context-sensitive_controls pred:exampleButton ent:space .
+ent:context-sensitive_controls pred:dependsOn ent:player_context .
+ent:context-sensitive_controls pred:hasFewKeysToMemorize "true" .
+ent:context-sensitive_controls pred:exampleContext ent:hanging_from_a_bar .
+ent:context-sensitive_controls pred:exampleContext ent:holding_on_to_a_ledge .
+ent:context-sensitive_controls pred:exampleContext ent:climbing_a_girder .
+ent:jumping a ent:Mechanic .
+ent:jumping pred:hasUncertainty ent:too_high .
+ent:jumping pred:hasUncertainty ent:barely_low_enough .
+ent:mid-air_tucking a ent:Mechanic .
+ent:mid-air_tucking pred:requires ent:tucking_legs .
+ent:mid-air_tucking pred:intendedLandingTarget ent:coccyx .
+ent:mid-air_tucking pred:causes ent:landing_roll .
+ent:mid-air_tucking pred:usefulForPrecisePlatformingPercent "30" .
+ent:mid-air_tucking pred:notUsefulForPrecisePlatformingPercent "70" .
+<https://game-kg.local/entity/GameUserSettings.ini> a ent:ConfigurationFile .
+<https://game-kg.local/entity/GameUserSettings.ini> pred:filePath "%localappdata%\\MotorSlice\\Saved\\Config\\Windows\\GameUserSettings.ini" .
+<https://game-kg.local/entity/GameUserSettings.ini> pred:containsSetting <https://game-kg.local/entity/sg.GlobalIlluminationQuality> .
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> a ent:ConfigurationSetting .
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> pred:recommendedValue "1" .
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> pred:recommendedValue "0" .
+<https://game-kg.local/entity/sg.GlobalIlluminationQuality> pred:affects ent:barely_visible_glow .
+<https://game-kg.local/entity/1080_Ti> a ent:GraphicsCard .
+ent:potato_graphics_settings a ent:GraphicsSettings .
+ent:Medium_settings a ent:GraphicsSettings .
+ent:High_settings a ent:GraphicsSettings .
+<https://game-kg.local/entity/60_FPS> a ent:Framerate .
+ent:OSHA_oversight a ent:SafetyOversight .
+ent:minimalist_color_palette a ent:ColorPalette .
+ent:bad_anime a ent:MediaComparison .
+ent:dusty_package a ent:Description .
+ent:sandy_giant a ent:Description .
+ent:cement_behemoth a ent:Description .
+ent:Unreal_Engine_5 a ent:GameEngine .
+ent:Mullet_Madjack a ent:IndieGame .
+ent:Chroma_Squad a ent:IndieGame .
+ent:Dandara a ent:IndieGame .
+<https://game-kg.local/entity/Mirror's_Edge> a ent:Game .
+ent:Prince_of_Persia a ent:GameSeries .
+ent:Sands_of_Time_trilogy a ent:GameSeries .
+ent:Super_Mario_64 a ent:Game .
+ent:Lakitu a ent:Character .
+ent:Bob_the_Builder a ent:TVSeries .
+ent:DeWalt_jobsite_speaker a ent:Speaker .
+ent:iPod a ent:MusicPlayer .
+<https://game-kg.local/entity/Wile_E._Coyote> a ent:CartoonCharacter .
+ent:Sands_of_Time a ent:Game .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Observation .
+ent:claim1 pred:about ent:MOTORSLICE .
+ent:claim1 pred:aspect ent:developer .
+ent:claim1 pred:evidence "MOTROSLICE is developed by a “Regular Studio”" .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about ent:Regular_Studio .
+ent:claim2 pred:aspect ent:location .
+ent:claim2 pred:evidence "surviving within the internet hell pit known as Brazil" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Observation .
+ent:claim3 pred:about ent:Brazil .
+ent:claim3 pred:aspect ent:indie_game_output .
+ent:claim3 pred:evidence "the country has produced a number of notable indie games" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Observation .
+ent:claim4 pred:about ent:MOTORSLICE .
+ent:claim4 pred:aspect ent:genre_mix .
+ent:claim4 pred:evidence "The newest mix of parkour and chainsaw combat comes together in one dusty package" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Praise .
+ent:claim5 pred:about ent:MOTORSLICE .
+ent:claim5 pred:aspect ent:foundation .
+ent:claim5 pred:sentiment ent:positive .
+ent:claim5 pred:evidence "solid foundation" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Critique .
+ent:claim6 pred:about ent:MOTORSLICE .
+ent:claim6 pred:aspect ent:longevity .
+ent:claim6 pred:sentiment ent:negative .
+ent:claim6 pred:evidence "questionable longevity" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Observation .
+ent:claim7 pred:about ent:MOTORSLICE .
+ent:claim7 pred:aspect ent:genre .
+ent:claim7 pred:evidence "this 3D platformer" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:P .
+ent:claim8 pred:aspect ent:characterization .
+ent:claim8 pred:evidence "You play as P, a melancholic yet cute anime girl with a chainsaw and a penchant for selfies" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Observation .
+ent:claim9 pred:about ent:P .
+ent:claim9 pred:aspect ent:mission_setup .
+ent:claim9 pred:evidence "Contracted by the enigmatic G, P and her annoying camera drone Orbie explore a deserted megastructure" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Observation .
+ent:claim10 pred:about ent:deserted_megastructure .
+ent:claim10 pred:aspect ent:enemy_occupation .
+ent:claim10 pred:evidence "taken over by rampant construction machinery" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Praise .
+ent:claim11 pred:about ent:deserted_megastructure .
+ent:claim11 pred:aspect ent:scale .
+ent:claim11 pred:sentiment ent:positive .
+ent:claim11 pred:evidence "The impossibly tall brutalist landscape is ever-present, making you feel like a tiny, insignificant gnat" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:deserted_megastructure .
+ent:claim12 pred:aspect ent:spatial_presentation .
+ent:claim12 pred:evidence "The city-sized structure makes itself known in both open and closed spaces" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Praise .
+ent:claim13 pred:about ent:interiors .
+ent:claim13 pred:aspect ent:scale_illusion .
+ent:claim13 pred:sentiment ent:positive .
+ent:claim13 pred:evidence "With clever use of shadows, even interiors can feel like they are impossibly big" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:MOTORSLICE .
+ent:claim14 pred:aspect ent:hazards .
+ent:claim14 pred:evidence "a dark abyss of traps and bottomless pits" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:G .
+ent:claim15 pred:aspect ent:intro_event .
+ent:claim15 pred:evidence "Communication with your handler G is cut off during the intro cinematic" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Observation .
+ent:claim16 pred:about ent:Orbie .
+ent:claim16 pred:aspect ent:origin .
+ent:claim16 pred:evidence "his observation orb is jury rigged into a companion drone instead" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:P_and_Orbie_conversations .
+ent:claim17 pred:aspect ent:structure .
+ent:claim17 pred:evidence "P will be have one way conversations with Orbie in designated “picturesque” sections of levels" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:Orbie_response_choices .
+ent:claim18 pred:aspect ent:dialogue_limitation .
+ent:claim18 pred:evidence "in reality she can’t understand his beeps and boops" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Critique .
+ent:claim19 pred:about ent:P_and_Orbie_conversations .
+ent:claim19 pred:aspect ent:emotional_impact .
+ent:claim19 pred:sentiment ent:negative .
+ent:claim19 pred:evidence "none of the conversations seem to lead to anything poignant" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Critique .
+ent:claim20 pred:about ent:P_and_Orbie_conversations .
+ent:claim20 pred:aspect ent:pacing .
+ent:claim20 pred:sentiment ent:negative .
+ent:claim20 pred:evidence "They drag on for too long and are entirely skippable" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Observation .
+ent:claim21 pred:about ent:deserted_megastructure .
+ent:claim21 pred:aspect ent:materials .
+ent:claim21 pred:evidence "it’s made up of very few materials" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Observation .
+ent:claim22 pred:about ent:MOTORSLICE .
+ent:claim22 pred:aspect ent:visual_style .
+ent:claim22 pred:evidence "Brutalism would be the name of the game if it wasn’t MOTORSLICE already" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Observation .
+ent:claim23 pred:about ent:structures .
+ent:claim23 pred:aspect ent:materials .
+ent:claim23 pred:evidence "Every structure is made out of rebar, cement and covered in dust" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:lamp_posts_and_metal_girders .
+ent:claim24 pred:aspect ent:platforming_role .
+ent:claim24 pred:evidence "Lamp posts and metal girders protrude from the sandy giant, making for ideal platforms" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Observation .
+ent:claim25 pred:about ent:MOTORSLICE .
+ent:claim25 pred:aspect ent:art_style_comparison .
+ent:claim25 pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge> .
+ent:claim25 pred:evidence "The minimalist UI and color palette combined with parkour elements will likely remind everyone of Mirror’s Edge" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Observation .
+ent:claim26 pred:about ent:MOTORSLICE .
+ent:claim26 pred:aspect ent:dustiness .
+ent:claim26 pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge> .
+ent:claim26 pred:evidence "MOTORSLICE is much dustier" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:MixedEvaluation .
+ent:claim27 pred:about ent:soundtrack .
+ent:claim27 pred:aspect ent:quality_and_quantity .
+ent:claim27 pred:sentiment ent:mixed .
+ent:claim27 pred:evidence "it’s decent atmospheric Drum n’ Bass, but there are a total of 3 (three) tracks in the entire 5-8 hour game" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Observation .
+ent:claim28 pred:about ent:MOTORSLICE .
+ent:claim28 pred:aspect ent:parkour_comparisons .
+ent:claim28 pred:comparedTo ent:Prince_of_Persia .
+ent:claim28 pred:comparedTo <https://game-kg.local/entity/Mirror's_Edge> .
+ent:claim28 pred:evidence "Naturally, the Prince of Persia and Mirror’s Edge comparisons will crop up any time a game has parkour mechanics" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Critique .
+ent:claim29 pred:about ent:parkour_mechanics .
+ent:claim29 pred:aspect ent:originality .
+ent:claim29 pred:sentiment ent:negative .
+ent:claim29 pred:evidence "This is not a mere comparison, it’s a near 1:1 copy" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Observation .
+ent:claim30 pred:about ent:MOTORSLICE_abilities .
+ent:claim30 pred:aspect ent:source .
+ent:claim30 pred:comparedTo <https://game-kg.local/entity/3D_Prince_of_Persia_games> .
+ent:claim30 pred:evidence "Abilities like wall-running, rolling and climbing are taken straight out of the 3D PoP games" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Observation .
+ent:claim31 pred:about ent:interactive_scenery .
+ent:claim31 pred:aspect ent:examples .
+ent:claim31 pred:evidence "swinging bars, square poles and traps" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Praise .
+ent:claim32 pred:about ent:controls .
+ent:claim32 pred:aspect ent:familiarity .
+ent:claim32 pred:sentiment ent:positive .
+ent:claim32 pred:comparedTo ent:Sands_of_Time_trilogy .
+ent:claim32 pred:evidence "Sands of Time trilogy fans will feel right at home with these controls" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Praise .
+ent:claim33 pred:about ent:control_scheme .
+ent:claim33 pred:aspect ent:accessibility .
+ent:claim33 pred:sentiment ent:positive .
+ent:claim33 pred:evidence "it’s not so complicated that newcomers won’t know what to do either" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Observation .
+ent:claim34 pred:about ent:context-sensitive_controls .
+ent:claim34 pred:aspect ent:button_behavior .
+ent:claim34 pred:evidence "Pressing space will trigger a different action in each situation" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Praise .
+ent:claim35 pred:about ent:animations .
+ent:claim35 pred:aspect ent:responsiveness .
+ent:claim35 pred:sentiment ent:positive .
+ent:claim35 pred:evidence "Animations are quick and snappy" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Critique .
+ent:claim36 pred:about ent:controls .
+ent:claim36 pred:aspect ent:input_forgiveness .
+ent:claim36 pred:sentiment ent:negative .
+ent:claim36 pred:evidence "it’s very easy to over-hold a button" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Critique .
+ent:claim37 pred:about ent:context-sensitive_controls .
+ent:claim37 pred:aspect ent:accidental_actions .
+ent:claim37 pred:sentiment ent:negative .
+ent:claim37 pred:evidence "a separate button for at least one of these context sensitive actions would make the control scheme less accident-prone" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Praise .
+ent:claim38 pred:about ent:checkpoint_system .
+ent:claim38 pred:aspect ent:forgiveness .
+ent:claim38 pred:sentiment ent:positive .
+ent:claim38 pred:evidence "every mistake only takes you back a minute of progress at worst" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Praise .
+ent:claim39 pred:about ent:checkpoints .
+ent:claim39 pred:aspect ent:frequency .
+ent:claim39 pred:sentiment ent:positive .
+ent:claim39 pred:evidence "Checkpoints are plentiful" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Critique .
+ent:claim40 pred:about ent:level_pacing .
+ent:claim40 pred:aspect ent:empty_traversal .
+ent:claim40 pred:sentiment ent:negative .
+ent:claim40 pred:evidence "there are still long stretches of nothing between interesting sections" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Critique .
+ent:claim41 pred:about ent:level_structure .
+ent:claim41 pred:aspect ent:point-to-point_running .
+ent:claim41 pred:sentiment ent:negative .
+ent:claim41 pred:evidence "these stretches of running from point A to point B are all too frequent" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:central_pillar .
+ent:claim42 pred:aspect ent:level_hub .
+ent:claim42 pred:evidence "between acts where you come back to the central pillar crossroads of the superstructure" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Observation .
+ent:claim43 pred:about ent:chainsaw_riding .
+ent:claim43 pred:aspect ent:traversal_use .
+ent:claim43 pred:evidence "It is actually safer to use your chainsaw to ride along the outer wall of said walkway" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Observation .
+ent:claim44 pred:about ent:combat .
+ent:claim44 pred:aspect ent:basic_enemies .
+ent:claim44 pred:evidence "most enemies go down with a single slice and you can deflect flying saw blades" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Observation .
+ent:claim45 pred:about ent:bigger_enemies .
+ent:claim45 pred:aspect ent:combat_requirements .
+ent:claim45 pred:evidence "Bigger enemies need to be sliced along the side" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Observation .
+ent:claim46 pred:about ent:parrying .
+ent:claim46 pred:aspect ent:combat_role .
+ent:claim46 pred:evidence "unless you’re sneaking up on them from behind, you’d best have practiced your parries" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Observation .
+ent:claim47 pred:about ent:construction_machinery_enemies .
+ent:claim47 pred:aspect ent:comparison .
+ent:claim47 pred:comparedTo ent:Bob_the_Builder .
+ent:claim47 pred:evidence "you’re fighting the supporting cast from Bob the Builder" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Observation .
+ent:claim48 pred:about ent:steamroller .
+ent:claim48 pred:aspect ent:parry_interaction .
+ent:claim48 pred:evidence "it’s possible to parry a steamroller" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:large_enemies .
+ent:claim49 pred:aspect ent:damage_threat .
+ent:claim49 pred:evidence "you won’t be able to walk off a direct hit from anything bigger than a man-sized excavator" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Observation .
+ent:claim50 pred:about ent:bosses .
+ent:claim50 pred:aspect ent:combat_structure .
+ent:claim50 pred:evidence "to deal any significant damage you’ll have climb on or inside of them" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about ent:bosses .
+ent:claim51 pred:aspect ent:design .
+ent:claim51 pred:evidence "each boss is a hazardous platforming puzzle" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Observation .
+ent:claim52 pred:about ent:boss_objective .
+ent:claim52 pred:aspect ent:goal .
+ent:claim52 pred:evidence "The goal is to slice all the highlighted sections of the giant Caterpillar machines" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Critique .
+ent:claim53 pred:about ent:bosses .
+ent:claim53 pred:aspect ent:clarity .
+ent:claim53 pred:sentiment ent:negative .
+ent:claim53 pred:evidence "on some bosses it’s unclear how to progress further after a certain point" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Observation .
+ent:claim54 pred:about ent:boss_arenas .
+ent:claim54 pred:aspect ent:safe_spaces .
+ent:claim54 pred:evidence "There’s almost always a safe hidey-hole for you to stay in and assess the situation" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Critique .
+ent:claim55 pred:about ent:MOTORSLICE .
+ent:claim55 pred:aspect ent:main_detriment .
+ent:claim55 pred:sentiment ent:negative .
+ent:claim55 pred:evidence "This is by far the biggest detriment to the game" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Critique .
+ent:claim56 pred:about ent:MOTORSLICE .
+ent:claim56 pred:aspect ent:late-game_complexity .
+ent:claim56 pred:sentiment ent:negative .
+ent:claim56 pred:evidence "The further into the game you go, the more systems are introduced and all the more does it all fall apart" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Critique .
+ent:claim57 pred:about ent:platforming .
+ent:claim57 pred:aspect ent:reliability .
+ent:claim57 pred:sentiment ent:negative .
+ent:claim57 pred:evidence "Platforming becomes more complex and less reliable" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Critique .
+ent:claim58 pred:about ent:jumping .
+ent:claim58 pred:aspect ent:consistency .
+ent:claim58 pred:sentiment ent:negative .
+ent:claim58 pred:evidence "Each jump becomes a gamble" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Critique .
+ent:claim59 pred:about ent:ledge_grabbing .
+ent:claim59 pred:aspect ent:reliability .
+ent:claim59 pred:sentiment ent:negative .
+ent:claim59 pred:evidence "Will P grab that ledge she already has her fingers on or just slide back down?" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Critique .
+ent:claim60 pred:about ent:chainsaw_riding .
+ent:claim60 pred:aspect ent:reliability .
+ent:claim60 pred:sentiment ent:negative .
+ent:claim60 pred:evidence "Will she ride her chainsaw the way tutorials promised she would or not?" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Critique .
+ent:claim61 pred:about ent:mid-air_tucking .
+ent:claim61 pred:aspect ent:jump_behavior .
+ent:claim61 pred:sentiment ent:negative .
+ent:claim61 pred:comparedTo <https://game-kg.local/entity/Wile_E._Coyote> .
+ent:claim61 pred:evidence "your jumps will stop mid-air like a Wile E. Coyote cartoon" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Critique .
+ent:claim62 pred:about ent:mid-air_tucking .
+ent:claim62 pred:aspect ent:precision_platforming_usefulness .
+ent:claim62 pred:sentiment ent:negative .
+ent:claim62 pred:evidence "you roll after landing, making it useless for 70% of precise platforming" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Critique .
+ent:claim63 pred:about ent:fans .
+ent:claim63 pred:aspect ent:precision_requirement .
+ent:claim63 pred:sentiment ent:negative .
+ent:claim63 pred:evidence "the height of your initial entry into the airflow needs to be just right or it will result in death" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:MixedEvaluation .
+ent:claim64 pred:about ent:MOTORSLICE .
+ent:claim64 pred:aspect ent:mid-game_experience .
+ent:claim64 pred:sentiment ent:mixed .
+ent:claim64 pred:evidence "turn the game from a very neat 3D precision platformer into a sometimes frustrating mess around the midway point" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Observation .
+ent:claim65 pred:about ent:chapters .
+ent:claim65 pred:aspect ent:mechanic_introduction .
+ent:claim65 pred:evidence "Every chapter (8 in total) introduces a new mechanic" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Praise .
+ent:claim66 pred:about ent:move_system .
+ent:claim66 pred:aspect ent:unlock_structure .
+ent:claim66 pred:sentiment ent:positive .
+ent:claim66 pred:evidence "you don’t actually unlock anything. All the moves are available from the get-go, you just don’t know you can perform them" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:moves .
+ent:claim67 pred:aspect ent:route_optimization .
+ent:claim67 pred:evidence "Some of these moves allow you to pick a shorter route to the next section" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about ent:central_pillar .
+ent:claim68 pred:aspect ent:world_continuity .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "you can see explored areas while walking across the central pillar" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Praise .
+ent:claim69 pred:about ent:boss_husks .
+ent:claim69 pred:aspect ent:visual_continuity .
+ent:claim69 pred:sentiment ent:positive .
+ent:claim69 pred:evidence "You can even see husks of bosses from each layer" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Observation .
+ent:claim70 pred:about ent:central_pillar_visibility .
+ent:claim70 pred:aspect ent:performance_concern .
+ent:claim70 pred:evidence "I have to wonder how this impacted the performance" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Observation .
+ent:claim71 pred:about ent:orb_collection .
+ent:claim71 pred:aspect ent:optional_challenge .
+ent:claim71 pred:evidence "There are also optional challenges in the form of orb collection" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:Observation .
+ent:claim72 pred:about ent:orbs .
+ent:claim72 pred:aspect ent:bonus .
+ent:claim72 pred:evidence "Touching an orb makes it follow you and provides a very situational bonus" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Observation .
+ent:claim73 pred:about ent:orbs .
+ent:claim73 pred:aspect ent:combat_use .
+ent:claim73 pred:evidence "attacking will launch that orb into said enemy" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Critique .
+ent:claim74 pred:about ent:orb_combat .
+ent:claim74 pred:aspect ent:usefulness .
+ent:claim74 pred:sentiment ent:negative .
+ent:claim74 pred:evidence "This is cumbersome to perform and rarely useful" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Observation .
+ent:claim75 pred:about ent:orbs .
+ent:claim75 pred:aspect ent:death_penalty .
+ent:claim75 pred:evidence "Dying returns all the orbs back to their place" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Observation .
+ent:claim76 pred:about ent:orbs .
+ent:claim76 pred:aspect ent:checkpoint_banking .
+ent:claim76 pred:evidence "unless you bring them to a designated checkpoint, you’ll have to gather them again" .
+ent:article1 pred:claims ent:claim77 .
+ent:claim77 a ent:Observation .
+ent:claim77 pred:about ent:Orbie .
+ent:claim77 pred:aspect ent:physical_presence .
+ent:claim77 pred:comparedTo ent:Lakitu .
+ent:claim77 pred:evidence "Orbie has a physical presence in the game world. Just like Lakitu from Super Mario 64" .
+ent:article1 pred:claims ent:claim78 .
+ent:claim78 a ent:Critique .
+ent:claim78 pred:about ent:Orbie .
+ent:claim78 pred:aspect ent:collision_interference .
+ent:claim78 pred:sentiment ent:negative .
+ent:claim78 pred:evidence "he tends to get stuck in the game world and get in the way sometimes" .
+ent:article1 pred:claims ent:claim79 .
+ent:claim79 a ent:Critique .
+ent:claim79 pred:about ent:Orbie .
+ent:claim79 pred:aspect ent:player_obstruction .
+ent:claim79 pred:sentiment ent:negative .
+ent:claim79 pred:evidence "You can literally get knocked off a ledge if you’re not careful and position him the wrong way" .
+ent:article1 pred:claims ent:claim80 .
+ent:claim80 a ent:Observation .
+ent:claim80 pred:about ent:Orbie .
+ent:claim80 pred:aspect ent:camera_damage_interaction .
+ent:claim80 pred:evidence "You can also hit him by accident and enjoy a cracked camera until you reset" .
+ent:article1 pred:claims ent:claim81 .
+ent:claim81 a ent:Observation .
+ent:claim81 pred:about ent:MOTORSLICE .
+ent:claim81 pred:aspect ent:engine .
+ent:claim81 pred:evidence "this is an Unreal Engine 5 game" .
+ent:article1 pred:claims ent:claim82 .
+ent:claim82 a ent:Critique .
+ent:claim82 pred:about ent:performance .
+ent:claim82 pred:aspect ent:low-end_hardware_framerate .
+ent:claim82 pred:sentiment ent:negative .
+ent:claim82 pred:evidence "My poor 1080 Ti was experiencing unstable framerate issues on potato graphics settings, jumping between 20 and 40 FPS" .
+ent:article1 pred:claims ent:claim83 .
+ent:claim83 a ent:Observation .
+ent:claim83 pred:about ent:performance_workaround .
+ent:claim83 pred:aspect ent:configuration_file .
+ent:claim83 pred:evidence "open:%localappdata%\\MotorSlice\\Saved\\Config\\Windows\\GameUserSettings.ini and change the sg.GlobalIlluminationQuality value to 1 or 0 and save" .
+ent:article1 pred:claims ent:claim84 .
+ent:claim84 a ent:Praise .
+ent:claim84 pred:about ent:performance_workaround .
+ent:claim84 pred:aspect ent:framerate_stability .
+ent:claim84 pred:sentiment ent:positive .
+ent:claim84 pred:evidence "This will stabilize the framerate to respectable 60 FPS" .
+ent:article1 pred:claims ent:claim85 .
+ent:claim85 a ent:Praise .
+ent:claim85 pred:about ent:performance_workaround .
+ent:claim85 pred:aspect ent:settings_improvement .
+ent:claim85 pred:sentiment ent:positive .
+ent:claim85 pred:evidence "you’ll be able to play on Medium to High settings too" .
+ent:article1 pred:claims ent:claim86 .
+ent:claim86 a ent:Observation .
+ent:claim86 pred:about ent:global_illumination_workaround .
+ent:claim86 pred:aspect ent:image_quality_impact .
+ent:claim86 pred:evidence "this does not impact the image quality at all" .
+ent:article1 pred:claims ent:claim87 .
+ent:claim87 a ent:MixedEvaluation .
+ent:claim87 pred:about ent:MOTORSLICE .
+ent:claim87 pred:aspect ent:overall_trajectory .
+ent:claim87 pred:sentiment ent:mixed .
+ent:claim87 pred:evidence "MOTORSLICE starts out great, it can get unwieldy the longer you play it" .
+ent:article1 pred:claims ent:claim88 .
+ent:claim88 a ent:Praise .
+ent:claim88 pred:about ent:MOTORSLICE .
+ent:claim88 pred:aspect ent:fun .
+ent:claim88 pred:sentiment ent:positive .
+ent:claim88 pred:evidence "MOTORSLICE can be quite fun" .
+ent:article1 pred:claims ent:claim89 .
+ent:claim89 a ent:Praise .
+ent:claim89 pred:about ent:MOTORSLICE .
+ent:claim89 pred:aspect ent:creative_direction .
+ent:claim89 pred:sentiment ent:positive .
+ent:claim89 pred:evidence "with its clear, singular vision and brutalist style" .
+ent:article1 pred:claims ent:claim90 .
+ent:claim90 a ent:Praise .
+ent:claim90 pred:about ent:MOTORSLICE .
+ent:claim90 pred:aspect ent:Sands_of_Time_alternative .
+ent:claim90 pred:sentiment ent:positive .
+ent:claim90 pred:comparedTo ent:Sands_of_Time_trilogy .
+ent:claim90 pred:evidence "an adequate alternative" .
+ent:article1 pred:claims ent:claim91 .
+ent:claim91 a ent:Praise .
+ent:claim91 pred:about ent:MOTORSLICE .
+ent:claim91 pred:aspect ent:overall_progression .
+ent:claim91 pred:sentiment ent:positive .
+ent:claim91 pred:evidence "great overall progression" .
+ent:article1 pred:claims ent:claim92 .
+ent:claim92 a ent:Praise .
+ent:claim92 pred:about ent:MOTORSLICE .
+ent:claim92 pred:aspect ent:cinematic_style_and_presentation .
+ent:claim92 pred:sentiment ent:positive .
+ent:claim92 pred:evidence "cinematic style and presentation" .
+ent:article1 pred:claims ent:claim93 .
+ent:claim93 a ent:Praise .
+ent:claim93 pred:about ent:controls .
+ent:claim93 pred:aspect ent:snappiness .
+ent:claim93 pred:sentiment ent:positive .
+ent:claim93 pred:evidence "snappy controls" .
+ent:article1 pred:claims ent:claim94 .
+ent:claim94 a ent:Observation .
+ent:claim94 pred:about ent:review_platform .
+ent:claim94 pred:aspect ent:platform .
+ent:claim94 pred:evidence "MOTORSLICE was reviewed on PC" .
+ent:article1 pred:claims ent:claim95 .
+ent:claim95 a ent:Observation .
+ent:claim95 pred:about ent:review_copy .
+ent:claim95 pred:aspect ent:provenance .
+ent:claim95 pred:evidence "using a code provided by Top Hat Studios" .
+ent:article1 pred:claims ent:claim96 .
+ent:claim96 a ent:Observation .
+ent:claim96 pred:about ent:MOTORSLICE .
+ent:claim96 pred:aspect ent:availability .
+ent:claim96 pred:evidence "MOTORSLICE is now available for Windows PC (via Steam)" .

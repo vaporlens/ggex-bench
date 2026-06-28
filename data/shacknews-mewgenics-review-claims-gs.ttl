@@ -1,0 +1,673 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Mewgenics .
+ent:article1 pred:reviewer ent:Donovan_Erskine .
+ent:Mewgenics a ent:TurnBasedTacticsGame .
+ent:Mewgenics a ent:Roguelike .
+ent:Mewgenics pred:createdBy ent:Edmund_McMillen .
+ent:Mewgenics pred:developer ent:Tyler_Glaiel .
+ent:Mewgenics pred:hasCharacter <https://game-kg.local/entity/Dr._Beanies> .
+ent:Mewgenics pred:hasUnitType ent:cat .
+ent:Mewgenics pred:hasUnitType ent:kitten .
+ent:Mewgenics pred:hasClass ent:Fighter .
+ent:Mewgenics pred:hasClass ent:Mage .
+ent:Mewgenics pred:hasClass ent:Necromancer .
+ent:Mewgenics pred:hasClass ent:Druid .
+ent:Mewgenics pred:hasStat ent:Strength .
+ent:Mewgenics pred:hasStat ent:Dexterity .
+ent:Mewgenics pred:hasStat ent:Constitution .
+ent:Mewgenics pred:hasStat ent:Speed .
+ent:Mewgenics pred:hasStat ent:Intelligence .
+ent:Mewgenics pred:hasStat ent:Luck .
+ent:Mewgenics pred:hasCondition ent:wet_condition .
+ent:Mewgenics pred:hasTrait ent:cancer .
+ent:Mewgenics pred:hasTrait ent:autism .
+ent:Mewgenics pred:hasTrait ent:dyslexia .
+ent:Mewgenics pred:hasLocation ent:Sewers .
+ent:Mewgenics pred:hasAreaGroup ent:regions .
+ent:Mewgenics pred:hasResource ent:money .
+ent:Mewgenics pred:hasResource ent:food .
+ent:Mewgenics pred:hasResource ent:loot .
+ent:Mewgenics pred:hasNPCGroup ent:neighborhood_characters .
+ent:Mewgenics pred:hasItem ent:class_collar .
+ent:Mewgenics pred:hasItem ent:furniture .
+ent:Mewgenics pred:hasItem ent:equipped_items .
+ent:Mewgenics pred:hasHazard ent:trap .
+ent:Mewgenics pred:hasHazard ent:poison_tile .
+ent:Mewgenics pred:hasAttack ent:lightning_bolt_attack .
+ent:Mewgenics pred:hasGameplayLoop ent:adventuring .
+ent:Mewgenics pred:hasGameplayLoop ent:breeding .
+ent:Mewgenics pred:hasSystem ent:combat .
+ent:Mewgenics pred:hasSystem ent:class_collars .
+ent:Mewgenics pred:hasSystem ent:cat_stats .
+ent:Mewgenics pred:hasSystem ent:genetics .
+ent:Mewgenics pred:hasSystem ent:automated_pathing .
+ent:Mewgenics pred:hasSystem ent:custom_path_routing .
+ent:Mewgenics pred:hasSystem ent:permadeath .
+ent:Mewgenics pred:hasSystem ent:management_sim .
+ent:Mewgenics pred:hasSystem ent:house_upgrades .
+ent:Mewgenics pred:hasSystem ent:breeding_comfort .
+ent:Mewgenics pred:hasSystem ent:lineage_tracking .
+ent:Mewgenics pred:hasSystem ent:soundtrack .
+ent:Mewgenics pred:hasSystem ent:status_effects .
+ent:Mewgenics pred:hasSystem ent:field_hazards .
+ent:Mewgenics pred:hasSystem ent:elemental_effects .
+ent:Mewgenics pred:hasActivity ent:building_a_cat_army .
+ent:Mewgenics pred:hasActivity ent:sending_cats_to_fight .
+ent:Mewgenics pred:hasActivity ent:breeding_cats .
+ent:Mewgenics pred:hasActivity ent:decorating_rooms .
+ent:Mewgenics pred:hasActivity ent:donating_cats .
+ent:Mewgenics pred:hasActivity ent:upgrading_house .
+ent:Mewgenics pred:hasActivity ent:collecting_items .
+ent:Mewgenics pred:hasActivity ent:interacting_with_environment .
+ent:Mewgenics pred:hasActivity ent:collecting_money .
+ent:Mewgenics pred:hasActivity ent:collecting_food .
+ent:Mewgenics pred:hasActivity ent:fighting_enemies .
+ent:Mewgenics pred:hasActivity ent:fighting_mini_bosses .
+ent:Mewgenics pred:hasActivity ent:fighting_bosses .
+ent:Mewgenics pred:hasPartySize "4" .
+ent:Mewgenics pred:combatFormat ent:turn-based .
+ent:Mewgenics pred:combatGrid ent:square-shaped_grid .
+ent:Mewgenics pred:hasArtStyle ent:rigid_intentionally_off-putting_art_style .
+ent:Mewgenics pred:hasHumorStyle ent:offbeat_humor .
+ent:Mewgenics pred:hasHumorStyle ent:poop_jokes .
+ent:Mewgenics pred:hasHumorStyle ent:sexual_innuendoes .
+ent:Mewgenics pred:hasTone ent:nastiness .
+ent:Mewgenics pred:comparedTo ent:The_Binding_of_Isaac .
+ent:Mewgenics pred:comparedTo ent:weird_flash_games .
+ent:Donovan_Erskine a ent:Person .
+ent:Donovan_Erskine pred:reviewerOf ent:Mewgenics .
+ent:Edmund_McMillen a ent:Person .
+ent:Edmund_McMillen pred:creatorOf ent:The_Binding_of_Isaac .
+ent:Edmund_McMillen pred:released ent:Mewgenics .
+ent:Tyler_Glaiel a ent:Person .
+ent:Tyler_Glaiel pred:developerOf ent:Mewgenics .
+ent:Tyler_Glaiel pred:released ent:Mewgenics .
+ent:The_Binding_of_Isaac a ent:Game .
+ent:The_Binding_of_Isaac pred:creator ent:Edmund_McMillen .
+ent:The_Binding_of_Isaac pred:continuedToGrowOver ent:years .
+ent:The_Binding_of_Isaac pred:continuedToPeelBackLayersOver ent:years .
+<https://game-kg.local/entity/Dr._Beanies> a ent:Character .
+<https://game-kg.local/entity/Dr._Beanies> pred:characterTrait ent:eccentric .
+<https://game-kg.local/entity/Dr._Beanies> pred:role ent:tutor .
+ent:regions a ent:AreaGroup .
+ent:regions pred:dangerTrend ent:increasing .
+ent:cat a ent:UnitType .
+ent:cat pred:canEquip ent:class_collar .
+ent:cat pred:canMoveOn ent:square-shaped_grid .
+ent:cat pred:canAttack ent:units .
+ent:cat pred:canAid ent:units .
+ent:cat pred:canBreed ent:kitten .
+ent:cat pred:canRetireAfter ent:successful_adventure .
+ent:cat pred:canDiePermanently ent:true .
+ent:cat pred:canGrowOld ent:true .
+ent:cat pred:hasPerformanceDeterminedBy ent:abilities .
+ent:cat pred:hasPerformanceDeterminedBy ent:stats .
+ent:cat pred:canDevelopTrait ent:cancer .
+ent:cat pred:canDevelopTrait ent:autism .
+ent:cat pred:canDevelopTrait ent:dyslexia .
+ent:class_collar a ent:Item .
+ent:class_collar pred:grants ent:unique_abilities .
+ent:class_collar pred:canAlter ent:cat_stats .
+ent:class_collar pred:earnedThrough ent:progression .
+ent:Fighter a ent:Class .
+ent:Fighter pred:usesAbilityType ent:melee_abilities .
+ent:Fighter pred:combatRange ent:close_range .
+ent:Mage a ent:Class .
+ent:Mage pred:combatRange ent:far_range .
+ent:Mage pred:canHit ent:enemies .
+ent:Mage pred:canAlter ent:playing_field .
+ent:Necromancer a ent:Class .
+ent:Druid a ent:Class .
+ent:Strength a ent:Stat .
+ent:Dexterity a ent:Stat .
+ent:Constitution a ent:Stat .
+ent:Speed a ent:Stat .
+ent:Intelligence a ent:Stat .
+ent:Luck a ent:Stat .
+ent:combat a ent:System .
+ent:combat pred:format ent:turn-based .
+ent:combat pred:usesGrid ent:square-shaped_grid .
+ent:combat pred:hasMechanic ent:automated_pathing .
+ent:combat pred:hasMechanic ent:status_effects .
+ent:combat pred:hasMechanic ent:field_hazards .
+ent:combat pred:hasMechanic ent:elemental_effects .
+ent:combat pred:hasMechanic ent:enemy_behavior_patterns .
+ent:combat pred:hasMechanic ent:environment_interaction .
+ent:combat pred:requires ent:thoughtful_decisions .
+ent:square-shaped_grid a ent:Grid .
+ent:square-shaped_grid pred:contains ent:tile .
+ent:tile a ent:GridSpace .
+ent:automated_pathing a ent:Mechanic .
+ent:automated_pathing pred:canCause ent:stepping_on_traps .
+ent:automated_pathing pred:canCause ent:walking_through_poison .
+ent:custom_path_routing a ent:MissingOption .
+ent:custom_path_routing pred:wouldSacrifice ent:overall_distance_traveled .
+ent:adventuring a ent:GameplayLoop .
+ent:adventuring pred:hasEncounter ent:groups_of_enemies .
+ent:adventuring pred:hasEncounter ent:mini_bosses .
+ent:adventuring pred:hasEncounter ent:bosses .
+ent:adventuring pred:rewards ent:money .
+ent:adventuring pred:rewards ent:food .
+ent:adventuring pred:canContinueAfter ent:level_clear .
+ent:adventuring pred:canEndAfter ent:level_clear .
+ent:level_clear a ent:State .
+ent:level_clear pred:offersChoice ent:go_home .
+ent:level_clear pred:offersChoice ent:keep_adventuring .
+ent:keep_adventuring a ent:Choice .
+ent:keep_adventuring pred:offers ent:more_loot .
+ent:keep_adventuring pred:risks ent:party_wipe .
+ent:go_home a ent:Choice .
+ent:run a ent:GameStructure .
+ent:run pred:canEndIn ent:party_wipe .
+ent:run pred:canBeCompletedWith ent:all_cats_alive .
+ent:run pred:canBeFinishedWithout ent:downed_cat .
+ent:permadeath a ent:System .
+ent:permadeath pred:causesLossOf ent:cats .
+ent:permadeath pred:causesLossOf ent:equipped_items .
+ent:party_wipe pred:causes ent:permanent_cat_death .
+ent:party_wipe pred:causes ent:loss_of_equipped_items .
+ent:party_wipe pred:causes ent:loss_of_loot .
+ent:downed_cat a ent:CatState .
+ent:downed_cat pred:canBeFinishedForGood ent:true .
+ent:permanent_cat_death a ent:RunConsequence .
+ent:loss_of_loot a ent:RunConsequence .
+ent:breeding a ent:GameplayLoop .
+ent:breeding pred:uses ent:male_cats .
+ent:breeding pred:uses ent:female_cats .
+ent:breeding pred:produces ent:kitten .
+ent:breeding pred:affectedBy ent:comfort_levels .
+ent:breeding pred:affectedBy ent:room_decoration .
+ent:breeding pred:passesDown ent:visual_traits .
+ent:breeding pred:passesDown ent:stats .
+ent:breeding pred:passesDown ent:abilities .
+ent:breeding pred:canOccurEvery ent:night .
+ent:breeding pred:optimizedBy ent:placing_best_stat_cats_together .
+ent:kitten a ent:UnitType .
+ent:kitten pred:inheritsFrom ent:parents .
+ent:kitten pred:inherits ent:visual_traits .
+ent:kitten pred:inherits ent:stats .
+ent:house_upgrades a ent:System .
+ent:house_upgrades pred:includes ent:additional_rooms .
+ent:house_upgrades pred:includes ent:furniture .
+ent:house_upgrades pred:unlockedBy ent:donating_cats .
+ent:house_upgrades pred:helpsSet ent:mood .
+ent:comfort_levels a ent:Mechanic .
+ent:comfort_levels pred:requiredFor ent:breeding .
+ent:low_comfort_levels pred:canCause ent:cat_fights .
+ent:low_comfort_levels pred:canCause ent:injuries .
+ent:low_comfort_levels pred:canCause ent:death .
+ent:strays a ent:CatSource .
+ent:strays pred:showUp ent:periodically .
+ent:strays pred:affect ent:gene_pool .
+ent:neighborhood_characters a ent:NPCGroup .
+ent:neighborhood_characters pred:receive ent:donated_cats .
+ent:male_cats a ent:CatGroup .
+ent:female_cats a ent:CatGroup .
+ent:fresh_felines a ent:CatGroup .
+ent:veteran_cats a ent:CatGroup .
+ent:veteran_cats pred:canBeUsefulThrough ent:breeding .
+ent:surviving_cats pred:canPassDown ent:stats .
+ent:surviving_cats pred:canPassDown ent:abilities .
+ent:lineage_tracking a ent:System .
+ent:lineage_tracking pred:reveals ent:cat_lineage .
+ent:inbreeding a ent:GeneticOutcome .
+ent:inbreeding pred:canCause ent:worse_stats .
+ent:cat_lineage a ent:Genealogy .
+ent:current_kitten a ent:Kitten .
+ent:current_kitten pred:descendantOf ent:favorite_cat .
+ent:favorite_cat a ent:Cat .
+ent:lightning_bolt_attack a ent:Attack .
+ent:lightning_bolt_attack pred:canDamage ent:wet_cats .
+ent:wet_condition a ent:StatusEffect .
+ent:trap a ent:Hazard .
+ent:poison_tile a ent:Hazard .
+ent:soundtrack a ent:System .
+ent:soundtrack pred:hasSongPer ent:level .
+ent:soundtrack pred:hasQuality ent:surprisingly_awesome .
+ent:soundtrack pred:hasEffect ent:beautiful_blessing .
+ent:soundtrack pred:hasEffect ent:curse .
+ent:soundtrack pred:hasLyric "I'm a chumbucket kitty baby living in the city" .
+ent:soundtrack pred:hasLyric "where's that smell coming from?" .
+ent:soundtrack pred:hasLyric "AL-I-EN CRATER FE-LINE IN-VADER" .
+ent:song a ent:Music .
+ent:song pred:canHaveLyrics ent:true .
+ent:song pred:canHaveGenreMashups ent:true .
+ent:boss_battle_music a ent:Music .
+ent:boss_battle_music pred:hasLyrics ent:true .
+ent:weird_flash_games a ent:GameCategory .
+ent:weird_flash_games pred:croppedUpIn <https://game-kg.local/entity/2000s> .
+ent:article1 pred:claims ent:claim1 .
+ent:claim1 a ent:Praise .
+ent:claim1 pred:about ent:Mewgenics .
+ent:claim1 pred:aspect ent:genre_execution .
+ent:claim1 pred:sentiment ent:positive .
+ent:claim1 pred:evidence "Mewgenics is a deeply rich tactics game steeped in offbeat humor and roguelike goodness." .
+ent:article1 pred:claims ent:claim2 .
+ent:claim2 a ent:Observation .
+ent:claim2 pred:about ent:Mewgenics .
+ent:claim2 pred:aspect ent:development_history .
+ent:claim2 pred:evidence "After many years in development" .
+ent:article1 pred:claims ent:claim3 .
+ent:claim3 a ent:Observation .
+ent:claim3 pred:about ent:Mewgenics .
+ent:claim3 pred:aspect ent:premise .
+ent:claim3 pred:evidence "a turn-based tactics game in which players breed cats and then send them to war" .
+ent:article1 pred:claims ent:claim4 .
+ent:claim4 a ent:Praise .
+ent:claim4 pred:about ent:Mewgenics .
+ent:claim4 pred:aspect ent:personal_engagement .
+ent:claim4 pred:sentiment ent:positive .
+ent:claim4 pred:evidence "It's my latest obsession" .
+ent:article1 pred:claims ent:claim5 .
+ent:claim5 a ent:Praise .
+ent:claim5 pred:about ent:Mewgenics .
+ent:claim5 pred:aspect ent:replayability .
+ent:claim5 pred:sentiment ent:positive .
+ent:claim5 pred:evidence "a game that I know I'll be coming back to for years to come" .
+ent:article1 pred:claims ent:claim6 .
+ent:claim6 a ent:Observation .
+ent:claim6 pred:about ent:Mewgenics .
+ent:claim6 pred:aspect ent:player_task .
+ent:claim6 pred:evidence "Mewgenics players are tasked with building an army of cats and sending them to fight in increasingly dangerous regions" .
+ent:article1 pred:claims ent:claim7 .
+ent:claim7 a ent:Observation .
+ent:claim7 pred:about ent:Mewgenics .
+ent:claim7 pred:aspect ent:core_gameplay_loops .
+ent:claim7 pred:evidence "Mewgenics splits into two core gameplay loops: adventuring and breeding" .
+ent:article1 pred:claims ent:claim8 .
+ent:claim8 a ent:Observation .
+ent:claim8 pred:about ent:party_composition .
+ent:claim8 pred:aspect ent:party_size .
+ent:claim8 pred:evidence "When you send cats out in parties of four" .
+ent:article1 pred:claims ent:claim9 .
+ent:claim9 a ent:Observation .
+ent:claim9 pred:about ent:class_collars .
+ent:claim9 pred:aspect ent:function .
+ent:claim9 pred:evidence "you can equip class collars that grant them unique abilities to use in combat" .
+ent:article1 pred:claims ent:claim10 .
+ent:claim10 a ent:Observation .
+ent:claim10 pred:about ent:Fighter .
+ent:claim10 pred:aspect ent:combat_role .
+ent:claim10 pred:evidence "the Fighter uses melee abilities to deal damage up close" .
+ent:article1 pred:claims ent:claim11 .
+ent:claim11 a ent:Observation .
+ent:claim11 pred:about ent:Mage .
+ent:claim11 pred:aspect ent:combat_role .
+ent:claim11 pred:evidence "the Mage can hit enemies and alter the playing field from afar" .
+ent:article1 pred:claims ent:claim12 .
+ent:claim12 a ent:Observation .
+ent:claim12 pred:about ent:class_collars .
+ent:claim12 pred:aspect ent:progression .
+ent:claim12 pred:evidence "As players progress through the game, they'll earn additional class collars, like the Necromancer and Druid" .
+ent:article1 pred:claims ent:claim13 .
+ent:claim13 a ent:Observation .
+ent:claim13 pred:about ent:cat_performance .
+ent:claim13 pred:aspect ent:determinants .
+ent:claim13 pred:evidence "Each cat's performance is determined by its abilities" .
+ent:article1 pred:claims ent:claim14 .
+ent:claim14 a ent:Observation .
+ent:claim14 pred:about ent:cat_stats .
+ent:claim14 pred:aspect ent:scope .
+ent:claim14 pred:evidence "Strength, Dexterity, Constitution, Speed, Intelligence, and Luck influence practically everything a cat does" .
+ent:article1 pred:claims ent:claim15 .
+ent:claim15 a ent:Observation .
+ent:claim15 pred:about ent:cat_stats .
+ent:claim15 pred:aspect ent:modifiers .
+ent:claim15 pred:evidence "equipping specific class collars can alter these stats. Stats can also be impacted by genetics" .
+ent:article1 pred:claims ent:claim16 .
+ent:claim16 a ent:Observation .
+ent:claim16 pred:about ent:combat .
+ent:claim16 pred:aspect ent:format .
+ent:claim16 pred:evidence "Combat plays out in a turn-based format on a square-shaped grid" .
+ent:article1 pred:claims ent:claim17 .
+ent:claim17 a ent:Observation .
+ent:claim17 pred:about ent:cats .
+ent:claim17 pred:aspect ent:turn_actions .
+ent:claim17 pred:evidence "you can move them around and have them attack or aid other units" .
+ent:article1 pred:claims ent:claim18 .
+ent:claim18 a ent:Observation .
+ent:claim18 pred:about ent:enemies .
+ent:claim18 pred:aspect ent:turn_actions .
+ent:claim18 pred:evidence "Enemies will do the same" .
+ent:article1 pred:claims ent:claim19 .
+ent:claim19 a ent:Observation .
+ent:claim19 pred:about ent:combat .
+ent:claim19 pred:aspect ent:difficulty .
+ent:claim19 pred:evidence "you'll have to be thoughtful in all of your decisions to win the tougher battles" .
+ent:article1 pred:claims ent:claim20 .
+ent:claim20 a ent:Critique .
+ent:claim20 pred:about ent:automated_pathing .
+ent:claim20 pred:aspect ent:player_control .
+ent:claim20 pred:sentiment ent:negative .
+ent:claim20 pred:evidence "it's frustrating that your cat pathways are automated" .
+ent:article1 pred:claims ent:claim21 .
+ent:claim21 a ent:Critique .
+ent:claim21 pred:about ent:automated_pathing .
+ent:claim21 pred:aspect ent:hazard_avoidance .
+ent:claim21 pred:sentiment ent:negative .
+ent:claim21 pred:evidence "the game sets the path on its own, which sometimes means stepping on a trap or walking through a tile of poison instead of going around it" .
+ent:article1 pred:claims ent:claim22 .
+ent:claim22 a ent:Critique .
+ent:claim22 pred:about ent:path_routing .
+ent:claim22 pred:aspect ent:missing_option .
+ent:claim22 pred:sentiment ent:negative .
+ent:claim22 pred:evidence "players should have the option to route custom paths, even if it means sacrificing overall distance traveled" .
+ent:article1 pred:claims ent:claim23 .
+ent:claim23 a ent:Observation .
+ent:claim23 pred:about ent:adventuring .
+ent:claim23 pred:aspect ent:encounters_and_rewards .
+ent:claim23 pred:evidence "you'll battle groups of enemies, mini bosses, and bosses as you collect money and food to take back home" .
+ent:article1 pred:claims ent:claim24 .
+ent:claim24 a ent:Observation .
+ent:claim24 pred:about ent:level_completion .
+ent:claim24 pred:aspect ent:risk_reward_choice .
+ent:claim24 pred:evidence "Once a level is cleared, you can choose to go home or keep adventuring, weighing the risk of more loot with the possibility of getting wiped and losing it all" .
+ent:article1 pred:claims ent:claim25 .
+ent:claim25 a ent:Praise .
+ent:claim25 pred:about ent:combat .
+ent:claim25 pred:aspect ent:quality .
+ent:claim25 pred:sentiment ent:positive .
+ent:claim25 pred:evidence "Mewgenics' combat is simply brilliant" .
+ent:article1 pred:claims ent:claim26 .
+ent:claim26 a ent:Praise .
+ent:claim26 pred:about ent:cat-building .
+ent:claim26 pred:aspect ent:variety .
+ent:claim26 pred:sentiment ent:positive .
+ent:claim26 pred:evidence "The variety and randomness in cat-building means that no two felines are the same" .
+ent:article1 pred:claims ent:claim27 .
+ent:claim27 a ent:Praise .
+ent:claim27 pred:about ent:cat-building .
+ent:claim27 pred:aspect ent:build_permutations .
+ent:claim27 pred:sentiment ent:positive .
+ent:claim27 pred:evidence "creating essentially endless permutations of all the skills and abilities" .
+ent:article1 pred:claims ent:claim28 .
+ent:claim28 a ent:Praise .
+ent:claim28 pred:about ent:Mewgenics .
+ent:claim28 pred:aspect ent:long-term_discovery .
+ent:claim28 pred:sentiment ent:positive .
+ent:claim28 pred:evidence "Twenty, thirty, and forty hours into my playthrough, I was having eureka moments" .
+ent:article1 pred:claims ent:claim29 .
+ent:claim29 a ent:Observation .
+ent:claim29 pred:about ent:early_combat .
+ent:claim29 pred:aspect ent:simplicity .
+ent:claim29 pred:evidence "Early on, you'll likely spend most of your turns attacking enemies and healing your cats" .
+ent:article1 pred:claims ent:claim30 .
+ent:claim30 a ent:Praise .
+ent:claim30 pred:about ent:strategy_discovery .
+ent:claim30 pred:aspect ent:depth .
+ent:claim30 pred:sentiment ent:positive .
+ent:claim30 pred:evidence "you'll discover some absolutely insane strategies" .
+ent:article1 pred:claims ent:claim31 .
+ent:claim31 a ent:Praise .
+ent:claim31 pred:about ent:combat_systems .
+ent:claim31 pred:aspect ent:interaction .
+ent:claim31 pred:sentiment ent:positive .
+ent:claim31 pred:evidence "there are so many systems at play that all interact with each other in exciting ways" .
+ent:article1 pred:claims ent:claim32 .
+ent:claim32 a ent:Observation .
+ent:claim32 pred:about ent:wet_condition .
+ent:claim32 pred:aspect ent:elemental_interaction .
+ent:claim32 pred:evidence "I hit an enemy with a lightning bolt attack, only to damage all of my nearby kitties, each of whom had the wet condition" .
+ent:article1 pred:claims ent:claim33 .
+ent:claim33 a ent:Praise .
+ent:claim33 pred:about ent:unintended_consequences .
+ent:claim33 pred:aspect ent:experimentation .
+ent:claim33 pred:sentiment ent:positive .
+ent:claim33 pred:evidence "You'll constantly run into unintended consequences as you experiment with builds, but it's all part of the fun and discovery" .
+ent:article1 pred:claims ent:claim34 .
+ent:claim34 a ent:Praise .
+ent:claim34 pred:about ent:Mewgenics .
+ent:claim34 pred:aspect ent:strategic_depth .
+ent:claim34 pred:sentiment ent:positive .
+ent:claim34 pred:evidence "I haven't even scratched the surface when it comes to strategic depth" .
+ent:article1 pred:claims ent:claim35 .
+ent:claim35 a ent:Observation .
+ent:claim35 pred:about ent:Mewgenics .
+ent:claim35 pred:aspect ent:roguelike_structure .
+ent:claim35 pred:evidence "Mewgenics is a roguelike with permadeath" .
+ent:article1 pred:claims ent:claim36 .
+ent:claim36 a ent:Observation .
+ent:claim36 pred:about ent:permadeath .
+ent:claim36 pred:aspect ent:consequence .
+ent:claim36 pred:evidence "If your party gets wiped during a run, they're dead" .
+ent:article1 pred:claims ent:claim37 .
+ent:claim37 a ent:Observation .
+ent:claim37 pred:about ent:permadeath .
+ent:claim37 pred:aspect ent:item_loss .
+ent:claim37 pred:evidence "They, and most of their equipped items, are lost forever" .
+ent:article1 pred:claims ent:claim38 .
+ent:claim38 a ent:Praise .
+ent:claim38 pred:about ent:permadeath .
+ent:claim38 pred:aspect ent:emotional_stakes .
+ent:claim38 pred:sentiment ent:positive .
+ent:claim38 pred:evidence "This leads to some absolutely heartbreaking moments when a downed cat is finished for good" .
+ent:article1 pred:claims ent:claim39 .
+ent:claim39 a ent:Praise .
+ent:claim39 pred:about ent:successful_runs .
+ent:claim39 pred:aspect ent:satisfaction .
+ent:claim39 pred:sentiment ent:positive .
+ent:claim39 pred:evidence "there's no greater feeling than wrapping up a run with all of your cats still alive" .
+ent:article1 pred:claims ent:claim40 .
+ent:claim40 a ent:Observation .
+ent:claim40 pred:about ent:veteran_cats .
+ent:claim40 pred:aspect ent:post-adventure_status .
+ent:claim40 pred:evidence "When your cats successfully complete an adventure, they retire" .
+ent:article1 pred:claims ent:claim41 .
+ent:claim41 a ent:Observation .
+ent:claim41 pred:about ent:breeding .
+ent:claim41 pred:aspect ent:veteran_cat_utility .
+ent:claim41 pred:evidence "these veteran cats can still be useful through breeding" .
+ent:article1 pred:claims ent:claim42 .
+ent:claim42 a ent:Observation .
+ent:claim42 pred:about ent:breeding .
+ent:claim42 pred:aspect ent:process .
+ent:claim42 pred:evidence "Every night, your male and female cats have a chance to do the deed and produce a kitten" .
+ent:article1 pred:claims ent:claim43 .
+ent:claim43 a ent:Observation .
+ent:claim43 pred:about ent:kitten_inheritance .
+ent:claim43 pred:aspect ent:visual_traits_and_stats .
+ent:claim43 pred:evidence "this kitty share visual traits from its parents, but it'll also inherit their stats" .
+ent:article1 pred:claims ent:claim44 .
+ent:claim44 a ent:Observation .
+ent:claim44 pred:about ent:house_upgrades .
+ent:claim44 pred:aspect ent:unlock_method .
+ent:claim44 pred:evidence "By donating kitties to neighborhood characters, you can upgrade your house with additional rooms and furniture" .
+ent:article1 pred:claims ent:claim45 .
+ent:claim45 a ent:Praise .
+ent:claim45 pred:about ent:management_sim .
+ent:claim45 pred:aspect ent:depth .
+ent:claim45 pred:sentiment ent:positive .
+ent:claim45 pred:evidence "I don't think I was ready for how involved a management sim Mewgenics would be in between the actual adventures" .
+ent:article1 pred:claims ent:claim46 .
+ent:claim46 a ent:Observation .
+ent:claim46 pred:about ent:room_decoration .
+ent:claim46 pred:aspect ent:breeding_optimization .
+ent:claim46 pred:evidence "There's a true science to decorating each room so that it encourages breeding, and then putting the cats with the best stats in that room together" .
+ent:article1 pred:claims ent:claim47 .
+ent:claim47 a ent:Observation .
+ent:claim47 pred:about ent:breeding_comfort .
+ent:claim47 pred:aspect ent:requirement .
+ent:claim47 pred:evidence "If comfort levels aren't high enough, cats won't breed" .
+ent:article1 pred:claims ent:claim48 .
+ent:claim48 a ent:Observation .
+ent:claim48 pred:about ent:low_comfort_levels .
+ent:claim48 pred:aspect ent:consequences .
+ent:claim48 pred:evidence "If they're too low, they'll fight, suffer injuries, and potentially die" .
+ent:article1 pred:claims ent:claim49 .
+ent:claim49 a ent:Observation .
+ent:claim49 pred:about ent:strays .
+ent:claim49 pred:aspect ent:gene_pool_effect .
+ent:claim49 pred:evidence "Strays will show up periodically, offering a necessary shakeup to your gene pool" .
+ent:article1 pred:claims ent:claim50 .
+ent:claim50 a ent:Observation .
+ent:claim50 pred:about ent:lineage_tracking .
+ent:claim50 pred:aspect ent:unlock .
+ent:claim50 pred:evidence "After several hours of playing, I unlocked the ability to see the lineage of each of my cats" .
+ent:article1 pred:claims ent:claim51 .
+ent:claim51 a ent:Observation .
+ent:claim51 pred:about ent:inbreeding .
+ent:claim51 pred:aspect ent:stat_consequence .
+ent:claim51 pred:evidence "a concerning percentage of them were inbred and had worse stats as a result" .
+ent:article1 pred:claims ent:claim52 .
+ent:claim52 a ent:Observation .
+ent:claim52 pred:about ent:cat_traits .
+ent:claim52 pred:aspect ent:possible_traits .
+ent:claim52 pred:evidence "Cats can also develop traits like cancer, autism, and dyslexia" .
+ent:article1 pred:claims ent:claim53 .
+ent:claim53 a ent:Praise .
+ent:claim53 pred:about ent:management_loop .
+ent:claim53 pred:aspect ent:engagement .
+ent:claim53 pred:sentiment ent:positive .
+ent:claim53 pred:evidence "This all combines to create a gameplay loop that's just as compelling as the actual adventures" .
+ent:article1 pred:claims ent:claim54 .
+ent:claim54 a ent:Praise .
+ent:claim54 pred:about ent:cat_breeding .
+ent:claim54 pred:aspect ent:player_emotion .
+ent:claim54 pred:sentiment ent:positive .
+ent:claim54 pred:evidence "I cheered like a sicko as my high strength cats engaged in coitus and produced a formidable kitten" .
+ent:article1 pred:claims ent:claim55 .
+ent:claim55 a ent:Praise .
+ent:claim55 pred:about ent:cat_aging .
+ent:claim55 pred:aspect ent:emotional_investment .
+ent:claim55 pred:sentiment ent:positive .
+ent:claim55 pred:evidence "I felt a sting of emotions when my best cats grew old and died" .
+ent:article1 pred:claims ent:claim56 .
+ent:claim56 a ent:Praise .
+ent:claim56 pred:about ent:cat_lineage .
+ent:claim56 pred:aspect ent:emotional_continuity .
+ent:claim56 pred:sentiment ent:positive .
+ent:claim56 pred:evidence "one of my current kittens was the great great great great grandson of one of my favorite cats" .
+ent:article1 pred:claims ent:claim57 .
+ent:claim57 a ent:Praise .
+ent:claim57 pred:about ent:cats .
+ent:claim57 pred:aspect ent:emotional_investment .
+ent:claim57 pred:sentiment ent:positive .
+ent:claim57 pred:evidence "You get emotionally invested in your cats" .
+ent:article1 pred:claims ent:claim58 .
+ent:claim58 a ent:Observation .
+ent:claim58 pred:about ent:cat_death .
+ent:claim58 pred:aspect ent:violent_presentation .
+ent:claim58 pred:evidence "watch them explode into a pile of blood and guts when they get killed in battle" .
+ent:article1 pred:claims ent:claim59 .
+ent:claim59 a ent:Observation .
+ent:claim59 pred:about ent:Mewgenics .
+ent:claim59 pred:aspect ent:art_style_continuity .
+ent:claim59 pred:evidence "If you're familiar with McMillen's previous work, you won't be shocked by Mewgenics' rigid, intentionally off-putting art style" .
+ent:article1 pred:claims ent:claim60 .
+ent:claim60 a ent:Observation .
+ent:claim60 pred:about ent:Mewgenics .
+ent:claim60 pred:aspect ent:humor_style .
+ent:claim60 pred:evidence "the game's sense of humor, which primarily revolves around poop jokes and sexual innuendoes" .
+ent:article1 pred:claims ent:claim61 .
+ent:claim61 a ent:Observation .
+ent:claim61 pred:about ent:Mewgenics .
+ent:claim61 pred:aspect ent:tone .
+ent:claim61 pred:evidence "It's a game that delights in the nastiness" .
+ent:article1 pred:claims ent:claim62 .
+ent:claim62 a ent:Critique .
+ent:claim62 pred:about ent:Mewgenics .
+ent:claim62 pred:aspect ent:audience_fit .
+ent:claim62 pred:sentiment ent:negative .
+ent:claim62 pred:evidence "which I'm sure will deter some players" .
+ent:article1 pred:claims ent:claim63 .
+ent:claim63 a ent:Praise .
+ent:claim63 pred:about ent:Mewgenics_humor .
+ent:claim63 pred:aspect ent:reviewer_reception .
+ent:claim63 pred:sentiment ent:positive .
+ent:claim63 pred:evidence "I wasn't bothered by it" .
+ent:article1 pred:claims ent:claim64 .
+ent:claim64 a ent:Observation .
+ent:claim64 pred:about ent:Mewgenics .
+ent:claim64 pred:aspect ent:aesthetic_comparison .
+ent:claim64 pred:comparedTo ent:weird_flash_games .
+ent:claim64 pred:evidence "it reminded me of the years I spent playing the weird flash games that cropped up in the 2000s" .
+ent:article1 pred:claims ent:claim65 .
+ent:claim65 a ent:Praise .
+ent:claim65 pred:about ent:soundtrack .
+ent:claim65 pred:aspect ent:quality .
+ent:claim65 pred:sentiment ent:positive .
+ent:claim65 pred:evidence "Perhaps the most surprisingly awesome aspect of Mewgenics-even with all of its great gameplay design-is the soundtrack" .
+ent:article1 pred:claims ent:claim66 .
+ent:claim66 a ent:Observation .
+ent:claim66 pred:about ent:soundtrack .
+ent:claim66 pred:aspect ent:level_themes .
+ent:claim66 pred:evidence "Each level has its own theme" .
+ent:article1 pred:claims ent:claim67 .
+ent:claim67 a ent:Observation .
+ent:claim67 pred:about ent:boss_battle_music .
+ent:claim67 pred:aspect ent:lyrics .
+ent:claim67 pred:evidence "during the boss battle, you hear a version of the song with lyrics" .
+ent:article1 pred:claims ent:claim68 .
+ent:claim68 a ent:Praise .
+ent:claim68 pred:about ent:soundtrack .
+ent:claim68 pred:aspect ent:song_quality .
+ent:claim68 pred:sentiment ent:positive .
+ent:claim68 pred:evidence "Every single song is a banger" .
+ent:article1 pred:claims ent:claim69 .
+ent:claim69 a ent:Praise .
+ent:claim69 pred:about ent:soundtrack .
+ent:claim69 pred:aspect ent:genre_mashups .
+ent:claim69 pred:sentiment ent:positive .
+ent:claim69 pred:evidence "unexpected genre mashups" .
+ent:article1 pred:claims ent:claim70 .
+ent:claim70 a ent:Praise .
+ent:claim70 pred:about ent:soundtrack_lyrics .
+ent:claim70 pred:aspect ent:humor .
+ent:claim70 pred:sentiment ent:positive .
+ent:claim70 pred:evidence "lyrics that made me chuckle as I sent my cats into battle" .
+ent:article1 pred:claims ent:claim71 .
+ent:claim71 a ent:Praise .
+ent:claim71 pred:about ent:soundtrack .
+ent:claim71 pred:aspect ent:memorability .
+ent:claim71 pred:sentiment ent:positive .
+ent:claim71 pred:evidence "I've had the lines \"I'm a chumbucket kitty baby living in the city\" stuck in my head on loop for the last two weeks" .
+ent:article1 pred:claims ent:claim72 .
+ent:claim72 a ent:MixedEvaluation .
+ent:claim72 pred:about ent:soundtrack .
+ent:claim72 pred:aspect ent:overall_effect .
+ent:claim72 pred:sentiment ent:mixed .
+ent:claim72 pred:evidence "To experience the Mewgenics soundtrack is a beautiful blessing and a curse" .
+ent:article1 pred:claims ent:claim73 .
+ent:claim73 a ent:Praise .
+ent:claim73 pred:about ent:Mewgenics .
+ent:claim73 pred:aspect ent:tactics_design .
+ent:claim73 pred:sentiment ent:positive .
+ent:claim73 pred:evidence "Mewgenics is a masterclass in tactics game design" .
+ent:article1 pred:claims ent:claim74 .
+ent:claim74 a ent:Praise .
+ent:claim74 pred:about ent:gameplay_loop .
+ent:claim74 pred:aspect ent:standalone_strength .
+ent:claim74 pred:sentiment ent:positive .
+ent:claim74 pred:evidence "Strong enough to stand on its own" .
+ent:article1 pred:claims ent:claim75 .
+ent:claim75 a ent:Praise .
+ent:claim75 pred:about ent:management_sim .
+ent:claim75 pred:aspect ent:depth .
+ent:claim75 pred:sentiment ent:positive .
+ent:claim75 pred:evidence "complemented by an in-depth management sim" .
+ent:article1 pred:claims ent:claim76 .
+ent:claim76 a ent:Praise .
+ent:claim76 pred:about ent:roguelike_elements .
+ent:claim76 pred:aspect ent:run_variety .
+ent:claim76 pred:sentiment ent:positive .
+ent:claim76 pred:evidence "roguelike elements that ensure no two runs feel the same" .
+ent:article1 pred:claims ent:claim77 .
+ent:claim77 a ent:Observation .
+ent:claim77 pred:about ent:Mewgenics .
+ent:claim77 pred:aspect ent:comparison .
+ent:claim77 pred:comparedTo ent:The_Binding_of_Isaac .
+ent:claim77 pred:evidence "Just as The Binding of Isaac continued to grow and peel back its layers over the years" .
+ent:article1 pred:claims ent:claim78 .
+ent:claim78 a ent:Praise .
+ent:claim78 pred:about ent:Mewgenics .
+ent:claim78 pred:aspect ent:longevity .
+ent:claim78 pred:sentiment ent:positive .
+ent:claim78 pred:evidence "I expect Mewgenics to have a long tail" .
+ent:article1 pred:claims ent:claim79 .
+ent:claim79 a ent:Observation .
+ent:claim79 pred:about ent:reviewer_goal .
+ent:claim79 pred:aspect ent:stat_breeding .
+ent:claim79 pred:evidence "I'll be over here trying to breed a cat with a seven rating on all stats" .

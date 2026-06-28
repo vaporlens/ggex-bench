@@ -1,0 +1,487 @@
+@prefix : <urn:gamekg:> .
+
+:article1 a :Review .
+:article1 :reviewOf :Baldur_s_Gate_3 .
+:article1 :reviewer :Shane_R_Moyer .
+:Baldur_s_Gate_3 a :RPG .
+:Baldur_s_Gate_3 :aka :BG3 .
+:Baldur_s_Gate_3 :developer :Larian_Studios .
+:Baldur_s_Gate_3 :basedOn :Dungeons_Dragons .
+:Baldur_s_Gate_3 :partOfSeries :Baldur_s_Gate_series .
+:Baldur_s_Gate_3 :setAfter :Baldur_s_Gate_2_Shadows_of_Amn .
+:Baldur_s_Gate_3 :setAfterYears "100+" .
+:Baldur_s_Gate_3 :hadReleaseStage :early_access_build .
+:Baldur_s_Gate_3 :hasReleaseStage :full_release .
+:Baldur_s_Gate_3 :hasMode :online_co_op .
+:Baldur_s_Gate_3 :hasMode :LAN_co_op .
+:Baldur_s_Gate_3 :hasMode :local_co_op .
+:Baldur_s_Gate_3 :hasMode :solo_play .
+:Baldur_s_Gate_3 :hasFeature :companions .
+:Baldur_s_Gate_3 :hasFeature :side_quests .
+:Baldur_s_Gate_3 :hasFeature :narrator .
+:Baldur_s_Gate_3 :hasFeature :voice_acting .
+:Baldur_s_Gate_3 :hasFeature :choice_driven_morality .
+:Baldur_s_Gate_3 :hasFeature :minimal_tutorials .
+:Baldur_s_Gate_3 :hasFeature :custom_character_creator .
+:Baldur_s_Gate_3 :hasFeature :large_game_world .
+:Baldur_s_Gate_3 :hasSystem :dice_rolls .
+:Baldur_s_Gate_3 :hasSystem :levels .
+:Baldur_s_Gate_3 :hasSystem :spell_costs .
+:Baldur_s_Gate_3 :hasSystem :travel_distance .
+:Baldur_s_Gate_3 :hasSystem :damage_bonuses .
+:Baldur_s_Gate_3 :hasSystem :racial_bonuses .
+:Baldur_s_Gate_3 :hasSystem :passive_checks .
+:Baldur_s_Gate_3 :hasSystem :turn_based_combat .
+:Baldur_s_Gate_3 :hasSystem :sub_races .
+:Baldur_s_Gate_3 :hasSystem :subclasses .
+:Baldur_s_Gate_3 :hasSystem :stat_sheet .
+:Baldur_s_Gate_3 :hasSystem :dialogue_scenes .
+:Baldur_s_Gate_3 :hasSystem :character_leveling_screens .
+:Baldur_s_Gate_3 :hasSystem :camera_options .
+:Baldur_s_Gate_3 :hasSystem :loot_highlight_key .
+:Baldur_s_Gate_3 :hasLocation :Mindflayer_ship .
+:Baldur_s_Gate_3 :hasCreature :Mindflayer .
+:Baldur_s_Gate_3 :hasCharacterOption :Tieflings .
+:Baldur_s_Gate_3 :hasCharacterOption :Drow .
+:Baldur_s_Gate_3 :hasCharacterOption :Paladin .
+:Baldur_s_Gate_3 :baseRaceCount "11" .
+:Baldur_s_Gate_3 :classCount "12" .
+:Baldur_s_Gate_3 :backgroundCount "11" .
+:Baldur_s_Gate_3 :comparedTo :real_life_D_D .
+:Baldur_s_Gate_3 :comparedTo :Dark_Souls .
+:Larian_Studios a :Company .
+:Dungeons_Dragons a :TabletopRPG .
+:Dungeons_Dragons :hasSystem :abilities .
+:Dungeons_Dragons :hasSystem :attacks .
+:Dungeons_Dragons :hasSystem :damage .
+:Dungeons_Dragons :hasSystem :armor_negation .
+:Dungeons_Dragons :hasSystem :spell_damage .
+:Dungeons_Dragons :hasSystem :carry_weight .
+:Dungeons_Dragons :hasSystem :dice_rolls .
+:Dungeons_Dragons :hasConcept :rule_of_cool .
+:Dungeon_Masters a :Role .
+:Dungeon_Masters :mayUse :rule_of_cool .
+:Dungeon_Masters :mayFudge :numbers .
+:Dungeon_Masters :mayTossOut :bad_numbers .
+:Mindflayer a :Creature .
+:Mindflayer_ship a :Ship .
+:Mindflayer_ship :controlledBy :Mindflayer .
+:Mindflayer_ship :hasProperty :flying_vessel .
+:Mindflayer_ship :hasProperty :tentacled .
+:Mindflayer_ship :hasProperty :squishy .
+:Mindflayer_ship :hasItem :organic_pods .
+:Mindflayer_ship :usedFor :experimentation .
+:Tieflings a :Race .
+:Tieflings :isFanFavoriteIn :Dungeons_Dragons .
+:Drow a :Race .
+:Drow :isFanFavoriteIn :Dungeons_Dragons .
+:Paladin a :Class .
+:Paladin :hasSubclass :Paladin_subclasses .
+:Baldur_s_Gate_series a :Series .
+:Baldur_s_Gate_series :helpedGenre :RPG .
+:early_access_build a :Build .
+:early_access_build :belongsTo :Baldur_s_Gate_3 .
+:Baldur_s_Gate_2_Shadows_of_Amn a :Game .
+:article1 :claims :claim1 .
+:claim1 a :Praise .
+:claim1 :about :Baldur_s_Gate_3 .
+:claim1 :aspect :scope .
+:claim1 :sentiment :positive .
+:claim1 :evidence "a truly awe-inspiring amount of information, options, and opportunities" .
+:article1 :claims :claim2 .
+:claim2 a :Observation .
+:claim2 :about :Baldur_s_Gate_3 .
+:claim2 :aspect :content_density .
+:claim2 :evidence "a game that never seems to lack something to do" .
+:article1 :claims :claim3 .
+:claim3 a :Praise .
+:claim3 :about :Larian_Studios .
+:claim3 :aspect :adaptation_of_Dungeons_Dragons .
+:claim3 :sentiment :positive .
+:claim3 :evidence "put so much work into weaving Dungeons & Dragons and its various systems directly into the game" .
+:article1 :claims :claim4 .
+:claim4 a :Observation .
+:claim4 :about :Baldur_s_Gate_3 .
+:claim4 :aspect :feel .
+:claim4 :comparedTo :real_life_D_D .
+:claim4 :evidence "it sometimes looks and feels as if users are simply playing D&D virtually with friends" .
+:article1 :claims :claim5 .
+:claim5 a :Critique .
+:claim5 :about :Baldur_s_Gate_3 .
+:claim5 :aspect :tabletop_comparison .
+:claim5 :sentiment :negative .
+:claim5 :comparedTo :real_life_D_D .
+:claim5 :evidence "the game won't top that real-life D&D experience for most users" .
+:article1 :claims :claim6 .
+:claim6 a :Praise .
+:claim6 :about :Baldur_s_Gate_3 .
+:claim6 :aspect :emulation_of_tabletop_play .
+:claim6 :sentiment :positive .
+:claim6 :evidence "its complexity and feeling of adventure come awfully close to emulating the real thing" .
+:article1 :claims :claim7 .
+:claim7 a :Observation .
+:claim7 :about :Dungeons_Dragons .
+:claim7 :aspect :core_design .
+:claim7 :evidence "Dungeons & Dragons has always been a game focused around numbers" .
+:article1 :claims :claim8 .
+:claim8 a :Praise .
+:claim8 :about :Baldur_s_Gate_3 .
+:claim8 :aspect :use_of_D_D_systems .
+:claim8 :sentiment :positive .
+:claim8 :evidence "Baldur's Gate 3 embraces all of it with wide open arms" .
+:article1 :claims :claim9 .
+:claim9 a :MixedEvaluation .
+:claim9 :about :Baldur_s_Gate_3_systems .
+:claim9 :aspect :appeal .
+:claim9 :sentiment :mixed .
+:claim9 :evidence "Its systems will have both lovers and haters" .
+:article1 :claims :claim10 .
+:claim10 a :Critique .
+:claim10 :about :Baldur_s_Gate_3_systems .
+:claim10 :aspect :accessibility .
+:claim10 :sentiment :negative .
+:claim10 :evidence "Others will find it intimidating or downright boring to constantly be watching numbers switch around" .
+:article1 :claims :claim11 .
+:claim11 a :Observation .
+:claim11 :about :Larian_Studios .
+:claim11 :aspect :onboarding .
+:claim11 :evidence "Larian Studios has made efforts to streamline the learning process" .
+:article1 :claims :claim12 .
+:claim12 a :Critique .
+:claim12 :about :learning_process .
+:claim12 :aspect :player_effort .
+:claim12 :sentiment :negative .
+:claim12 :evidence "there will be a lot of trial and error in order to discover exactly how things work" .
+:article1 :claims :claim13 .
+:claim13 a :Praise .
+:claim13 :about :Baldur_s_Gate_3 .
+:claim13 :aspect :distinctiveness .
+:claim13 :sentiment :positive .
+:claim13 :evidence "a video game experience that's rare in the current gaming landscape" .
+:article1 :claims :claim14 .
+:claim14 a :MixedEvaluation .
+:claim14 :about :Baldur_s_Gate_3 .
+:claim14 :aspect :initial_complexity .
+:claim14 :sentiment :mixed .
+:claim14 :evidence "at first feels massively overwhelming with the deluge of information at the player's fingertips" .
+:article1 :claims :claim15 .
+:claim15 a :Praise .
+:claim15 :about :tutorials .
+:claim15 :aspect :restraint .
+:claim15 :sentiment :positive .
+:claim15 :evidence "the tutorials are minimal at worst, and nonexistent most of the time" .
+:article1 :claims :claim16 .
+:claim16 a :Observation .
+:claim16 :about :opening_area .
+:claim16 :aspect :consequence .
+:claim16 :evidence "the game's opening area becomes the first place to drastically affect a playthrough by completely missing possible long and short-term companions" .
+:article1 :claims :claim17 .
+:claim17 a :Observation .
+:claim17 :about :companions .
+:claim17 :aspect :quantity .
+:claim17 :evidence "Baldur's Gate 3 has a LOT of these companions" .
+:article1 :claims :claim18 .
+:claim18 a :MixedEvaluation .
+:claim18 :about :companions .
+:claim18 :aspect :combat_usefulness .
+:claim18 :sentiment :mixed .
+:claim18 :evidence "Some of the comrades are hit or miss in their ability to help during combat" .
+:article1 :claims :claim19 .
+:claim19 a :Praise .
+:claim19 :about :companions .
+:claim19 :aspect :personality .
+:claim19 :sentiment :positive .
+:claim19 :evidence "almost all have a unique personality that helps them be memorable" .
+:article1 :claims :claim20 .
+:claim20 a :Praise .
+:claim20 :about :Baldur_s_Gate_3 .
+:claim20 :aspect :character_writing .
+:claim20 :sentiment :positive .
+:claim20 :evidence "creating characters to actually care about" .
+:article1 :claims :claim21 .
+:claim21 a :Praise .
+:claim21 :about :characters .
+:claim21 :aspect :memorability .
+:claim21 :sentiment :positive .
+:claim21 :evidence "some of the characters that join in the adventure are uniquely memorable" .
+:article1 :claims :claim22 .
+:claim22 a :Praise .
+:claim22 :about :voice_acting .
+:claim22 :aspect :overall_quality .
+:claim22 :sentiment :positive .
+:claim22 :evidence "That unforgettable trait of Baldur's Gate 3's characters is greatly enhanced by the game's voice acting" .
+:article1 :claims :claim23 .
+:claim23 a :Critique .
+:claim23 :about :voice_acting .
+:claim23 :aspect :consistency .
+:claim23 :sentiment :negative .
+:claim23 :evidence "There were only one or two characters during the review playthrough that felt lackluster" .
+:article1 :claims :claim24 .
+:claim24 a :Praise .
+:claim24 :about :voice_lines .
+:claim24 :aspect :delivery .
+:claim24 :sentiment :positive .
+:claim24 :evidence "just about every line is read and acted with conviction" .
+:article1 :claims :claim25 .
+:claim25 a :MixedEvaluation .
+:claim25 :about :narrator .
+:claim25 :aspect :player_reception .
+:claim25 :sentiment :mixed .
+:claim25 :evidence "most D&D players will either love or loathe" .
+:article1 :claims :claim26 .
+:claim26 a :Observation .
+:claim26 :about :narrator .
+:claim26 :aspect :role .
+:claim26 :evidence "a narrator that acts as a quasi-Dungeon Master, or at least the voice of one" .
+:article1 :claims :claim27 .
+:claim27 a :Praise .
+:claim27 :about :narrator .
+:claim27 :aspect :implementation .
+:claim27 :sentiment :positive .
+:claim27 :evidence "It is a pleasant and enjoyable touch" .
+:article1 :claims :claim28 .
+:claim28 a :Praise .
+:claim28 :about :narrator .
+:claim28 :aspect :immersion .
+:claim28 :sentiment :positive .
+:claim28 :evidence "it never seems to harm the game's immersion" .
+:article1 :claims :claim29 .
+:claim29 a :Praise .
+:claim29 :about :narrator_lines .
+:claim29 :aspect :writing .
+:claim29 :sentiment :positive .
+:claim29 :evidence "Their lines are well-written, informative, and downright funny at times" .
+:article1 :claims :claim30 .
+:claim30 a :Observation .
+:claim30 :about :multiplayer .
+:claim30 :aspect :availability .
+:claim30 :evidence "the game features online, LAN, and local co-op as well" .
+:article1 :claims :claim31 .
+:claim31 a :Observation .
+:claim31 :about :co_op .
+:claim31 :aspect :character_control .
+:claim31 :evidence "Choosing to play with friends opens up a lot of freedom by giving control of the other characters to players" .
+:article1 :claims :claim32 .
+:claim32 a :Observation .
+:claim32 :about :co_op .
+:claim32 :aspect :join_requirement .
+:claim32 :evidence "users will need to come together and start a new game with the host in order to choose a non-custom character" .
+:article1 :claims :claim33 .
+:claim33 a :Observation .
+:claim33 :about :co_op .
+:claim33 :aspect :late_join_behavior .
+:claim33 :evidence "If they join after the game has started, they will be forced to create a custom character" .
+:article1 :claims :claim34 .
+:claim34 a :Observation .
+:claim34 :about :co_op .
+:claim34 :aspect :progression_catch_up .
+:claim34 :evidence "they'll be granted levels in order to catch up to the host" .
+:article1 :claims :claim35 .
+:claim35 a :Critique .
+:claim35 :about :co_op .
+:claim35 :aspect :save_structure .
+:claim35 :sentiment :negative .
+:claim35 :evidence "The game is also tied to the host's save file" .
+:article1 :claims :claim36 .
+:claim36 a :Critique .
+:claim36 :about :co_op .
+:claim36 :aspect :reading_pace_mismatch .
+:claim36 :sentiment :negative .
+:claim36 :evidence "if everyone's reading speeds vary too much, someone will eventually get impatient" .
+:article1 :claims :claim37 .
+:claim37 a :Praise .
+:claim37 :about :co_op .
+:claim37 :aspect :burden_sharing .
+:claim37 :sentiment :positive .
+:claim37 :evidence "co-op play does alleviate some of the burdens in a way that feels freeing" .
+:article1 :claims :claim38 .
+:claim38 a :Praise .
+:claim38 :about :solo_experience .
+:claim38 :aspect :identity .
+:claim38 :sentiment :positive .
+:claim38 :evidence "the solo experience is special in its own way" .
+:article1 :claims :claim39 .
+:claim39 a :Observation .
+:claim39 :about :custom_character_creator .
+:claim39 :aspect :breadth .
+:claim39 :evidence "There is a plethora of hair, makeup, and race-specific aspects to tweak" .
+:article1 :claims :claim40 .
+:claim40 a :Observation .
+:claim40 :about :Baldur_s_Gate_3 .
+:claim40 :aspect :race_options .
+:claim40 :evidence "There are 11 base races to choose from" .
+:article1 :claims :claim41 .
+:claim41 a :Observation .
+:claim41 :about :Baldur_s_Gate_3 .
+:claim41 :aspect :class_options .
+:claim41 :evidence "the 12 different classes" .
+:article1 :claims :claim42 .
+:claim42 a :Observation .
+:claim42 :about :Baldur_s_Gate_3 .
+:claim42 :aspect :background_options .
+:claim42 :evidence "the 11 character backgrounds to choose between" .
+:article1 :claims :claim43 .
+:claim43 a :Observation .
+:claim43 :about :Paladin_subclasses .
+:claim43 :aspect :gameplay_effect .
+:claim43 :evidence "Paladin subclasses ... will change how players approach certain situations due to the nature of their character's religion" .
+:article1 :claims :claim44 .
+:claim44 a :Praise .
+:claim44 :about :character_building .
+:claim44 :aspect :depth .
+:claim44 :sentiment :positive .
+:claim44 :evidence "the various play styles that can occur from having deep knowledge is profound" .
+:article1 :claims :claim45 .
+:claim45 a :Critique .
+:claim45 :about :character_building .
+:claim45 :aspect :new_player_onboarding .
+:claim45 :sentiment :negative .
+:claim45 :evidence "It's a lot to take in if it's a player's first time experiencing D&D stats" .
+:article1 :claims :claim46 .
+:claim46 a :Observation .
+:claim46 :about :Baldur_s_Gate_3_setting .
+:claim46 :aspect :timeline .
+:claim46 :evidence "a world set over a century from the events in Baldur's Gate 2: Shadows of Amn" .
+:article1 :claims :claim47 .
+:claim47 a :Observation .
+:claim47 :about :opening_premise .
+:claim47 :aspect :player_awakening .
+:claim47 :evidence "Players awaken onboard a Mindflayer's ship" .
+:article1 :claims :claim48 .
+:claim48 a :Observation .
+:claim48 :about :Mindflayer_ship .
+:claim48 :aspect :appearance .
+:claim48 :evidence "a tentacled and squishy flying vessel" .
+:article1 :claims :claim49 .
+:claim49 a :Observation .
+:claim49 :about :Mindflayer_ship .
+:claim49 :aspect :abduction_behavior .
+:claim49 :evidence "seen disappearing people outside with a touch, then reappearing those people inside organic pods to be used for experimentation" .
+:article1 :claims :claim50 .
+:claim50 a :Praise .
+:claim50 :about :full_release_content .
+:claim50 :aspect :quality_compared_to_early_access .
+:claim50 :sentiment :positive .
+:claim50 :evidence "the new content feels mostly better and more thought out than the early access build's limited adventure" .
+:article1 :claims :claim51 .
+:claim51 a :Critique .
+:claim51 :about :main_storyline .
+:claim51 :aspect :excitement .
+:claim51 :sentiment :negative .
+:claim51 :evidence "some detractors will more than likely find the main storyline lacks the same level of excitement as previous efforts" .
+:article1 :claims :claim52 .
+:claim52 a :Praise .
+:claim52 :about :side_quests .
+:claim52 :aspect :variety_and_scale .
+:claim52 :sentiment :positive .
+:claim52 :evidence "the game makes up for campaign shortcomings in its variety and sheer magnitude of side quests" .
+:article1 :claims :claim53 .
+:claim53 a :Observation .
+:claim53 :about :game_world .
+:claim53 :aspect :content_density .
+:claim53 :evidence "There is so much to do in every area that it's easy to get sidetracked away from the main storyline" .
+:article1 :claims :claim54 .
+:claim54 a :Critique .
+:claim54 :about :Baldur_s_Gate_3 .
+:claim54 :aspect :choice_overload .
+:claim54 :sentiment :negative .
+:claim54 :evidence "the choice overload can occasionally be a headache for players" .
+:article1 :claims :claim55 .
+:claim55 a :Observation .
+:claim55 :about :player_morality .
+:claim55 :aspect :flexibility .
+:claim55 :evidence "the option to be good or bad in almost every situation opens up so many varied ways of playing" .
+:article1 :claims :claim56 .
+:claim56 a :Critique .
+:claim56 :about :dialogue_scenes .
+:claim56 :aspect :flow_disruption .
+:claim56 :sentiment :negative .
+:claim56 :evidence "always having to load into a dialogue scene ... can feel jarring" .
+:article1 :claims :claim57 .
+:claim57 a :Critique .
+:claim57 :about :character_leveling .
+:claim57 :aspect :stability .
+:claim57 :sentiment :negative .
+:claim57 :evidence "There were also a few crashing issues when leveling characters" .
+:article1 :claims :claim58 .
+:claim58 a :Observation .
+:claim58 :about :loot_highlight_key .
+:claim58 :aspect :importance .
+:claim58 :evidence "it is so essential when searching for little things that players might as well tape it down" .
+:article1 :claims :claim59 .
+:claim59 a :Observation .
+:claim59 :about :turn_based_combat .
+:claim59 :aspect :possible_reception .
+:claim59 :evidence "Others will dislike the turn-based combat, or find it too slow or plodding" .
+:article1 :claims :claim60 .
+:claim60 a :Observation .
+:claim60 :about :Baldur_s_Gate_games .
+:claim60 :aspect :combat_identity .
+:claim60 :evidence "Baldur's Gate games have always been about making deliberate choices" .
+:article1 :claims :claim61 .
+:claim61 a :Critique .
+:claim61 :about :action_game_conversion .
+:claim61 :aspect :fit .
+:claim61 :sentiment :negative .
+:claim61 :comparedTo :Dark_Souls .
+:claim61 :evidence "turning the game into an action romp like Dark Souls would be too drastic of a fundamental change" .
+:article1 :claims :claim62 .
+:claim62 a :Praise .
+:claim62 :about :camera_options .
+:claim62 :aspect :variety .
+:claim62 :sentiment :positive .
+:claim62 :evidence "BG3 does allow for more camera options, swooping low like an action game or raising high overhead to give a more tactical view" .
+:article1 :claims :claim63 .
+:claim63 a :Critique .
+:claim63 :about :camera_swiveling .
+:claim63 :aspect :targeting .
+:claim63 :sentiment :negative .
+:claim63 :evidence "the camera swiveling can induce some targeting issues when going through doors" .
+:article1 :claims :claim64 .
+:claim64 a :Praise .
+:claim64 :about :Baldur_s_Gate_3 .
+:claim64 :aspect :overall_quality .
+:claim64 :sentiment :positive .
+:claim64 :evidence "Baldur's Gate 3 is something special" .
+:article1 :claims :claim65 .
+:claim65 a :MixedEvaluation .
+:claim65 :about :Baldur_s_Gate_3 .
+:claim65 :aspect :complexity .
+:claim65 :sentiment :mixed .
+:claim65 :evidence "Its complexity is intimidating, but sticking with it and learning has such a high reward threshold" .
+:article1 :claims :claim66 .
+:claim66 a :Praise .
+:claim66 :about :Baldur_s_Gate_3 .
+:claim66 :aspect :tone .
+:claim66 :sentiment :positive .
+:claim66 :evidence "It has heart, it has style" .
+:article1 :claims :claim67 .
+:claim67 a :Praise .
+:claim67 :about :Baldur_s_Gate_3 .
+:claim67 :aspect :size .
+:claim67 :sentiment :positive .
+:claim67 :evidence "The mind-blowing size of the game itself and everything contained within" .
+:article1 :claims :claim68 .
+:claim68 a :Praise .
+:claim68 :about :Larian_Studios .
+:claim68 :aspect :craftsmanship .
+:claim68 :sentiment :positive .
+:claim68 :evidence "a testament to Larian Studios' dedication to its craft" .
+:article1 :claims :claim69 .
+:claim69 a :Praise .
+:claim69 :about :Dungeons_Dragons_adaptation .
+:claim69 :aspect :execution .
+:claim69 :sentiment :positive .
+:claim69 :evidence "The blend of the various Dungeon & Dragons systems into the game is almost flawless in its execution" .
+:article1 :claims :claim70 .
+:claim70 a :Praise .
+:claim70 :about :Baldur_s_Gate_3 .
+:claim70 :aspect :fun .
+:claim70 :sentiment :positive .
+:claim70 :evidence "High quality and astoundingly fun" .
+:article1 :claims :claim71 .
+:claim71 a :Praise .
+:claim71 :about :Baldur_s_Gate_3 .
+:claim71 :aspect :legacy_potential .
+:claim71 :sentiment :positive .
+:claim71 :evidence "may just become the kind of game that old and new fans can agree is something extraordinary" .

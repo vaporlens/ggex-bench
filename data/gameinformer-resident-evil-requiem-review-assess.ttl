@@ -1,0 +1,314 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+# ==========================================
+# LAYER 1: DIRECT FACTUAL TRIPLES (100% UNMODIFIED)
+# ==========================================
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf ent:Resident_Evil_Requiem .
+ent:article1 pred:reviewer ent:Wesley_LeBlanc .
+ent:article1 pred:publicationDate "2026-02-25" .
+ent:article1 pred:publicationTime "09:00 AM" .
+
+ent:Resident_Evil_Requiem a ent:SurvivalHorrorGame .
+ent:Resident_Evil_Requiem a ent:ActionGame .
+ent:Resident_Evil_Requiem pred:partOfSeries ent:Resident_Evil .
+ent:Resident_Evil_Requiem pred:developer ent:Capcom .
+ent:Resident_Evil_Requiem pred:hasProtagonist ent:Grace_Ashcroft .
+ent:Resident_Evil_Requiem pred:hasProtagonist <https://game-kg.local/entity/Leon_S._Kennedy> .
+ent:Resident_Evil_Requiem pred:hasPlayableCharacter ent:Grace_Ashcroft .
+ent:Resident_Evil_Requiem pred:hasPlayableCharacter <https://game-kg.local/entity/Leon_S._Kennedy> .
+ent:Resident_Evil_Requiem pred:hasLocation ent:Rhodes_Hill_Care_Center .
+ent:Resident_Evil_Requiem pred:hasLocation ent:hotel .
+ent:Resident_Evil_Requiem pred:hasLocation ent:sterile-white_labs .
+ent:Resident_Evil_Requiem pred:hasLocation ent:Raccoon_City .
+ent:Resident_Evil_Requiem pred:hasLocation ent:surrounding_mountains .
+ent:Resident_Evil_Requiem pred:hasLocation <https://game-kg.local/entity/Grace's_office> .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:zombies .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:undead .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:rotting_corpses .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:undead_hulking_chef .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:pustulating_walking_blister .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:gigantic_woman .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:mortar-firing_zombies .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:mutated_nemesis .
+ent:Resident_Evil_Requiem pred:hasEnemyType ent:returning_foes .
+ent:Resident_Evil_Requiem pred:hasSystem ent:first-person_gameplay .
+ent:Resident_Evil_Requiem pred:hasSystem ent:third-person_gameplay .
+ent:Resident_Evil_Requiem pred:hasSystem ent:crafting_menu .
+ent:Resident_Evil_Requiem pred:hasSystem ent:post-game_rewards .
+ent:Resident_Evil_Requiem pred:hasSystem ent:unlockables .
+ent:Resident_Evil_Requiem pred:hasSystem ent:memory-retaining_virus .
+ent:Resident_Evil_Requiem pred:hasActivity ent:roundhouse-kicking_zombies .
+ent:Resident_Evil_Requiem pred:hasActivity ent:motorcycle_chases .
+ent:Resident_Evil_Requiem pred:hasActivity ent:solving_puzzles .
+ent:Resident_Evil_Requiem pred:hasActivity ent:search-action_gauntlets .
+ent:Resident_Evil_Requiem pred:hasActivity ent:scavenger_hunt_for_detonator_parts .
+ent:Resident_Evil_Requiem pred:hasActivity ent:sneaking_around_zombies .
+ent:Resident_Evil_Requiem pred:hasActivity ent:fighting_hordes .
+ent:Resident_Evil_Requiem pred:hasActivity ent:chainsaw_combat .
+ent:Resident_Evil_Requiem pred:hasActivity ent:resource_mixing .
+ent:Resident_Evil_Requiem pred:hasActivity ent:route_optimization .
+ent:Resident_Evil_Requiem pred:hasActivity ent:maze_mastery .
+ent:Resident_Evil_Requiem pred:hasItem ent:Requiem_pistol .
+ent:Resident_Evil_Requiem pred:hasItem ent:chainsaw .
+ent:Resident_Evil_Requiem pred:hasItem ent:green_herbs .
+ent:Resident_Evil_Requiem pred:hasItem ent:detonator_parts .
+ent:Resident_Evil_Requiem pred:hasItem ent:sparkling_gems .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:hatchet .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:machine_gun .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:scalpel .
+ent:Resident_Evil_Requiem pred:hasWeapon ent:machete-sized_kitchen_knife .
+ent:Resident_Evil_Requiem pred:hasGameplayType ent:claustrophobic_horror .
+ent:Resident_Evil_Requiem pred:hasGameplayType ent:bombastic_action .
+ent:Resident_Evil_Requiem pred:hasTone ent:goofy .
+ent:Resident_Evil_Requiem pred:hasTone ent:schlocky .
+ent:Resident_Evil_Requiem pred:hasTone ent:excessive .
+ent:Resident_Evil_Requiem pred:hasTone ent:sentimental .
+ent:Resident_Evil_Requiem pred:hasTone ent:corny_sincerity .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:crisscrossed_history .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:dormant_secrets .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:Raccoon_City_chronicles .
+ent:Resident_Evil_Requiem pred:hasNarrativeElement ent:unknown_string-puller .
+ent:Resident_Evil_Requiem pred:harmonizes ent:disparate_parts_of_Resident_Evil_past .
+ent:Resident_Evil_Requiem pred:favoriteOf ent:Wesley_LeBlanc .
+
+ent:Capcom a ent:Company .
+ent:Capcom pred:developerOf ent:Resident_Evil_Requiem .
+ent:Capcom pred:creatorOf ent:Resident_Evil .
+
+ent:Resident_Evil a ent:GameSeries .
+ent:Resident_Evil pred:hasSeriesTrait ent:corny_sincerity .
+ent:Resident_Evil pred:hasSeriesTrait ent:horror .
+ent:Resident_Evil pred:hasSeriesTrait ent:action .
+ent:Resident_Evil pred:hasSeriesTrait ent:characters .
+ent:Resident_Evil pred:hasSeriesTrait ent:ridiculous_lore .
+ent:Resident_Evil pred:seriesAgeYears "30" .
+
+ent:Grace_Ashcroft a ent:Character .
+ent:Grace_Ashcroft pred:worksFor ent:FBI .
+ent:Grace_Ashcroft pred:daughterOf ent:mother .
+ent:Grace_Ashcroft pred:tracksCase ent:murder_case .
+ent:Grace_Ashcroft pred:returnsTo ent:Rhodes_Hill_Care_Center .
+ent:Grace_Ashcroft pred:witnessedDeathAt ent:hotel .
+ent:Grace_Ashcroft pred:travelsTo ent:Raccoon_City .
+ent:Grace_Ashcroft pred:fightsEnemyType ent:true_evil .
+ent:Grace_Ashcroft pred:fightsEnemyType ent:rotting_corpses .
+ent:Grace_Ashcroft pred:hasPerspective ent:first-person_gameplay .
+ent:Grace_Ashcroft pred:hasGoal ent:save_a_girl .
+ent:Grace_Ashcroft pred:hasGoal ent:survive .
+ent:Grace_Ashcroft pred:hasGoal ent:unknown_escape .
+ent:Grace_Ashcroft pred:experiences ent:atrocity .
+ent:Grace_Ashcroft pred:experiences ent:agony .
+ent:Grace_Ashcroft pred:experiences ent:heart .
+
+ent:mother a ent:Character .
+ent:mother pred:murderedFor ent:mysterious_significant_reasons .
+
+<https://game-kg.local/entity/Leon_S._Kennedy> a ent:Character .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasCondition ent:illness .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasGoal ent:find_a_cure .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasGoal ent:complete_mission .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:encountersThreat ent:returning_foes .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasPerspective ent:third-person_gameplay .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:usesMove ent:roundhouse_kick .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:one-liners .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:ditzy_drive .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:sculpted_jaw .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:hasTrait ent:perfect_hair .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:associatedWith ent:extravagant_set_pieces .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:associatedWith ent:motorcycle_chases .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:associatedWith ent:monstrous_boss_fights .
+<https://game-kg.local/entity/Leon_S._Kennedy> pred:viewsGraceAdventureAs ent:just_another_day_at_work .
+
+ent:Raccoon_City a ent:GameLocation .
+ent:Raccoon_City pred:affectedBy ent:memory-retaining_virus .
+ent:Raccoon_City pred:affectedBy ent:nuclear_fallout .
+ent:Raccoon_City pred:hasSurroundingArea ent:surrounding_mountains .
+ent:Raccoon_City pred:hasDormantSecrets ent:dormant_secrets .
+
+ent:Rhodes_Hill_Care_Center a ent:Location .
+ent:Rhodes_Hill_Care_Center pred:sameAs ent:hotel .
+ent:Rhodes_Hill_Care_Center pred:contains ent:hallways .
+
+ent:hotel a ent:Location .
+ent:hotel pred:sameAs ent:Rhodes_Hill_Care_Center .
+
+ent:sterile-white_labs a ent:Location .
+
+<https://game-kg.local/entity/Grace's_office> a ent:Location .
+<https://game-kg.local/entity/Grace's_office> pred:contains ent:office_computer .
+
+ent:memory-retaining_virus a ent:Virus .
+ent:memory-retaining_virus pred:affects ent:Raccoon_City .
+ent:memory-retaining_virus pred:affects ent:surrounding_mountains .
+ent:memory-retaining_virus pred:causesVictimsToRetain ent:memories .
+ent:memory-retaining_virus pred:creates ent:zombies .
+ent:memory-retaining_virus pred:plaguedDuration "nearly three decades" .
+
+ent:zombies a ent:EnemyType .
+ent:zombies pred:retain ent:memories .
+ent:zombies pred:canTransformInto ent:reborn_festering_amalgamations .
+ent:zombies pred:canBe ent:zombie_soldiers .
+ent:zombies pred:canBe ent:zombie_doctors .
+ent:zombies pred:canBe ent:zombie_police_chief .
+ent:zombies pred:canBe ent:custodial_zombies .
+
+ent:undead a ent:EnemyType .
+
+ent:rotting_corpses a ent:EnemyType .
+
+ent:undead_hulking_chef a ent:EnemyType .
+ent:undead_hulking_chef pred:usesWeapon ent:machete-sized_kitchen_knife .
+
+ent:pustulating_walking_blister a ent:EnemyType .
+ent:pustulating_walking_blister pred:explodesInto ent:fountain_of_blood .
+ent:pustulating_walking_blister pred:killedBy ent:hatchet .
+
+ent:gigantic_woman a ent:EnemyType .
+ent:gigantic_woman pred:hasEyesComparedTo ent:disgusting_boba .
+ent:gigantic_woman pred:behavior ent:relentless_searching .
+
+ent:mortar-firing_zombies a ent:EnemyType .
+ent:mortar-firing_zombies pred:usesWeapon ent:mortars .
+
+ent:mutated_nemesis a ent:EnemyType .
+ent:mutated_nemesis pred:manifestationOf <https://game-kg.local/entity/man's_hubris> .
+
+ent:zombie_soldiers a ent:ZombieSubtype .
+ent:zombie_soldiers pred:usesWeapon ent:machine_gun .
+ent:zombie_soldiers pred:hasGoal ent:complete_mission .
+
+ent:zombie_doctors a ent:ZombieSubtype .
+ent:zombie_doctors pred:usesWeapon ent:scalpel .
+
+ent:zombie_police_chief a ent:ZombieSubtype .
+ent:zombie_police_chief pred:hasGoal ent:find_a_donut .
+
+ent:custodial_zombies a ent:ZombieSubtype .
+ent:custodial_zombies pred:hasGoal ent:turn_off_lights .
+ent:custodial_zombies pred:notInterestedIn ent:killing_player .
+
+ent:Requiem_pistol a ent:Weapon .
+ent:Requiem_pistol pred:hasQuality ent:laughably_large .
+ent:Requiem_pistol pred:usedToKill ent:mutated_nemesis .
+
+ent:chainsaw a ent:Weapon .
+ent:chainsaw pred:hauntedReviewerFor "years" .
+
+ent:hatchet a ent:Weapon .
+
+ent:machine_gun a ent:Weapon .
+
+ent:scalpel a ent:Weapon .
+
+ent:machete-sized_kitchen_knife a ent:Weapon .
+
+ent:green_herbs a ent:Item .
+ent:green_herbs pred:usedIn ent:crafting_menu .
+
+ent:three_green_herbs pred:produces ent:full-health_recovery_item .
+
+ent:detonator_parts a ent:Item .
+
+ent:sparkling_gems a ent:Item .
+
+ent:post-game_rewards a ent:System .
+
+ent:unlockables a ent:System .
+
+ent:first_playthrough a ent:Playthrough .
+
+ent:post-game_rewards pred:remainAfter ent:first_playthrough .
+
+ent:unlockables pred:remainAfter ent:first_playthrough .
+
+ent:route_optimization a ent:ReplayabilityActivity .
+ent:route_optimization pred:goal ent:cleaner_faster_completion_time .
+
+ent:maze_mastery a ent:ReplayabilityActivity .
+
+ent:Grace_and_Leon_back-and-forth a ent:NarrativeStructure .
+
+ent:returning_encounters a ent:FanServiceElement .
+ent:returning_encounters pred:elevatedBeyond ent:fan_service .
+
+ent:series_callbacks a ent:FanServiceElement .
+ent:series_callbacks pred:tease ent:Grace_Ashcroft_future_story .
+
+
+# ==========================================
+# LAYER 2: CONSOLIDATED FACET ASSESSMENTS
+# ==========================================
+
+# Game-to-Assessment Connections
+ent:Resident_Evil_Requiem pred:hasAssessment ent:Resident_Evil_Requiem_OverallAssessment ;
+    pred:hasAssessment ent:Resident_Evil_Requiem_WorldPresentationAssessment ;
+    pred:hasAssessment ent:Resident_Evil_Requiem_NarrativeCharacterAssessment ;
+    pred:hasAssessment ent:Resident_Evil_Requiem_CombatAssessment ;
+    pred:hasAssessment ent:Resident_Evil_Requiem_SystemsOnboardingAssessment ;
+    pred:hasAssessment ent:Resident_Evil_Requiem_ActivitiesProgressionAssessment ;
+    pred:hasAssessment ent:Resident_Evil_Requiem_PerformanceAssessment ;
+    pred:hasAssessment ent:Resident_Evil_Requiem_RecommendationAssessment .
+
+# 1. Overall Experience
+ent:Resident_Evil_Requiem_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:fantastic, ent:masterclass_in_refinement, ent:tour_de_force_of_gameplay, ent:series_finest, ent:favorite_resident_evil, ent:perfect_refined_melody, ent:harmonizing_disparate_parts ;
+    pred:mixedQuality ent:familiarity_to_a_fault, ent:goofy_schlocky_excessive_tone ;
+    pred:comparedTo ent:Resident_Evil ;
+    pred:summary "Resident Evil Requiem represents the series at its absolute finest, acting as a masterclass in refinement and a tour de force of gameplay that builds on 30 years of lessons. While familiar sometimes to a fault and goofy, schlocky, and excessive in tone, it is a fantastic and revelatory experience, establishing itself as the reviewer's favorite Resident Evil game." .
+
+# 2. World and Presentation
+ent:Resident_Evil_Requiem_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:labyrinthian_playgrounds, ent:scares_and_tension, ent:claustrophobic_horror_atmosphere ;
+    pred:summary "The game provides the perfect setting for survival horror with its labyrinthian playgrounds, including the Rhodes Hill Care Center hotel, sterile-white labs, and Raccoon City itself. The presentation beautifully delivers claustrophobic horror and intense tension, enhanced by immersive details like the first-person shakiness of Grace's hands, making it a new pinnacle of survival-horror world design." .
+
+# 3. Narrative and Characters
+ent:Resident_Evil_Requiem_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:corny_sincerity, ent:sentimental_humanity, ent:dreadful_march_of_atrocity_agony_and_heart, ent:masterfully_woven_narrative, ent:elevated_encounters ;
+    pred:observation ent:Grace_Ashcroft_backstory, ent:Leon_S._Kennedy_illness, ent:shared_goal_to_save_girl, ent:memory-retaining_virus_twist, ent:returning_foes_callbacks, ent:Grace_and_Leon_back-and-forth_structure, ent:Raccoon_City_chronicles_repose ;
+    pred:summary "The story masterfully weaves together two distinct character paths. Grace's journey is a dreadful, high-stakes march of agony and heart to save a young girl, while Leon's path brings sentimental humanity, ditzy drive, and comedic one-liners. This dual structure prevents horror fatigue, and the narrative is elevated by an ingenious viral twist where infected enemies retain their memories and personalities, breathing new life into the series' lore." .
+
+# 4. Combat
+ent:Resident_Evil_Requiem_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:first-person_gameplay, ent:third-person_gameplay, ent:roundhouse-kicking_zombies, ent:chainsaw_combat, ent:hatchet_attacks, ent:Requiem_pistol, ent:machete-sized_kitchen_knife, ent:machine_gun, ent:scalpel ;
+    pred:positive ent:exhilarating_combat, ent:satisfying_chainsaw_combat, ent:visceral_third-person_combat, ent:new_thrills_of_adrenaline_and_terror ;
+    pred:summary "Combat is exceptionally satisfying and exhilarating, shifting between Grace's tense, claustrophobic first-person gameplay and Leon's bombastic third-person action. Players can engage in visceral moves like roundhouse-kicking zombies, plunging a hatchet into enemies, slicing through hordes with a legendary chainsaw, and utilizing the laughably large Requiem pistol to defeat massive mutated bosses." .
+
+# 5. Systems and Onboarding
+ent:Resident_Evil_Requiem_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:crafting_menu, ent:resource_mixing, ent:green_herbs_system ;
+    pred:positive ent:satisfying_crafting, ent:familiar_crafting_mechanics ;
+    pred:summary "The crafting system is highly intuitive and rewarding, blending the comfort of classic series formulas—such as mixing three green herbs to create a full health recovery item—with exciting new combinations. The crafting menu serves as an engaging puzzle where players experiment with mixing resources to discover new items and thrills of adrenaline." .
+
+# 6. Activities, Progression, and Quest Design
+ent:Resident_Evil_Requiem_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:positive ;
+    pred:feature ent:solving_puzzles, ent:search-action_gauntlets, ent:scavenger_hunt_for_detonator_parts, ent:sneaking_around_zombies, ent:motorcycle_chases, ent:post-game_rewards, ent:unlockables, ent:route_optimization, ent:maze_mastery ;
+    pred:positive ent:engaging_puzzles, ent:exhilarating_activities, ent:excellent_replayability_rewards, ent:compelling_routing ;
+    pred:summary "Progression is characterized by classic, satisfying search-action gauntlets, scavenger hunts for key items (like detonator parts), physics-defying motorcycle chases, and absurd puzzles involving sparkling gems. The game is packed with post-game rewards and unlockables that offer incredible replayability, encouraging activities like route optimization and maze mastery for faster completion times." .
+
+# 7. Technical Performance
+ent:Resident_Evil_Requiem_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:summary "The game is described as a masterclass in refinement. While specific technical platforms and performance metrics are not explicitly discussed in the review, no performance issues or bugs are noted, reflecting a highly polished and stable experience." .
+
+# 8. Recommendation
+ent:Resident_Evil_Requiem_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor ent:survival-horror_fans, ent:Resident_Evil_fans, ent:speedrunners, ent:replayability_enthusiasts ;
+    pred:summary "Highly recommended for survival-horror fans seeking genuine tension and scares, longtime Resident Evil series fans who will appreciate the clever callbacks, fan service, and deep lore, as well as completionists and speedrunners eager to master its mazes and optimize post-game routes." .

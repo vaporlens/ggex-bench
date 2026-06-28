@@ -1,0 +1,243 @@
+@prefix ent: <https://game-kg.local/entity/>.
+@prefix pred: <https://game-kg.local/predicate/>.
+
+ent:article1 a ent:Review .
+ent:article1 pred:reviewOf <https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> .
+ent:article1 pred:reviewer ent:Carrie_Lambertsen .
+ent:article1 pred:publishedDate "2026-04-27" .
+ent:article1 pred:publishedTime "1:00 PM EDT" .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> a ent:CozyGame .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> a ent:AdventureGame .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:basedOn <https://game-kg.local/entity/Tove_Jansson's_Swedish_fairy_tales> .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:releaseDate "2026-04-27" .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:platform ent:Steam .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:platform ent:Nintendo_Switch .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:platform ent:Nintendo_Switch_2 .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasProtagonist ent:Moomintroll .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasPlayableCharacter ent:Moomintroll .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasCharacter ent:Moominmamma .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasCharacter ent:Moominpappa .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasSetting ent:winter_wonderland .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasSeason ent:winter .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTheme ent:warmth .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTheme ent:friendship .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTheme ent:self-confidence .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTheme ent:death .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTone ent:wholesome .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTone ent:relaxing .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTone ent:silly .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasHumorStyle ent:snarky_humor .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasActivity ent:puzzles .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasActivity ent:fetch_quests .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasActivity ent:environmental_puzzles .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasActivity ent:digging_through_snow .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasActivity ent:hide_and_seek .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasQuest ent:Great_Winter_Bonfire_quest .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasQuest ent:help_friends_quests .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasQuest <https://game-kg.local/entity/Moominmamma's_broken_vase_quest> .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasSystem ent:tool_upgrades .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasSystem ent:point_of_no_return_warning .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTool ent:gloves .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTool ent:shovel .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTool ent:axe .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasTool ent:matches .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasItem ent:whetstone .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasItem ent:oil .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasObject ent:furnace .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasObject <https://game-kg.local/entity/Moominmamma's_broken_vase> .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasObject ent:vase_pieces .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasGoal ent:bring_back_spring .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasGoal ent:help_friends .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasGoal ent:build_the_Great_Winter_Bonfire .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:canBeCompletedIn ent:couple_of_days .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:comparedTo ent:A_Short_Hike .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:comparedTo <https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley> .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:spiritualSuccessorTo <https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley> .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:notASequelTo <https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley> .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:playedVersion ent:Nintendo_Switch_version .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:playedOn ent:Nintendo_Switch_2 .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasIssue ent:small_glitches .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasIssue ent:minor_graphical_issues .
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:priorMoominKnowledgeRequired "false" .
+<https://game-kg.local/entity/Tove_Jansson's_Swedish_fairy_tales> a ent:SourceMaterial .
+ent:Tove_Jansson a ent:Person .
+ent:Tove_Jansson pred:creatorOf <https://game-kg.local/entity/Tove_Jansson's_Swedish_fairy_tales> .
+ent:Moomins a ent:CharacterGroup .
+ent:Moomins pred:appearedIn ent:previous_games .
+ent:Moomins pred:appearedIn ent:books .
+ent:Moomins pred:appearedIn ent:comics .
+ent:Moomins pred:appearedIn ent:TV_series .
+ent:Moomins pred:appearedIn ent:animated_films .
+ent:Moomins pred:typicallyDo ent:hibernation .
+ent:Steam a ent:Platform .
+ent:Nintendo_Switch a ent:Platform .
+ent:Nintendo_Switch_2 a ent:Platform .
+ent:Moomintroll a ent:Character .
+ent:Moomintroll pred:species ent:troll .
+ent:Moomintroll pred:possibleAgeCategory ent:child .
+ent:Moomintroll pred:possibleAgeCategory ent:teen .
+ent:Moomintroll pred:childOf ent:Moominmamma .
+ent:Moomintroll pred:childOf ent:Moominpappa .
+ent:Moomintroll pred:hasTrait ent:hatred_for_winter .
+ent:Moomintroll pred:wakesDuring ent:winter .
+ent:Moomintroll pred:cannotReturnTo ent:hibernation .
+ent:Moomintroll pred:investigates ent:sound_in_the_house .
+ent:Moomintroll pred:investigates ent:furnace_outage .
+ent:Moominmamma a ent:Character .
+ent:Moominmamma pred:parentOf ent:Moomintroll .
+ent:Moominmamma pred:preparesFor ent:hibernation .
+ent:Moominmamma pred:stateInOpening ent:asleep .
+ent:Moominpappa a ent:Character .
+ent:Moominpappa pred:parentOf ent:Moomintroll .
+ent:Moominpappa pred:preparesFor ent:hibernation .
+ent:Moominpappa pred:stateInOpening ent:asleep .
+ent:hibernation pred:duration ent:months-long_slumber .
+ent:Moomin_house pred:preparedFor ent:hibernation .
+ent:Moomin_house pred:hasObject ent:furnace .
+ent:winter pred:hasQuality ent:harsh .
+ent:winter pred:canBring ent:joy .
+ent:spring pred:blockedUntil ent:Great_Winter_Bonfire .
+ent:Great_Winter_Bonfire_quest a ent:MainQuest .
+ent:Great_Winter_Bonfire_quest pred:goal ent:build_the_Great_Winter_Bonfire .
+ent:Great_Winter_Bonfire a ent:Ritual .
+ent:Great_Winter_Bonfire pred:requiredFor ent:spring .
+ent:Great_Winter_Bonfire pred:usuallyCompletedBy ent:unknown_usual_task-doers .
+ent:unknown_usual_task-doers pred:status ent:something_happened .
+ent:help_friends_quests a ent:QuestGroup .
+ent:help_friends_quests pred:objective ent:help_friends .
+<https://game-kg.local/entity/Moominmamma's_broken_vase_quest> a ent:OptionalQuest .
+<https://game-kg.local/entity/Moominmamma's_broken_vase_quest> pred:objective ent:collect_vase_pieces .
+<https://game-kg.local/entity/Moominmamma's_broken_vase> pred:state ent:broken .
+ent:vase_pieces pred:scatteredAcross ent:land .
+ent:hide_and_seek a ent:Quest .
+ent:hide_and_seek pred:hasQuality ent:needlessly_drawn_out .
+ent:NPC_dialogue a ent:Dialogue .
+ent:NPC_dialogue pred:between ent:NPCs .
+ent:NPC_dialogue pred:hasQuality ent:ridiculous .
+ent:NPC_dialogue pred:reveals ent:varied_personalities .
+ent:NPCs a ent:CharacterGroup .
+ent:NPCs pred:have ent:varied_personalities .
+ent:gloves a ent:Tool .
+ent:gloves pred:theme ent:winter .
+ent:gloves pred:allows ent:making_perfect_snowballs .
+ent:perfect_snowballs pred:usedFor ent:knocking_down_icicles .
+ent:shovel a ent:Tool .
+ent:shovel pred:theme ent:winter .
+ent:shovel pred:usedFor ent:digging_through_deep_snow_piles .
+ent:axe a ent:Tool .
+ent:axe pred:theme ent:winter .
+ent:axe pred:usedFor ent:cutting_logs .
+ent:axe pred:upgradedBy ent:whetstone .
+ent:whetstone a ent:UpgradeItem .
+ent:whetstone pred:allows ent:cutting_ice .
+ent:matches a ent:Tool .
+ent:matches pred:theme ent:winter .
+ent:matches pred:upgradedBy ent:oil .
+ent:oil a ent:UpgradeItem .
+ent:oil pred:extendsDurationOf ent:matches .
+ent:tool_upgrades a ent:System .
+ent:tool_upgrades pred:maxImprovementsPerTool "1" .
+ent:point_of_no_return_warning a ent:System .
+ent:point_of_no_return_warning pred:warnsBefore ent:story_point_of_no_return .
+ent:point_of_no_return_warning pred:asksWhetherToContinue ent:player .
+ent:point_of_no_return_warning pred:supports <https://game-kg.local/entity/100_percent_completion> .
+ent:A_Short_Hike a ent:CozyGame .
+ent:A_Short_Hike pred:releaseYear "2020" .
+ent:A_Short_Hike pred:hasQuality ent:relaxed_pace .
+ent:A_Short_Hike pred:hasActivity ent:exploration .
+ent:A_Short_Hike pred:hasTraversal ent:climb_up_the_mountainside .
+<https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley> a ent:Game .
+<https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley> pred:hasFans <https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley_fans> .
+ent:Carrie_Lambertsen a ent:Person .
+ent:Carrie_Lambertsen pred:playedAtSeason ent:spring .
+ent:Carrie_Lambertsen pred:weatherOutsideMinFahrenheit "40" .
+ent:Carrie_Lambertsen pred:weatherOutsideMaxFahrenheit "80" .
+ent:Carrie_Lambertsen pred:playedVersion ent:Nintendo_Switch_version .
+ent:Carrie_Lambertsen pred:playedOn ent:Nintendo_Switch_2 .
+ent:small_glitches a ent:Issue .
+ent:small_glitches pred:severity ent:minor .
+ent:small_glitches pred:possibleCause ent:playing_Switch_1_version_on_Switch_2 .
+ent:minor_graphical_issues a ent:Issue .
+ent:minor_graphical_issues pred:severity ent:minor .
+ent:Nintendo_Switch_version a ent:GameVersion .
+ent:Nintendo_Switch_version pred:platform ent:Nintendo_Switch .
+
+# Facet Assessments Link
+<https://game-kg.local/entity/Moomintroll%3A_Winter's_Warmth> pred:hasAssessment ent:Moomintroll_Winters_Warmth_OverallAssessment,
+    ent:Moomintroll_Winters_Warmth_WorldPresentationAssessment,
+    ent:Moomintroll_Winters_Warmth_NarrativeCharacterAssessment,
+    ent:Moomintroll_Winters_Warmth_CombatAssessment,
+    ent:Moomintroll_Winters_Warmth_SystemsOnboardingAssessment,
+    ent:Moomintroll_Winters_Warmth_ActivitiesProgressionAssessment,
+    ent:Moomintroll_Winters_Warmth_PerformanceAssessment,
+    ent:Moomintroll_Winters_Warmth_RecommendationAssessment .
+
+# 1. Overall Experience Assessment
+ent:Moomintroll_Winters_Warmth_OverallAssessment a ent:OverallAssessment ;
+    pred:category ent:overall_experience ;
+    pred:polarity ent:positive ;
+    pred:positive ent:cozy_winter_adventure, ent:relaxing_and_silly_narrative, ent:cute_puzzles_and_quests, ent:standalone_accessibility, ent:wholesome_story, ent:charming_hatred_for_winter, ent:snarky_humor, ent:charming_game ;
+    pred:negative ent:out_of_place_seasonal_timing, ent:difficult_early_story_start, ent:needlessly_drawn_out_quests, ent:minor_graphical_issues ;
+    pred:mixedQuality ent:basic_fetch_quests ;
+    pred:comparedTo ent:A_Short_Hike, <https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley> ;
+    pred:summary "Moomintroll: Winter's Warmth is a wonderfully cozy, charming, and wholesome winter adventure that stands entirely on its own. It offers a relaxing and silly narrative, cute puzzles, snarky humor, and a delightful protagonist. While it touches on the concept of death early on, features some basic fetch quests alongside creative ones, and had a slightly out-of-season spring release, it is an extremely heartwarming experience comparable in joy to A Short Hike." .
+
+# 2. World and Presentation Assessment
+ent:Moomintroll_Winters_Warmth_WorldPresentationAssessment a ent:PresentationAssessment ;
+    pred:category ent:world_and_presentation ;
+    pred:polarity ent:positive ;
+    pred:positive ent:winter_wonderland_setting, ent:seasonal_atmosphere, ent:atmospheric_duality, ent:charming_aesthetic ;
+    pred:negative ent:out_of_place_seasonal_timing ;
+    pred:summary "The game is set in a beautiful winter wonderland that perfectly captures the seasonal atmosphere, showcasing both the harshness of winter and the joy it can bring. Although playing during spring can feel slightly out of place, the setting remains highly immersive, making it an excellent cozy environment that would be even more impactful when played during the winter season." .
+
+# 3. Narrative and Characters Assessment
+ent:Moomintroll_Winters_Warmth_NarrativeCharacterAssessment a ent:NarrativeAssessment ;
+    pred:category ent:narrative_and_characters ;
+    pred:polarity ent:positive ;
+    pred:positive ent:relaxing_and_silly_narrative, ent:wholesome_story, ent:snarky_humor, ent:charming_protagonist, ent:Moomintroll_charming_hatred_for_winter, ent:wonderful_npc_dialogue, ent:ridiculous_discussions, ent:varied_character_personalities, ent:standalone_accessibility ;
+    pred:negative ent:difficult_early_story_start ;
+    pred:observation ent:based_on_tove_jansson_fairy_tales, ent:young_troll_protagonist, ent:Moomins_hibernate, ent:parents_remain_asleep, ent:spring_blocked_until_bonfire, ent:furnace_outage_investigation ;
+    pred:summary "The narrative is wholesome, relaxing, and silly, based on Tove Jansson's Swedish fairy tales and accessible to newcomers without prior Moomin knowledge. The dialogue between NPCs is a highlight, featuring ridiculous conversations that reveal varied personalities, while Moomintroll's charming hatred for winter adds great levity. However, the story touches on the concept of death very early on, which may be a jarring or difficult start for some players." .
+
+# 4. Combat Assessment
+ent:Moomintroll_Winters_Warmth_CombatAssessment a ent:GameplayAssessment ;
+    pred:category ent:combat ;
+    pred:polarity ent:positive ;
+    pred:feature ent:gloves, ent:shovel, ent:axe, ent:matches, ent:perfect_snowballs ;
+    pred:positive ent:peaceful_interaction, ent:satisfying_tool_use, ent:winter-themed_tools ;
+    pred:summary "Moomintroll: Winter's Warmth is a completely peaceful, non-violent experience with no traditional combat. Action is focused on exploring the winter wonderland and using a selection of winter-themed tools—such as gloves to throw snowballs at icicles, a shovel to clear snow, matches, and an axe—to solve environmental puzzles. These interactions are cozy, satisfying, and fit the game's wholesome tone perfectly." .
+
+# 5. Systems and Onboarding Assessment
+ent:Moomintroll_Winters_Warmth_SystemsOnboardingAssessment a ent:GameplayAssessment ;
+    pred:category ent:systems_and_onboarding ;
+    pred:polarity ent:positive ;
+    pred:feature ent:tool_upgrades, ent:point_of_no_return_warning ;
+    pred:positive ent:helpful_point_of_no_return_warning, ent:completion_friendly_systems, ent:simple_upgrade_paths ;
+    pred:summary "The gameplay systems are clear and player-friendly. Upgrading tools is straightforward and satisfying, with each tool allowing exactly one improvement (like using a whetstone to cut ice or oil to extend matches). A highly appreciated onboarding feature is the game's point of no return warning, which explicitly asks players if they want to proceed, offering excellent support for completionists aiming to 100% the game." .
+
+# 6. Activities Progression and Quest Design Assessment
+ent:Moomintroll_Winters_Warmth_ActivitiesProgressionAssessment a ent:GameplayAssessment ;
+    pred:category ent:activities_progression_and_quest_design ;
+    pred:polarity ent:mixed ;
+    pred:feature ent:environmental_puzzles, ent:fetch_quests, ent:hide_and_seek, ent:optional_quests, <https://game-kg.local/entity/Moominmamma's_broken_vase_quest>, ent:help_friends_quests ;
+    pred:positive ent:creative_quest_moments, ent:excellent_puzzle_variety, ent:natural_environmental_integration, ent:optional_side_quests ;
+    pred:negative ent:needlessly_drawn_out_quests, ent:frustrating_collectible_discoverability, ent:basic_fetch_quests ;
+    pred:summary "The game features a pleasing variety of well-crafted environmental puzzles that naturally integrate with the winter setting. However, the quest design is mixed: while some quests are creative (such as digging through snow to find children playing hide and seek), others are basic fetch quests. Progression is flexible since many side quests are optional, but a few quests feel needlessly drawn out, and finding scattered collectibles like Moominmamma's vase pieces can be frustratingly difficult." .
+
+# 7. Technical Performance Assessment
+ent:Moomintroll_Winters_Warmth_PerformanceAssessment a ent:PerformanceAssessment ;
+    pred:category ent:technical_performance ;
+    pred:polarity ent:positive ;
+    pred:platform ent:Nintendo_Switch, ent:Nintendo_Switch_2 ;
+    pred:positive ent:playable_on_new_hardware ;
+    pred:negative ent:small_glitches, ent:minor_graphical_issues ;
+    pred:summary "The game's technical performance is generally solid, but it is slightly held back by a couple of small glitches. These are minor graphical issues that can likely be attributed to backward compatibility, specifically when running the Switch 1 version of the game on the newer Nintendo Switch 2 hardware." .
+
+# 8. Recommendation Assessment
+ent:Moomintroll_Winters_Warmth_RecommendationAssessment a ent:RecommendationAssessment ;
+    pred:category ent:recommendation ;
+    pred:polarity ent:positive ;
+    pred:recommendedFor <https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley_fans>, ent:A_Short_Hike_fans, ent:cozy_game_enthusiasts, ent:players_seeking_wholesome_stories, ent:completionists ;
+    pred:notRecommendedFor ent:players_seeking_challenging_action ;
+    pred:comparedTo ent:A_Short_Hike, <https://game-kg.local/entity/Snufkin%3A_Melody_of_Moominvalley> ;
+    pred:summary "Moomintroll: Winter's Warmth is highly recommended as an easy purchase for fans of Snufkin: Melody of Moominvalley, serving as a worthy spiritual successor with similar gameplay. It is also an absolute must-play for fans of A Short Hike who appreciate a relaxed pace, exploration, and wholesome storytelling. It is less suited for players seeking complex progression or high-octane action, but remains a stellar cozy adventure." .
